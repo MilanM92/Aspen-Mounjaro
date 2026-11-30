@@ -514,6 +514,110 @@ html:not(.size-medium):not(.size-small) .mj-cards-3 .flipcard__item {
 // (the pins are positioned in % of the widget, so the widget itself is narrowed)
 .mj-hotgraphic .hotgraphic__widget { max-width: 640px; margin-left: auto; margin-right: auto; }
 
+// =================== Module 3 – storyboard 26.11.26 + Figma frames 4360-* ===================
+// Study heading: name (34px) with the author line under it and the red underline below both
+.mj-study-title {
+  display: block;
+  position: relative;
+  padding-bottom: 1.25rem;
+  color: @mj-heading;
+  text-transform: none;
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 203px;
+    height: 3px;
+    background-color: @red;
+  }
+}
+.mj-study-name {
+  display: block;
+  font-size: 2.125rem;
+  line-height: 1.15;
+  font-weight: 600;
+}
+.mj-study-sep { display: none; }
+.mj-study-author {
+  display: block;
+  margin-top: 0.375rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: @blue;
+}
+// Study accordion: about 70% of the content width; "+" / "−" on the left (Figma)
+@media (min-width: 761px) {
+  .mj-study-acc .accordion__widget { max-width: 46rem; }
+}
+.mj-study-acc .accordion-item__btn-inner {
+  display: flex;
+  align-items: center;
+}
+.mj-study-acc .accordion-item__icon {
+  position: static !important;
+  transform: none !important; // the theme centres it with top: 50% + translateY(-50%) when absolute
+  order: -1;
+  margin: 0 0.875rem 0 0 !important;
+  flex: 0 0 auto;
+}
+.mj-study-acc .accordion-item__title { flex: 1 1 auto; }
+// open item: text indented under the label, as in the Figma
+.mj-study-acc .accordion-item__body-inner { padding-left: 4.625rem !important; } // = label start (button padding + icon + gap)
+// results tables (Figma): values left-aligned like the row labels; 16px between the outcome text and the instruction
+.figma-dosing .mj-ctable--results td,
+.figma-dosing .mj-ctable--results thead th[data-col] { text-align: left; }
+.mj-results .component__body-inner > .mj-inline-instruction { margin-top: 1rem; }
+
+// Safety flipper slides: "n/total" counter top right (Figma), front picture is slide 0
+.mj-flipper-group .flipper-item { position: absolute; }
+.mj-flip-counter(@n) {
+  .loop(@k) when (@k =< @n) {
+    .mj-flip-of-@{n} .flipper-item.nth-child-@{k}::after {
+      content: '@{k}/@{n}';
+      position: absolute;
+      top: 1.5rem;
+      right: 2.5rem;
+      font-size: 1rem;
+      color: @mj-heading;
+      opacity: 0.5;
+    }
+    .loop(@k + 1);
+  }
+  .loop(1);
+}
+.mj-flip-counter(1);
+.mj-flip-counter(2);
+.mj-flip-counter(3);
+.mj-flip-counter(4);
+.mj-flipper-group .flipper-item-body { padding-right: 5rem; }
+// Module 3 safety slides start at the top of the box (Figma); the counter sits on the first line
+.mj-study-flip .flipper-item:not(.nth-child-0),
+[class*='mj-flip-of-'] .flipper-item:not(.nth-child-0) { align-items: flex-start; }
+[class*='mj-flip-of-'] .flipper-item-body { padding-top: 1.5rem; }
+
+// Administration points: one photo per point (replaces the SVG icons)
+.mj-photolist .mj-iconlist__item {
+  text-align: left;
+  img.mj-iconlist__photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    margin: 0 0 1rem;
+  }
+}
+
+// Clinical summary: three-column reveal table (Benefit | Outcome | Supporting studies)
+.figma-dosing .mj-rtable--3 {
+  th[scope='row'] { width: 24%; }
+  td { width: 38%; }
+  td, th { vertical-align: top; }
+}
+
+// Safety card (SURPASS-CVOT): photo front
+.mj-card-safety .flipcard__item-frontImage { object-fit: cover !important; }
+
 // ---------- Phones ----------
 @media (max-width: 760px) {
   .figma-header .figma-title {
