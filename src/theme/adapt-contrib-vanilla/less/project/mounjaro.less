@@ -726,3 +726,10 @@ html .mj-cards-3.mj-cards-ratio .flipcard__item {
   // EMLA rules in theme-components.less add 4.5–7.5em bottom padding per stop to every slider (stray comma in their selectors)
   .slideritems__item[data-index] .slideritems__item-body { padding-bottom: 24px !important; }
 }
+
+// Module 3 videos: centred in the page, at most 880px wide (so the whole player fits on a laptop screen); full width on phones
+.mj-video .media__widget {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+}

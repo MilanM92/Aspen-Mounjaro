@@ -4964,7 +4964,7 @@
     "_parentId": "b-m3-01-04",
     "_type": "component",
     "_component": "media",
-    "_classes": "",
+    "_classes": "mj-video",
     "_layout": "full",
     "title": "c-m3-01-05",
     "displayTitle": "",
@@ -5056,7 +5056,7 @@
     "_items": [
       {
         "title": "Starting dose",
-        "body": "<b>Starting dose:</b> tirzepatide is 2.5 mg once weekly.",
+        "body": "Starting dose: tirzepatide is 2.5 mg once weekly.",
         "_graphic": {
           "large": "",
           "small": "",
@@ -5086,7 +5086,7 @@
       },
       {
         "title": "Maintenance",
-        "body": "<b>Adult maintenance dose:</b> 5 mg / 10 mg / 15 mg; maximum dose 15 mg once weekly.",
+        "body": "Adult maintenance dose: 5 mg / 10 mg / 15 mg; maximum dose 15 mg once weekly.",
         "_graphic": {
           "large": "",
           "small": "",
@@ -5144,7 +5144,7 @@
     "_parentId": "b-m3-02-02",
     "_type": "component",
     "_component": "media",
-    "_classes": "",
+    "_classes": "mj-video",
     "_layout": "full",
     "title": "c-m3-02-03",
     "displayTitle": "",
