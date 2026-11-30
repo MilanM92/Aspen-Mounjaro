@@ -707,3 +707,22 @@ html .mj-cards-3.mj-cards-ratio .flipcard__item {
   aspect-ratio: 3 / 2;
   .flipcard__item-frontImage { height: 100% !important; width: 100%; object-fit: cover; }
 }
+
+// Text-only sliders: every stop is stacked in the same grid cell, so the panel always has the height of the longest stop
+// (inactive stops are only invisible, not removed, so the box does not change height while dragging)
+.mj-slider-text {
+  .slideritems__container-items { display: grid !important; grid-template-columns: minmax(0, 1fr); width: 100%; }
+  .slideritems__item {
+    display: flex !important;
+    flex-direction: column;
+    grid-row: 1;
+    grid-column: 1;
+    width: auto !important;
+    margin: 0 !important;
+    visibility: hidden;
+  }
+  .slideritems__item.is-active { display: flex !important; visibility: visible; }
+  .slideritems__item-body { flex: 1 1 auto; }
+  // EMLA rules in theme-components.less add 4.5–7.5em bottom padding per stop to every slider (stray comma in their selectors)
+  .slideritems__item[data-index] .slideritems__item-body { padding-bottom: 24px !important; }
+}
