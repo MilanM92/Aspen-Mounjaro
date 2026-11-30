@@ -699,3 +699,11 @@ html:not(.size-medium):not(.size-small) .mj-cards-3 .flipcard__item {
 .component__header .component__body-inner > ul:last-child { margin-bottom: 0; }
 // level-4 headings (Outcomes, Safety, Edmonton) carry an extra top margin in figma-2026.less; keep it above, not below
 .component__title .figma-subhead { margin-bottom: 0; }
+
+// Module 3 product cards: the card keeps the photo's 3:2 ratio at every width, so the whole photo shows (no side crop)
+html:not(.size-medium):not(.size-small) .mj-cards-3.mj-cards-ratio .flipcard__item,
+html .mj-cards-3.mj-cards-ratio .flipcard__item {
+  height: auto !important;
+  aspect-ratio: 3 / 2;
+  .flipcard__item-frontImage { height: 100% !important; width: 100%; object-fit: cover; }
+}

@@ -4906,7 +4906,7 @@
     "_parentId": "b-m3-01-02",
     "_type": "component",
     "_component": "flipcard",
-    "_classes": "mj-cards-3",
+    "_classes": "mj-cards-3 mj-cards-ratio",
     "_layout": "full",
     "title": "c-m3-01-02",
     "displayTitle": "",
