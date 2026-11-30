@@ -595,6 +595,9 @@ html:not(.size-medium):not(.size-small) .mj-cards-3 .flipcard__item {
 .mj-study-flip .flipper-item:not(.nth-child-0),
 [class*='mj-flip-of-'] .flipper-item:not(.nth-child-0) { align-items: flex-start; }
 [class*='mj-flip-of-'] .flipper-item-body { padding-top: 1.5rem; }
+// the slide counter (top right) gets its own gutter, so the text wraps before it and never runs under "1/3"
+.mj-flip-counter-gutter() { padding-right: 5.5rem !important; }
+[class*='mj-flip-of-'] .flipper-item:not(.nth-child-0) .flipper-item-body { .mj-flip-counter-gutter(); }
 
 // Administration points: one photo per point (replaces the SVG icons)
 .mj-photolist .mj-iconlist__item {
