@@ -14,6 +14,54 @@ class Theme extends Backbone.Controller {
     });
     this.setUpZoom();
     this.setUpTables();
+    this.setUpPhotoBackdrops();
+  }
+
+  // MOUNJARO: picture fronts of flippers and single flip cards are shown whole (object-fit: contain), whatever the
+  // height of the box (on phones the box grows with the slide text). The space around the picture is filled with a
+  // blurred copy of the same picture: the image url is handed to CSS as --mj-photo (see mounjaro.less, "Photo backdrops").
+  setUpPhotoBackdrops() {
+    const sel = [
+      '.flipper-item-img', // flippers (Pathophysiology, Module 2 intro, Module 3 safety)
+      '.flipcard__item-frontImage', // flip cards (card rows, single cards)
+      '.mj-group-img .groupitems__image' // group items picture cell (its height follows the text next to it)
+    ].join(', ');
+    const tag = () => document.querySelectorAll(sel).forEach(img => {
+      const holder = img.parentElement;
+      if (!holder || !img.currentSrc && !img.src) return;
+      const url = `url("${img.getAttribute('src')}")`;
+      if (holder.style.getPropertyValue('--mj-photo') !== url) {
+        holder.style.setProperty('--mj-photo', url);
+        holder.classList.add('mj-photo-backdrop');
+        if (getComputedStyle(holder).position === 'static') holder.classList.add('mj-photo-backdrop--rel');
+      }
+    });
+    new MutationObserver(tag).observe(document.body, { childList: true, subtree: true });
+
+    // Photo card rows are 3:2 like their pictures; when a card's back text needs more room (narrow screens, long text),
+    // every card in that row grows to the height of the longest back (the picture stays whole, see above).
+    const fitRows = () => document.querySelectorAll('.mj-cards-3, .mj-cards-2').forEach(comp => {
+      const items = [...comp.querySelectorAll('.flipcard__item')];
+      if (!items.length || !items[0].offsetWidth) return;
+      items.forEach(it => it.style.removeProperty('min-height'));
+      // content height of a back: first child's top to last child's bottom (+ padding); the text is centred, so an
+      // overflow spills over the top as well and scrollHeight would only count half of it
+      const need = Math.max(...items.map(it => {
+        const back = it.querySelector('.flipcard__item-back');
+        const kids = back ? [...back.children].filter(k => k.offsetHeight) : [];
+        if (!kids.length) return 0;
+        const cs = getComputedStyle(back);
+        const top = Math.min(...kids.map(k => k.offsetTop - parseFloat(getComputedStyle(k).marginTop)));
+        const bottom = Math.max(...kids.map(k => k.offsetTop + k.offsetHeight + parseFloat(getComputedStyle(k).marginBottom)));
+        const content = bottom - top + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+        return content > back.clientHeight + 1 ? content + (it.offsetHeight - back.clientHeight) : 0;
+      }));
+      if (need) items.forEach(it => it.style.setProperty('min-height', Math.ceil(need) + 'px', 'important'));
+    });
+    let timer;
+    const later = () => { clearTimeout(timer); timer = setTimeout(fitRows, 150); };
+    new MutationObserver(later).observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('resize', later);
   }
 
   // MOUNJARO: tables written into text component bodies (see _work/mounjaro/build_course.js).

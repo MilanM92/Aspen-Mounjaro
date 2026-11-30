@@ -736,3 +736,44 @@ html .mj-cards-3.mj-cards-ratio .flipcard__item {
   margin-left: auto;
   margin-right: auto;
 }
+
+// ---------- Images are never cut (2026-11-30) ----------
+// Photo cards (rows of 2 or 3): 3:2 like their pictures at every width, also on phones (before: fixed 300px / 450px,
+// so the sides were cut, and on phones the picture was stretched). Rows with long back text get a minimum height;
+// the extra room around the picture is then filled by the photo backdrop below, so the picture is still whole.
+html:not(.size-medium):not(.size-small) .mj-cards-3 .flipcard__item,
+html:not(.size-medium):not(.size-small) .mj-cards-2 .flipcard__item,
+html .mj-cards-3 .flipcard__item,
+html .mj-cards-2 .flipcard__item {
+  height: auto !important;
+  aspect-ratio: 3 / 2;
+  min-height: 0;
+}
+// rows whose back text is long (Diabetes symptoms, Obesity): theme.js (fitRows) grows the row so the text fits
+// (no fixed minimum: it depends on the width)
+// Photo backdrops (theme.js setUpPhotoBackdrops): flipper fronts and single flip cards show the whole picture;
+// when the box is taller or wider than the picture, a blurred copy of it fills the rest
+.mj-photo-backdrop--rel { position: relative; }
+.mj-photo-backdrop {
+  overflow: hidden;
+  isolation: isolate;
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -40px;
+    z-index: 0;
+    background: var(--mj-photo) center / cover no-repeat;
+    filter: blur(24px) brightness(1.05) saturate(0.75);
+    pointer-events: none;
+  }
+  // (html body … doubled class: stronger than the older "object-fit: cover !important" card rules)
+  html body &.mj-photo-backdrop > img {
+    position: relative;
+    z-index: 1;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    background: transparent !important;
+  }
+}

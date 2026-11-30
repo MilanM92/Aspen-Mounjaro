@@ -4,6 +4,9 @@
  * Copyright 2011–2014, Dave Furfero
  * Dual licensed under the MIT or GPL Version 2 licenses.
  *
+ * MOUNJARO: waits for jQuery UI (AMD dependency) and does nothing if $.ui.mouse is missing – before, on touch
+ * devices it could run first, throw, and stop the whole course from loading.
+ *
  * Depends:
  *  jquery.ui.widget.js
  *  jquery.ui.mouse.js
@@ -12,7 +15,7 @@
   if ( typeof define === "function" && define.amd ) {
 
     // AMD. Register as an anonymous module.
-    define([ "jquery" ], factory );
+    define([ "jquery", "libraries/jquery-ui.min" ], factory );
   } else {
 
     // Browser globals
@@ -24,7 +27,7 @@
   $.support.touch = 'ontouchend' in document;
 
   // Ignore browsers without touch support
-  if (!$.support.touch) {
+  if (!$.support.touch || !$.ui || !$.ui.mouse) {
     return;
   }
 
