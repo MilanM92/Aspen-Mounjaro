@@ -4960,21 +4960,6 @@
     }
   },
   {
-    "_id": "c-m3-01-04",
-    "_parentId": "b-m3-01-04",
-    "_type": "component",
-    "_component": "text",
-    "_classes": "mj-notice-comp",
-    "_layout": "full",
-    "title": "c-m3-01-04",
-    "displayTitle": "",
-    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
-    "instruction": "",
-    "_pageLevelProgress": {
-      "_isEnabled": false
-    }
-  },
-  {
     "_id": "c-m3-01-05",
     "_parentId": "b-m3-01-04",
     "_type": "component",
@@ -4985,6 +4970,21 @@
     "displayTitle": "",
     "body": "Before we proceed, watch this video on how to use the Mounjaro KwikPen.<br><br><div class='mj-video-placeholder' role='img' aria-label='Video to be added'><span class='mj-video-placeholder__play' aria-hidden='true'></span><span class='mj-video-placeholder__label'>Video to be added:<br><b>ASP_SRN_Mounjaro How To Use KwikPen Video_August 2025</b><br><small>ASP_SRN_Mounjaro_How_To_Use_KwikPen_Video_August_2025.mp4</small></span></div>",
     "instruction": "Select the play button to start the video.",
+    "_pageLevelProgress": {
+      "_isEnabled": false
+    }
+  },
+  {
+    "_id": "c-m3-01-04",
+    "_parentId": "b-m3-01-04",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "mj-notice-comp",
+    "_layout": "full",
+    "title": "c-m3-01-04",
+    "displayTitle": "",
+    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
+    "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
     }
@@ -5122,21 +5122,6 @@
     }
   },
   {
-    "_id": "c-m3-02-02",
-    "_parentId": "b-m3-02-02",
-    "_type": "component",
-    "_component": "text",
-    "_classes": "mj-notice-comp",
-    "_layout": "full",
-    "title": "c-m3-02-02",
-    "displayTitle": "",
-    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
-    "instruction": "",
-    "_pageLevelProgress": {
-      "_isEnabled": false
-    }
-  },
-  {
     "_id": "c-m3-02-03",
     "_parentId": "b-m3-02-02",
     "_type": "component",
@@ -5147,6 +5132,21 @@
     "displayTitle": "",
     "body": "<div class='mj-video-placeholder' role='img' aria-label='Video to be added'><span class='mj-video-placeholder__play' aria-hidden='true'></span><span class='mj-video-placeholder__label'>Video to be added:<br><b>ASP_SRN_Mounjaro Mode Of Action Video_December 2025</b><br><small>ASP_SRN_Mounjaro_Mode_Of_Action_Video_December_2025.mp4</small></span></div>",
     "instruction": "Select the play button below to learn more.",
+    "_pageLevelProgress": {
+      "_isEnabled": false
+    }
+  },
+  {
+    "_id": "c-m3-02-02",
+    "_parentId": "b-m3-02-02",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "mj-notice-comp",
+    "_layout": "full",
+    "title": "c-m3-02-02",
+    "displayTitle": "",
+    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
+    "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
     }
