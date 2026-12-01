@@ -68,7 +68,7 @@ class Theme extends Backbone.Controller {
       const isFlipper = comp.classList.contains('flipper');
       if (isFlipper && isPhone()) return; // phones: fitFlippersPhone
       const boxes = isFlipper ? [comp.querySelector('.flipper-container'), ...comp.querySelectorAll('.flipper-item')] : [...comp.querySelectorAll('.flipcard__item')];
-      const width = boxes[0].getBoundingClientRect().width;
+      const width = boxes[0].offsetWidth; // layout width: unaffected by the flip rotation
       if (!width) return;
       const photoH = width * img.naturalHeight / img.naturalWidth;
       // height the text needs: flipper text slides measured at their natural height; flip card back from its children
@@ -97,7 +97,8 @@ class Theme extends Backbone.Controller {
       document.querySelectorAll('.component.flipper').forEach(comp => {
         const cont = comp.querySelector('.flipper-container');
         if (!cont || !cont.offsetWidth) return;
-        const width = (comp.querySelector('.flipper-item') || cont).getBoundingClientRect().width; // the sides are inset from the container
+        // layout width (offsetWidth): a side caught mid-flip is turned edge-on, so its on-screen width is only a few px
+        const width = (comp.querySelector('.flipper-item') || cont).offsetWidth;
         const items = [...comp.querySelectorAll('.flipper-item')];
         const heights = items.map(it => {
           const img = it.classList.contains('nth-child-0') && it.querySelector('.flipper-item-img');
