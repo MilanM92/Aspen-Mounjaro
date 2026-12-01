@@ -61,10 +61,12 @@ class Theme extends Backbone.Controller {
     // Picture interactions ("Select the picture below until you have seen all the information", .mj-photo-card):
     // the card takes the shape of its photo, so the photo covers the whole card without being cut. Only when a text
     // slide needs more height (mostly on phones) is the card taller; the photo backdrop then fills the extra room.
+    const isPhone = () => window.matchMedia('(max-width: 760px)').matches;
     const fitPhotoCards = () => document.querySelectorAll('.mj-photo-card').forEach(comp => {
       const img = comp.querySelector('.flipper-item-img, .flipcard__item-frontImage');
       if (!img || !img.naturalWidth || !comp.offsetWidth) return;
       const isFlipper = comp.classList.contains('flipper');
+      if (isFlipper && isPhone()) return; // phones: fitFlippersPhone
       const boxes = isFlipper ? [comp.querySelector('.flipper-container'), ...comp.querySelectorAll('.flipper-item')] : [...comp.querySelectorAll('.flipcard__item')];
       const width = boxes[0].getBoundingClientRect().width;
       if (!width) return;
@@ -86,11 +88,43 @@ class Theme extends Backbone.Controller {
       const h = Math.ceil(Math.max(photoH, textH));
       boxes.forEach(b => { b.style.setProperty('height', h + 'px', 'important'); b.style.setProperty('max-height', 'none', 'important'); });
     });
-    const fitAll = () => { fitRows(); fitPhotoCards(); };
-    document.addEventListener('load', e => { if (e.target.closest && e.target.closest('.mj-photo-card')) fitAll(); }, true);
+    // Phones: every side of a flipper gets its own height and the card follows the side that is shown. The picture
+    // side is exactly as tall as its picture (so the photo fills it: no bands, no blank space); a text or figure side
+    // is as tall as its content plus the button (before, all sides shared one height fixed when the page loaded, so
+    // photos floated in large blurred areas and figure captions ran under the COMPLETE button).
+    const fitFlippersPhone = () => {
+      if (!isPhone()) return;
+      document.querySelectorAll('.component.flipper').forEach(comp => {
+        const cont = comp.querySelector('.flipper-container');
+        if (!cont || !cont.offsetWidth) return;
+        const width = (comp.querySelector('.flipper-item') || cont).getBoundingClientRect().width; // the sides are inset from the container
+        const items = [...comp.querySelectorAll('.flipper-item')];
+        const heights = items.map(it => {
+          const img = it.classList.contains('nth-child-0') && it.querySelector('.flipper-item-img');
+          if (img) return img.naturalWidth ? Math.round(width * img.naturalHeight / img.naturalWidth) : 0;
+          it.style.setProperty('height', 'auto', 'important');
+          return Math.ceil(it.scrollHeight);
+        });
+        items.forEach((it, i) => {
+          if (heights[i]) it.style.setProperty('height', heights[i] + 'px', 'important');
+          it.style.setProperty('max-height', 'none', 'important');
+        });
+        const active = items.findIndex(it => it.classList.contains('state-1'));
+        const h = heights[active] || Math.max(...heights);
+        cont.style.setProperty('height', h + 'px', 'important');
+        cont.style.setProperty('max-height', 'none', 'important');
+        comp.classList.add('mj-flipper-phonefit');
+      });
+    };
+    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); };
+    document.addEventListener('load', e => { if (e.target.closest && e.target.closest('.mj-photo-card, .flipper')) fitAll(); }, true);
     let timer;
     const later = () => { clearTimeout(timer); timer = setTimeout(fitAll, 150); };
     new MutationObserver(later).observe(document.body, { childList: true, subtree: true });
+    // a flipper side changes (state-1 moves to the next item): resize the card on phones
+    new MutationObserver(list => {
+      if (isPhone() && list.some(m => m.target.classList && m.target.classList.contains('flipper-item'))) later();
+    }).observe(document.body, { attributes: true, attributeFilter: ['class'], subtree: true });
     window.addEventListener('resize', later);
   }
 

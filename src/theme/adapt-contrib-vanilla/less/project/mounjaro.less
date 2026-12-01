@@ -802,3 +802,105 @@ html .mj-cards-2 .flipcard__item {
   margin-left: auto;
   margin-right: auto;
 }
+
+// ---------- Mobile fixes (2026-12-01, from the iPhone screenshots in "mobile bugs/") ----------
+// Disclaimer checkbox (text confirmation): a square box at every width (it took the width of the empty icon: a thin
+// rectangle, squeezed even more on phones by the long label next to it); the tick fills the square when checked
+.textconfirmation .item__state {
+  flex: 0 0 auto;
+  width: 1.25rem !important;
+  height: 1.25rem !important;
+  min-height: 1.25rem;
+  align-self: flex-start;
+  margin-top: 0.15rem;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.textconfirmation.is-complete .item__state .icon:before { display: flex; align-items: center; justify-content: center; width: 1.25rem; height: 1.25rem; }
+// Narrative carousel (Module 1): the strip of slides is as wide as all slides together; keep it inside the column at every
+// width (before, the page could be scrolled sideways, and on phones it was laid out ~2000px wide and zoomed out)
+.narrative__strapline-header, .narrative__strapline { overflow: hidden; }
+// desktop: clipped one level up, with 30px of room on each side for the arrows (they sit half outside the picture)
+@media (min-width: 761px) {
+  .figma-narrative .narrative__widget { overflow: hidden; padding: 0 30px; margin: 0 -30px; }
+}
+// Menu notes: the long contact e-mail address may break, so it never runs off a phone screen
+.menu__item-notes a, .boxmenu__item-notes a { overflow-wrap: anywhere; }
+// Choose (fill the gap) questions: wrapped rows of choices no longer touch each other (all widths)
+.choose__item-choices {
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  .choose__item-choice { margin: 0 !important; }
+}
+// Accordions: room on the right for the + icon, so long titles never run under it (Module 3 studies have it on the left)
+.accordion:not(.mj-study-acc) .accordion-item__btn { padding-right: 3.5rem !important; }
+
+@media (max-width: 760px) {
+  // page titles (PATHOPHYSIOLOGY, KNOWLEDGE CHECK…) scale with the screen, so a long word is never broken
+  span.title, .title.figma-title { // (span.title: stronger than the theme's ".title { font-size: 2.75rem !important }")
+    font-size: 1.75rem !important; // fixed: vw units grow when something on the page is wider than the screen
+    letter-spacing: 0.02em !important;
+  }
+  // the narrative carousel header (Module 1) is a long strip of all its titles: keep it inside the screen
+  .narrative__strapline-header, .narrative__strapline { overflow: hidden; }
+  .figma-narrative .narrative__slide-container, .narrative__slide-container { overflow: hidden !important; }
+  // flow-item boxes: within the column (they were 100% wide plus the column padding, 8px too wide)
+  .flowitems__container-items { position: relative; } // the not-yet-shown boxes are absolutely positioned: size them to the column
+  .flowitems__flow { max-width: 100%; box-sizing: border-box; }
+  // flippers use the older component markup without the 8px side padding of the other components
+  .flipper-inner { padding-left: 0.5rem; padding-right: 0.5rem; }
+  .mj-flipper-phonefit .flipper-container { transition: height 0.3s; }
+  // room for the NEXT / COMPLETE button (45px + 15px from the bottom) under the slide text or figure caption
+  .flipper-item:not(.nth-child-0) .flipper-item-body { padding-bottom: 4.25rem !important; }
+  // the figure caption under a figure slide stays above the button
+  .flipper-item-body img.mj-flipper-fig { max-height: none !important; }
+
+  // tables fit the screen: smaller text, tighter cells, long words wrap
+  table.dosing-table {
+    width: 100% !important;
+    min-width: 0 !important;
+    font-size: 0.875rem !important;
+    th, td {
+      padding: 0.5rem 0.375rem !important;
+      overflow-wrap: anywhere;
+      hyphens: auto;
+    }
+  }
+  // clinical summary tables: one block per benefit; selecting it shows the outcome and the studies below it
+  .figma-dosing .mj-rtable--3 {
+    table-layout: auto;
+    thead { display: none; }
+    tr, th, td { display: block; width: auto !important; }
+    tr { border-bottom: 1px solid #c5e9f8; }
+    th[scope='row'] { padding: 0.75rem 0.5rem !important; }
+    td { padding: 0 0.5rem 0.75rem !important; }
+    td::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: @mj-heading;
+      opacity: 0.7;
+    }
+    .mj-rtable__row:not(.is-revealed) td { display: none; }
+  }
+
+  // tabs: buttons on top, the panel full width below them
+  .tabs.is-vertical-layout { // (prevalence tabs with pictures and the Module 3 indication tabs)
+    .tabs__widget { flex-direction: column; }
+    .tabs__nav { order: -1; width: 100% !important; }
+    .tabs__nav-inner { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+    .tabs__nav-item, .tabs__nav-item-btn { flex: 1 1 auto; width: auto !important; }
+    .tabs__content { width: 100% !important; }
+    .tabs__content:focus, .tabs__content-item:focus, .tabs__content-item-inner:focus { outline: none; }
+  }
+
+  // top bar: the module title may wrap and shrink, so the bar is never wider than the screen
+  // ("MODULE 3: TIRZEPATIDE (SOLUTION FOR INJECTION)" + the buttons needed 386px on a 375px phone)
+  .nav .navigation-label { min-width: 0 !important; flex: 0 1 auto; font-size: 0.875rem !important; }
+  .nav .nav__back-btn, .nav .nav__drawer-btn { padding-left: 0.625rem !important; padding-right: 0.625rem !important; }
+  // accordions: the + sits on the right, so the title does not need the wide left indent
+  .accordion:not(.mj-study-acc) .accordion-item__btn { padding-left: 1rem !important; }
+}
