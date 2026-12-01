@@ -58,8 +58,38 @@ class Theme extends Backbone.Controller {
       }));
       if (need) items.forEach(it => it.style.setProperty('min-height', Math.ceil(need) + 'px', 'important'));
     });
+    // Picture interactions ("Select the picture below until you have seen all the information", .mj-photo-card):
+    // the card takes the shape of its photo, so the photo covers the whole card without being cut. Only when a text
+    // slide needs more height (mostly on phones) is the card taller; the photo backdrop then fills the extra room.
+    const fitPhotoCards = () => document.querySelectorAll('.mj-photo-card').forEach(comp => {
+      const img = comp.querySelector('.flipper-item-img, .flipcard__item-frontImage');
+      if (!img || !img.naturalWidth || !comp.offsetWidth) return;
+      const isFlipper = comp.classList.contains('flipper');
+      const boxes = isFlipper ? [comp.querySelector('.flipper-container'), ...comp.querySelectorAll('.flipper-item')] : [...comp.querySelectorAll('.flipcard__item')];
+      const width = boxes[0].getBoundingClientRect().width;
+      if (!width) return;
+      const photoH = width * img.naturalHeight / img.naturalWidth;
+      // height the text needs: flipper text slides measured at their natural height; flip card back from its children
+      let textH = 0;
+      if (isFlipper) {
+        const slides = [...comp.querySelectorAll('.flipper-item:not(.nth-child-0)')];
+        slides.forEach(s => s.style.setProperty('height', 'auto', 'important'));
+        textH = Math.max(0, ...slides.map(s => s.scrollHeight));
+      } else {
+        const back = comp.querySelector('.flipcard__item-back');
+        const kids = back ? [...back.children].filter(k => k.offsetHeight) : [];
+        if (kids.length) {
+          const cs = getComputedStyle(back);
+          textH = Math.max(...kids.map(k => k.offsetTop + k.offsetHeight)) - Math.min(...kids.map(k => k.offsetTop)) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+        }
+      }
+      const h = Math.ceil(Math.max(photoH, textH));
+      boxes.forEach(b => { b.style.setProperty('height', h + 'px', 'important'); b.style.setProperty('max-height', 'none', 'important'); });
+    });
+    const fitAll = () => { fitRows(); fitPhotoCards(); };
+    document.addEventListener('load', e => { if (e.target.closest && e.target.closest('.mj-photo-card')) fitAll(); }, true);
     let timer;
-    const later = () => { clearTimeout(timer); timer = setTimeout(fitRows, 150); };
+    const later = () => { clearTimeout(timer); timer = setTimeout(fitAll, 150); };
     new MutationObserver(later).observe(document.body, { childList: true, subtree: true });
     window.addEventListener('resize', later);
   }

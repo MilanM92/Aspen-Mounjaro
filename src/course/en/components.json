@@ -3026,7 +3026,7 @@
     "_parentId": "b-m2-01-02",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "",
+    "_classes": "mj-photo-card",
     "_layout": "full",
     "title": "c-m2-01-02",
     "displayTitle": "",
@@ -3036,7 +3036,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj2/flip_2756994251.jpg",
+          "src": "course/en/images/mj2/ss_2756994251.jpg",
           "alt": "Digital glucometer and lancet pen"
         }
       },
@@ -5500,7 +5500,7 @@
     "_parentId": "b-m3-s01-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-2",
+    "_classes": "mj-photo-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s01-3",
     "displayTitle": "",
@@ -5510,7 +5510,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2512698435.jpg",
+          "src": "course/en/images/mj3/ss_2512698435.jpg",
           "alt": "Safety"
         }
       },
@@ -5676,7 +5676,7 @@
     "_parentId": "b-m3-s02-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-3",
+    "_classes": "mj-photo-card mj-flip-of-3",
     "_layout": "full",
     "title": "c-m3-s02-3",
     "displayTitle": "",
@@ -5686,7 +5686,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2630285245.jpg",
+          "src": "course/en/images/mj3/ss_2630285245.jpg",
           "alt": "Safety"
         }
       },
@@ -5857,7 +5857,7 @@
     "_parentId": "b-m3-s03-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-2",
+    "_classes": "mj-photo-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s03-3",
     "displayTitle": "",
@@ -5867,7 +5867,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2445648505.jpg",
+          "src": "course/en/images/mj3/ss_2445648505.jpg",
           "alt": "Safety"
         }
       },
@@ -6033,7 +6033,7 @@
     "_parentId": "b-m3-s04-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-4",
+    "_classes": "mj-photo-card mj-flip-of-4",
     "_layout": "full",
     "title": "c-m3-s04-3",
     "displayTitle": "",
@@ -6043,7 +6043,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_4222350829.jpg",
+          "src": "course/en/images/mj3/ss_4222350829.jpg",
           "alt": "Safety"
         }
       },
@@ -6219,7 +6219,7 @@
     "_parentId": "b-m3-s05-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-1",
+    "_classes": "mj-photo-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s05-3",
     "displayTitle": "",
@@ -6229,7 +6229,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2121207524.jpg",
+          "src": "course/en/images/mj3/ss_2121207524.jpg",
           "alt": "Safety"
         }
       },
@@ -6437,7 +6437,7 @@
     "_parentId": "b-m3-s06-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-3",
+    "_classes": "mj-photo-card mj-flip-of-3",
     "_layout": "full",
     "title": "c-m3-s06-3",
     "displayTitle": "",
@@ -6447,7 +6447,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_1967834665.jpg",
+          "src": "course/en/images/mj3/ss_1967834665.jpg",
           "alt": "Safety"
         }
       },
@@ -6629,7 +6629,7 @@
     "_parentId": "b-m3-s07-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-2",
+    "_classes": "mj-photo-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s07-3",
     "displayTitle": "",
@@ -6639,7 +6639,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_1111218392.jpg",
+          "src": "course/en/images/mj3/ss_1111218392.jpg",
           "alt": "Safety"
         }
       },
@@ -6816,7 +6816,7 @@
     "_parentId": "b-m3-s08-3",
     "_type": "component",
     "_component": "flipcard",
-    "_classes": "mj-card-single mj-card-safety",
+    "_classes": "mj-card-single mj-card-safety mj-photo-card",
     "_layout": "full",
     "title": "c-m3-s08-3",
     "displayTitle": "",
@@ -6827,7 +6827,7 @@
     "_items": [
       {
         "frontImage": {
-          "src": "course/en/images/mj3/flip_2591044915.jpg",
+          "src": "course/en/images/mj3/ss_2591044915.jpg",
           "alt": "Safety"
         },
         "backTitle": "",
@@ -7021,7 +7021,7 @@
     "_parentId": "b-m3-s09-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-2",
+    "_classes": "mj-photo-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s09-3",
     "displayTitle": "",
@@ -7031,7 +7031,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2582401035.jpg",
+          "src": "course/en/images/mj3/ss_2582401035.jpg",
           "alt": "Safety"
         }
       },
@@ -7197,7 +7197,7 @@
     "_parentId": "b-m3-s10-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-1",
+    "_classes": "mj-photo-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s10-3",
     "displayTitle": "",
@@ -7207,7 +7207,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2591044915.jpg",
+          "src": "course/en/images/mj3/ss_2591044915.jpg",
           "alt": "Safety"
         }
       },
@@ -7368,7 +7368,7 @@
     "_parentId": "b-m3-s11-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-1",
+    "_classes": "mj-photo-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s11-3",
     "displayTitle": "",
@@ -7378,7 +7378,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2591044915.jpg",
+          "src": "course/en/images/mj3/ss_2591044915.jpg",
           "alt": "Safety"
         }
       },
@@ -7539,7 +7539,7 @@
     "_parentId": "b-m3-s12-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-1",
+    "_classes": "mj-photo-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s12-3",
     "displayTitle": "",
@@ -7549,7 +7549,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_4219872343.jpg",
+          "src": "course/en/images/mj3/ss_4219872343.jpg",
           "alt": "Safety"
         }
       },
@@ -7757,7 +7757,7 @@
     "_parentId": "b-m3-s13-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-flip-of-1",
+    "_classes": "mj-photo-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s13-3",
     "displayTitle": "",
@@ -7767,7 +7767,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/flip_2738675505.jpg",
+          "src": "course/en/images/mj3/ss_2738675505.jpg",
           "alt": "Safety"
         }
       },

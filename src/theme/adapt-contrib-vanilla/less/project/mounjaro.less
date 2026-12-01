@@ -788,3 +788,12 @@ html .mj-cards-2 .flipcard__item {
   font-size: 0.875rem;
   line-height: 1.4;
 }
+
+// Picture interactions (.mj-photo-card): centred, at most 880px wide like the videos; theme.js (fitPhotoCards)
+// gives the card the shape of its photo, so the photo covers the whole card and is not cut
+.mj-photo-card .component__widget,
+.mj-photo-card .component-widget {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+}
