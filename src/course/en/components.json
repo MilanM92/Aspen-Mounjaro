@@ -5231,7 +5231,7 @@
       },
       {
         "_top": 0,
-        "_left": 63,
+        "_left": 40,
         "title": "Tirzepatide",
         "body": "Tirzepatide is a long-acting GIP and GLP-1 receptor agonist, highly selective to human GIP and GLP-1 receptors, with a high affinity to both receptors. The activity of tirzepatide on the GIP receptor is similar to native GIP hormone; the activity of tirzepatide on the GLP-1 receptor is lower compared to native GLP-1 hormone.",
         "strapline": "Tirzepatide",
@@ -5245,8 +5245,8 @@
         }
       },
       {
-        "_top": 67,
-        "_left": 46,
+        "_top": 66,
+        "_left": 33,
         "title": "Receptors",
         "body": "GIP receptors and GLP-1 receptors can be found in the pancreas (islets of Langerhans), in the brain, heart and blood vessels, immune cells and adipose tissue, where GIP and GLP-1 exert biological activities.",
         "strapline": "Receptors",
@@ -5260,8 +5260,8 @@
         }
       },
       {
-        "_top": 55,
-        "_left": 46,
+        "_top": 56,
+        "_left": 59,
         "title": "Appetite and food intake",
         "body": "Tirzepatide distributes to and activates neurons in brain regions involved in regulation of appetite and food intake.",
         "strapline": "Appetite and food intake",
@@ -5275,8 +5275,8 @@
         }
       },
       {
-        "_top": 76,
-        "_left": 56,
+        "_top": 80,
+        "_left": 53,
         "title": "Fat utilisation",
         "body": "<ul><li>Animal studies show that tirzepatide can modulate fat utilisation through the GIP receptor.</li><li>In human adipocytes cultured in vitro, tirzepatide acts on GIP receptors to regulate glucose uptake and modulate lipid uptake and lipolysis.</li></ul>",
         "strapline": "Fat utilisation",
