@@ -804,21 +804,41 @@ html .mj-cards-2 .flipcard__item {
 }
 
 // ---------- Mobile fixes (2026-12-01, from the iPhone screenshots in "mobile bugs/") ----------
-// Disclaimer checkbox (text confirmation): a square box at every width (it took the width of the empty icon: a thin
-// rectangle, squeezed even more on phones by the long label next to it); the tick fills the square when checked
+// Disclaimer checkbox (text confirmation): one fixed 22px square, ticked or not, vertically centred on the text.
+// The box never depends on the tick icon (before, it took the width of the empty icon: a thin rectangle that grew when
+// ticked, so the text next to it also wrapped differently). Ticked: the box itself turns blue, the tick sits inside.
 .textconfirmation .item__state {
-  flex: 0 0 auto;
+  position: relative;
+  flex: 0 0 1.25rem !important;
   width: 1.25rem !important;
   height: 1.25rem !important;
-  min-height: 1.25rem;
-  align-self: flex-start;
-  margin-top: 0.15rem;
-  align-items: center;
-  justify-content: center;
+  min-height: 0;
+  align-self: center !important;
+  margin: 0 0.75rem 0 0 !important;
   box-sizing: border-box;
   overflow: hidden;
+  .icon {
+    position: absolute;
+    inset: 0;
+    width: auto !important;
+    height: auto !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 }
-.textconfirmation.is-complete .item__state .icon:before { display: flex; align-items: center; justify-content: center; width: 1.25rem; height: 1.25rem; }
+.textconfirmation.is-complete .item__state {
+  background-color: #11adef;
+  border-color: #11adef;
+  .icon:before {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    background: none !important;
+    font-size: 0.875rem !important;
+    line-height: 1 !important;
+  }
+}
 // Narrative carousel (Module 1): the strip of slides is as wide as all slides together; keep it inside the column at every
 // width (before, the page could be scrolled sideways, and on phones it was laid out ~2000px wide and zoomed out)
 .narrative__strapline-header, .narrative__strapline { overflow: hidden; }
@@ -903,4 +923,11 @@ html .mj-cards-2 .flipcard__item {
   .nav .nav__back-btn, .nav .nav__drawer-btn { padding-left: 0.625rem !important; padding-right: 0.625rem !important; }
   // accordions: the + sits on the right, so the title does not need the wide left indent
   .accordion:not(.mj-study-acc) .accordion-item__btn { padding-left: 1rem !important; }
+}
+
+// Module 3 top-bar title on phones: always two lines, "MODULE 3: TIRZEPATIDE" / "(SOLUTION FOR INJECTION)" (nav.hbs);
+// on wider screens the two parts sit on one line as before
+@media (max-width: 760px) {
+  .nav .m5-title { font-size: 0.8125rem !important; } // two lines down to a 360px phone
+  .nav .m5-title .mj-nav-line { display: block; } // (wraps further only on a screen too narrow for a line)
 }
