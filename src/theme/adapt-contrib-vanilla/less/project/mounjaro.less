@@ -612,9 +612,14 @@ html:not(.size-medium):not(.size-small) .mj-cards-3 .flipcard__item {
 }
 
 // Clinical summary: three-column reveal table (Benefit | Outcome | Supporting studies)
+// Clinical summary tables (Benefit | Outcome | Supporting studies): fixed column widths – the answers are hidden until a
+// benefit is selected, so automatic widths followed the headers only (the studies column got ~15 %)
 .figma-dosing .mj-rtable--3 {
-  th[scope='row'] { width: 24%; }
-  td { width: 38%; }
+  table-layout: fixed;
+  width: 100%;
+  thead th:nth-child(1) { width: 22%; }
+  thead th:nth-child(2) { width: 34%; }
+  thead th:nth-child(3) { width: 44%; }
   td, th { vertical-align: top; }
 }
 
