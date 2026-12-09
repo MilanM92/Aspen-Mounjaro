@@ -1013,9 +1013,15 @@ html .mj-cards-2 .flipcard__item {
 
 
 // 1296702 / 1297575: WHO table – "Can be used", "Recommended" and "or" in rows of their own, as in the source
-.mj-ctable--who tr.mj-ctable__label td { padding-top: 0.75rem !important; padding-bottom: 0 !important; }
-.mj-ctable--who tr.mj-ctable__label th { padding: 0 !important; }
-.mj-ctable--who tr.mj-ctable__label + tr td, .mj-ctable--who tr.mj-ctable__label + tr th { padding-top: 0.25rem !important; }
+// (user, 2026-12-09) every cell centred vertically and the same padding everywhere, so all one-line rows have one height
+.mj-ctable--who, .mj-ctable--bmi {
+  th, td { vertical-align: middle !important; }
+}
+@media (min-width: 761px) {
+  .mj-ctable--who {
+    thead th, tbody th, tbody td { padding: 0.75rem 1rem !important; }
+  }
+}
 
 // 1297589: accordions with a picture – body text starts under the heading text, centred vertically on the picture
 @media (min-width: 761px) {
