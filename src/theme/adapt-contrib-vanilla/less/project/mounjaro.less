@@ -1085,3 +1085,11 @@ html .mj-cards-2 .flipcard__item {
 .component__attribution-inner,
 .inline-caption,
 .flipcard__notes { font-weight: 700 !important; }
+
+// RT 1298312: the SURPASS-CVOT safety card reads like the other safety flippers of the series – text at the top,
+// same text size, line height and padding as a flipper slide
+.mj-card-single.mj-card-safety .flipcard__item-back {
+  justify-content: flex-start !important;
+  padding: 20px !important;
+  .flipcard__item-back-body { font-size: 17px !important; line-height: 27.2px !important; }
+}
