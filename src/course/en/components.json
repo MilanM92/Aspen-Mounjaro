@@ -5302,7 +5302,7 @@
     "_graphic": {
       "src": "course/en/images/mj3/fig_moa.png",
       "alt": "Mechanism of action of GLP-1 RA and dual GIP/GLP-1 agonists",
-      "attribution": "Mechanism of action of GLP-1 RA and dual GIP/GLP-1 agonists."
+      "attribution": "Mechanism of action of GLP-1 RA and dual GIP/GLP-1 agonists"
     },
     "_items": [
       {
@@ -5413,15 +5413,15 @@
         "_shouldBeSelected": false
       },
       {
-        "text": "The activity of tirzepatide on the GIP receptor is similar to native GIP hormone",
+        "text": "The activity of tirzepatide on the GIP receptor is similar to native GIP hormone.",
         "_shouldBeSelected": false
       },
       {
-        "text": "The activity of tirzepatide on the GLP-1 receptor is lower compared to native GLP-1 hormone",
+        "text": "The activity of tirzepatide on the GLP-1 receptor is lower compared to native GLP-1 hormone.",
         "_shouldBeSelected": false
       },
       {
-        "text": "All of the above are true",
+        "text": "All of the above are true.",
         "_shouldBeSelected": true
       }
     ],
@@ -5580,7 +5580,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "Estimated treatment differences in A1c reduction versus placebo were −1.91%, −1.93% and −2.11% for tirzepatide 5 mg, 10 mg and 15 mg, respectively.<br><br>Tirzepatide induced dose-dependent body weight loss ranging from 7.0 kg to 9.5 kg.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 40</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Placebo</th></tr></thead><tbody><tr><th scope='row'>A1c change from baseline (%)</th><td data-col='1'>−1.87</td><td data-col='2'>−1.89</td><td data-col='3'>−2.07</td><td data-col='4'>+0.04</td></tr><tr><th scope='row'>Patients with A1c &lt;7% (%)</th><td data-col='1'>86.8</td><td data-col='2'>91.5</td><td data-col='3'>87.9</td><td data-col='4'>19.6</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.0</td><td data-col='2'>−7.8</td><td data-col='3'>−9.5</td><td data-col='4'>−0.7</td></tr><tr><th scope='row'>Patients with weight loss ≥5% (%)</th><td data-col='1'>66.9</td><td data-col='2'>78.0</td><td data-col='3'>76.7</td><td data-col='4'>14.3</td></tr><tr><th scope='row'>Patients with weight loss ≥10% (%)</th><td data-col='1'>30.6</td><td data-col='2'>39.8</td><td data-col='3'>47.7</td><td data-col='4'>0.9</td></tr><tr><th scope='row'>Patients with weight loss ≥15% (%)</th><td data-col='1'>13.2</td><td data-col='2'>17.0</td><td data-col='3'>26.7</td><td data-col='4'>0.0</td></tr></tbody></table><p class='mj-table-caption'>TIR, tirzepatide. Changes in A1c and body weight are measured from baseline.</p>",
+    "body": "Estimated treatment differences in A1c reduction versus placebo were −1.91%, −1.93% and −2.11% for tirzepatide 5 mg, 10 mg and 15 mg, respectively.<br><br>Tirzepatide induced dose-dependent body weight loss ranging from 7.0 kg to 9.5 kg.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 40</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Placebo</th></tr></thead><tbody><tr><th scope='row'>A1c change from baseline (%)</th><td data-col='1'>1.87</td><td data-col='2'>−1.89</td><td data-col='3'>−2.07</td><td data-col='4'>+0.04</td></tr><tr><th scope='row'>Patients with A1c &lt;7% (%)</th><td data-col='1'>86.8</td><td data-col='2'>91.5</td><td data-col='3'>87.9</td><td data-col='4'>19.6</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.0</td><td data-col='2'>−7.8</td><td data-col='3'>−9.5</td><td data-col='4'>−0.7</td></tr><tr><th scope='row'>Patients with weight loss ≥5% (%)</th><td data-col='1'>66.9</td><td data-col='2'>78.0</td><td data-col='3'>76.7</td><td data-col='4'>14.3</td></tr><tr><th scope='row'>Patients with weight loss ≥10% (%)</th><td data-col='1'>30.6</td><td data-col='2'>39.8</td><td data-col='3'>47.7</td><td data-col='4'>0.9</td></tr><tr><th scope='row'>Patients with weight loss ≥15% (%)</th><td data-col='1'>13.2</td><td data-col='2'>17.0</td><td data-col='3'>26.7</td><td data-col='4'>0.0</td></tr></tbody></table><p class='mj-table-caption'>TIR, tirzepatide. Changes in A1c and body weight are measured from baseline.</p>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false

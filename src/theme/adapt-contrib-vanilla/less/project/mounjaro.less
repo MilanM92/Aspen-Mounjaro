@@ -1073,3 +1073,9 @@ html .mj-cards-2 .flipcard__item {
 }
 // the handle is drawn over the stop lines
 .mj-slider-text .slideritems__slider-input { position: relative; z-index: 1; }
+
+// RT 1298220: image captions in bold, without a closing full stop (figure captions, flipper figures, flip-card caption)
+.component__attribution,
+.component__attribution-inner,
+.inline-caption,
+.flipcard__notes { font-weight: 700 !important; }
