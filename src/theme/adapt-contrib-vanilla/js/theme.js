@@ -117,7 +117,24 @@ class Theme extends Backbone.Controller {
         comp.classList.add('mj-flipper-phonefit');
       });
     };
-    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); };
+    // RT 1297578: text sliders get a marker at every stop of the track, so it is clear where to drag to. The thumb of the
+    // range input is 25px wide (theme): stop i sits at 12.5px + (width − 25px) · i / (stops − 1).
+    const markSliders = () => document.querySelectorAll('.mj-slider-text .slideritems__slider').forEach(sl => {
+      const input = sl.querySelector('input[type=range]');
+      if (!input || sl.querySelector('.mj-slider-marks')) return;
+      const stops = (+input.max || 0) + 1;
+      if (stops < 2) return;
+      const marks = document.createElement('span');
+      marks.className = 'mj-slider-marks';
+      marks.setAttribute('aria-hidden', 'true');
+      for (let i = 0; i < stops; i++) {
+        const m = document.createElement('span');
+        m.style.left = `calc(12.5px + (100% - 25px) * ${i / (stops - 1)})`;
+        marks.appendChild(m);
+      }
+      input.insertAdjacentElement('afterend', marks);
+    });
+    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); markSliders(); };
     document.addEventListener('load', e => { if (e.target.closest && e.target.closest('.mj-photo-card, .flipper')) fitAll(); }, true);
     let timer;
     const later = () => { clearTimeout(timer); timer = setTimeout(fitAll, 150); };
@@ -179,9 +196,22 @@ class Theme extends Backbone.Controller {
       })
       .on('click', '.rt-zoom-layer', close)
       .on('keydown', e => { if (e.key === 'Escape') close(); });
+    // RT 1297565: the figures on flipper slides (Pathophysiology) are shown small and open large on a click. Caught in
+    // the capture phase, so the click enlarges the figure instead of turning the card to its next side.
+    const figSel = '.flipper-item-body img.mj-flipper-fig';
+    const onFig = e => {
+      const img = e.target.closest && e.target.closest(figSel);
+      if (!img) return;
+      if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      e.stopPropagation();
+      open(img);
+    };
+    document.addEventListener('click', onFig, true);
+    document.addEventListener('keydown', onFig, true);
     // keyboard access: the image is (re)rendered by React after postRender and revealed later by trickle,
     // so tag it whenever it appears in the page
-    const tag = () => $(selector).not('[role=button]').attr({ tabindex: 0, role: 'button', 'aria-label': 'Enlarge image' });
+    const tag = () => $(selector + ', ' + figSel).not('[role=button]').attr({ tabindex: 0, role: 'button', 'aria-label': 'Enlarge image' });
     new MutationObserver(tag).observe(document.body, { childList: true, subtree: true });
     this.listenTo(Adapt, 'router:location', close);
   }

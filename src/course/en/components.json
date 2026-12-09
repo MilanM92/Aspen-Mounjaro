@@ -82,7 +82,7 @@
     "_layout": "full",
     "title": "Pathophysiology",
     "displayTitle": "<span class='figma-eyebrow'>MOUNJARO</span><span class='title figma-title'>PATHOPHYSIOLOGY</span>",
-    "body": "",
+    "body": "Let’s now look at the pathophysiology underlying Type 1 DM, prediabetes, T2DM and LADA.",
     "instruction": "Select the pictures below until you have seen all the information for each category.",
     "_pageLevelProgress": {
       "_isEnabled": true
@@ -93,7 +93,7 @@
     "_parentId": "b-m1-03-11",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-title-on-box",
+    "_classes": "mj-title-on-box mj-photo-card mj-photo-card--sm",
     "_layout": "full",
     "title": "Type 1 DM",
     "displayTitle": "<span class='sub-title'>Type 1 DM</span>",
@@ -133,7 +133,7 @@
     "_parentId": "b-m1-03-12",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-title-on-box",
+    "_classes": "mj-title-on-box mj-photo-card mj-photo-card--sm",
     "_layout": "full",
     "title": "Prediabetes",
     "displayTitle": "<span class='sub-title'>Prediabetes</span>",
@@ -164,7 +164,7 @@
       },
       {
         "title": "",
-        "body": "Patients with prediabetes are asymptomatic but ~5–10 % progress to T2DM each year.",
+        "body": "Patients with prediabetes are asymptomatic but ~5–10% progress to T2DM each year.",
         "instruction": "Complete"
       }
     ],
@@ -178,7 +178,7 @@
     "_parentId": "b-m1-03-13",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-title-on-box",
+    "_classes": "mj-title-on-box mj-photo-card mj-photo-card--sm",
     "_layout": "full",
     "title": "T2DM",
     "displayTitle": "<span class='sub-title'>T2DM</span>",
@@ -209,12 +209,12 @@
       },
       {
         "title": "",
-        "body": "In healthy individuals:<ul><li>insulin is produced and secreted by beta-cells in the islets of Langerhans when blood glucose levels are high.</li><li>Insulin binds to the insulin receptor (IR), which allows uptake of glucose into tissues to be catabolised in the cell for ATP production, which provides the fuel for intracellular processes, or converted to either glycogen or fat for fuel storage after uptake.</li></ul>",
+        "body": "In healthy individuals:<ul><li>Insulin is produced and secreted by beta-cells in the islets of Langerhans when blood glucose levels are high.</li><li>Insulin binds to the insulin receptor (IR), which allows uptake of glucose into tissues to be catabolised in the cell for ATP production, which provides the fuel for intracellular processes, or converted to either glycogen or fat for fuel storage after uptake.</li></ul>",
         "instruction": "Next"
       },
       {
         "title": "",
-        "body": "In individuals with T2D:<ul><li>beta-cells have impaired function which results in markedly reduced insulin levels in circulation, while insulin resistance of the peripheral tissue impairs the action of insulin, resulting in reduced uptake of glucose from circulation.</li><li>Inappropriate glucagon secretion, diminished incretin hormone action, increased proinsulin secretion, impaired pancreatic islet neural regulation, and islet amyloid deposition are all characteristic of T2D.</li><li>The incretin effect is greatly diminished in T2D where GLP-1 and GIP account for &lt;20 % of the insulin release after glucose ingestion in patients, believed to be due to dysfunctional beta-cells.</li></ul>",
+        "body": "In individuals with T2D:<ul><li>Beta-cells have impaired function which results in markedly reduced insulin levels in circulation, while insulin resistance of the peripheral tissue impairs the action of insulin, resulting in reduced uptake of glucose from circulation.</li><li>Inappropriate glucagon secretion, diminished incretin hormone action, increased proinsulin secretion, impaired pancreatic islet neural regulation, and islet amyloid deposition are all characteristic of T2D.</li><li>The incretin effect is greatly diminished in T2D where GLP-1 and GIP account for &lt;20% of the insulin release after glucose ingestion in patients, believed to be due to dysfunctional beta-cells.</li></ul>",
         "instruction": "Next"
       },
       {
@@ -233,7 +233,7 @@
     "_parentId": "b-m1-03-14",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-title-on-box",
+    "_classes": "mj-title-on-box mj-photo-card mj-photo-card--sm",
     "_layout": "full",
     "title": "LADA",
     "displayTitle": "<span class='sub-title'>LADA</span>",
@@ -312,19 +312,19 @@
     "_recordInteraction": true,
     "_items": [
       {
-        "text": "Type 1 Diabetes Mellitus can be described as autoimmune destruction of beta cells.",
+        "text": "<b>Type 1 Diabetes Mellitus</b> can be described as autoimmune destruction of beta cells.",
         "_shouldBeSelected": false
       },
       {
-        "text": "In <b>prediabetes</b>, fasting plasma glucose levels are typically 6.1–6.9 mmol/L",
+        "text": "In <b>prediabetes</b>, fasting plasma glucose levels are typically 6.1–6.9 mmol/L.",
         "_shouldBeSelected": false
       },
       {
-        "text": "GLP‑1 and GIP, which accounts for &lt;20 % of insulin release after glucose ingestion, are greatly diminished in <b>T2DM</b>.",
+        "text": "GLP‑1 and GIP, which accounts for &lt;20% of insulin release after glucose ingestion, are greatly diminished in <b>T2DM</b>.",
         "_shouldBeSelected": false
       },
       {
-        "text": "Family history of Type 1 Diabetes increases risk of <b>LADA</b> by 10‑fold",
+        "text": "Family history of Type 1 Diabetes increases risk of <b>LADA</b> by 10‑fold.",
         "_shouldBeSelected": true
       }
     ],
@@ -378,7 +378,7 @@
     "_layout": "full",
     "title": "Aetiology",
     "displayTitle": "<span class='sub-title'>Aetiology</span>",
-    "body": "",
+    "body": "Let’s now look at the genetic and environmental factors that contribute to the development of diabetes.",
     "instruction": "Select the headings below to learn more.",
     "_setCompletionOn": "allItems",
     "_groups": [
@@ -433,7 +433,7 @@
       {
         "_group": 2,
         "title": "",
-        "body": "The impact on the development of T1DM of virus exposure, lifestyle choices, weight gain and psychological stress has been <b>difficult to map.</b>",
+        "body": "The impact on the development of T1DM of virus exposure, lifestyle choices, weight gain and psychological stress has been <b>difficult to map</b>.",
         "_graphic": {
           "src": "",
           "alt": ""
@@ -443,22 +443,12 @@
       {
         "_group": 2,
         "title": "",
-        "body": "T2DM has been linked to a number of factors.<ul><li><b>Excess weight</b> is the strongest risk factor; obesity is associated with a seven-fold increased risk.</li><li><b>Sedentary time</b> and hours of TV viewing is positively associated with incidence of T2DM, while physical activity is associated with a reduced risk.</li><li><b>Smokers</b> have excess risk that increases in a dose-response manner by number of cigarettes.</li><li><b>Diet choices</b> (regardless of BMI) has shown to impact risk. T2DM risk is reduced by diets rich in whole grain, fruit and vegetables, alcohol (moderate vs. no intake) and coffee. An increased risk is associated with consumption of sugar-sweetened beverages, red and processed meat.</li></ul>",
+        "body": "T2DM has been linked to a number of factors:<ul><li><b>Excess weight</b> is the strongest risk factor; obesity is associated with a seven-fold increased risk.</li><li><b>Sedentary time</b> and hours of TV viewing is positively associated with incidence of T2DM, while physical activity is associated with a reduced risk.</li><li><b>Smokers</b> have excess risk that increases in a dose-response manner by number of cigarettes.</li><li><b>Diet choices</b> (regardless of BMI) has shown to impact risk. T2DM risk is reduced by diets rich in whole grain, fruit and vegetables, alcohol (moderate vs. no intake) and coffee. An increased risk is associated with consumption of sugar-sweetened beverages, red and processed meat.</li></ul>",
         "_graphic": {
           "src": "",
           "alt": ""
         },
         "_classes": ""
-      },
-      {
-        "_group": 2,
-        "title": "",
-        "body": "",
-        "_graphic": {
-          "src": "course/en/images/mj1/card_2639253211.jpg",
-          "alt": "Nutritionist measuring a woman’s waist"
-        },
-        "_classes": "mj-group-img"
       }
     ],
     "_pageLevelProgress": {
@@ -578,7 +568,7 @@
     "_layout": "full",
     "title": "Diagnostic criteria per WHO 2006/2011 and ADA 2019 recommendations",
     "displayTitle": "<span class='mj-table-title'>Diagnostic criteria per WHO 2006/2011 and ADA 2019 recommendations</span>",
-    "body": "<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>WHO</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>ADA</span></label></div><table class='dosing-table mj-ctable mj-ctable--who'><thead><tr class='dosing-head'><th scope='col'>Diagnosis/<wbr>measurement</th><th scope='col' data-col='1'>WHO 2006/2011</th><th scope='col' data-col='2'>ADA 2019</th></tr></thead><tbody><tr class='mj-ctable__section'><th scope='row'>DM</th><td data-col='1'></td><td data-col='2'></td></tr><tr class=''><th scope='row'>A1c</th><td data-col='1'><b>Can be used</b><br>If measured, ≥6.5%<br>(48 mmol/mol)</td><td data-col='2'><b>Recommended</b><br>≥6.5%<br>(48 mmol/mol)</td></tr><tr class=''><th scope='row'>FPG</th><td data-col='1'><b>Recommended</b><br>≥7.0 mmol/L</td><td data-col='2'><br>≥7.0 mmol/L</td></tr><tr class='mj-ctable__row--bottom'><th scope='row'>2hPG</th><td data-col='1'>or<br>≥11.1 mmol/L</td><td data-col='2'>or<br>≥11.1 mmol/L</td></tr><tr class=''><th scope='row'>RPG</th><td data-col='1'>Symptoms plus<br>≥11.1 mmol/L</td><td data-col='2'>Symptoms plus<br>≥11.1 mmol/L</td></tr><tr class='mj-ctable__section'><th scope='row'>IGT</th><td data-col='1'></td><td data-col='2'></td></tr><tr class=''><th scope='row'>FPG</th><td data-col='1'>&lt;7.0 mmol/L</td><td data-col='2'>&lt;7.0 mmol/L</td></tr><tr class=''><th scope='row'>2hPG</th><td data-col='1'>≥7.8 to &lt;11.1 mmol/L</td><td data-col='2'>≥7.8 to &lt;11.0 mmol/L</td></tr><tr class='mj-ctable__section'><th scope='row'>IFG</th><td data-col='1'></td><td data-col='2'></td></tr><tr class=''><th scope='row'>FPG</th><td data-col='1'>6.1–6.9 mmol/L</td><td data-col='2'>5.6–6.9 mmol/L</td></tr><tr class=''><th scope='row'>2hPG</th><td data-col='1'>&lt;7.8 mmol/L</td><td data-col='2'>&lt;7.8 mmol/L</td></tr></tbody></table><p class='mj-table-caption'>2hPG = 2 h plasma glucose; ADA = American Diabetes Association; DM = diabetes mellitus; FPG = fasting plasma glucose; IFG = impaired fasting glycaemia; IGT = impaired glucose tolerance; A1c = haemoglobin A1c; RPG = random plasma glucose; WHO = World Health Organization.</p>",
+    "body": "<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>WHO</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>ADA</span></label></div><table class='dosing-table mj-ctable mj-ctable--who'><thead><tr class='dosing-head'><th scope='col'>Diagnosis/<wbr>measurement</th><th scope='col' data-col='1'>WHO 2006/2011</th><th scope='col' data-col='2'>ADA 2019</th></tr></thead><tbody><tr class='mj-ctable__section'><th scope='row'>DM</th><td data-col='1'></td><td data-col='2'></td></tr><tr class='mj-ctable__label'><th scope='row'></th><td data-col='1'><b>Can be used</b></td><td data-col='2'><b>Recommended</b></td></tr><tr class=''><th scope='row'>A1c</th><td data-col='1'>If measured, ≥6.5% (48 mmol/mol)</td><td data-col='2'>≥6.5% (48 mmol/mol)</td></tr><tr class='mj-ctable__label'><th scope='row'></th><td data-col='1'><b>Recommended</b></td><td data-col='2'></td></tr><tr class=''><th scope='row'>FPG</th><td data-col='1'>≥7.0 mmol/L</td><td data-col='2'>≥7.0 mmol/L</td></tr><tr class='mj-ctable__label'><th scope='row'></th><td data-col='1'><b>or</b></td><td data-col='2'><b>or</b></td></tr><tr class=''><th scope='row'>2hPG</th><td data-col='1'>≥11.1 mmol/L</td><td data-col='2'>≥11.1 mmol/L</td></tr><tr class=''><th scope='row'>RPG</th><td data-col='1'>Symptoms plus<br>≥11.1 mmol/L</td><td data-col='2'>Symptoms plus<br>≥11.1 mmol/L</td></tr><tr class='mj-ctable__section'><th scope='row'>IGT</th><td data-col='1'></td><td data-col='2'></td></tr><tr class=''><th scope='row'>FPG</th><td data-col='1'>&lt;7.0 mmol/L</td><td data-col='2'>&lt;7.0 mmol/L</td></tr><tr class=''><th scope='row'>2hPG</th><td data-col='1'>≥7.8 to &lt;11.1 mmol/L</td><td data-col='2'>≥7.8 to &lt;11.0 mmol/L</td></tr><tr class='mj-ctable__section'><th scope='row'>IFG</th><td data-col='1'></td><td data-col='2'></td></tr><tr class=''><th scope='row'>FPG</th><td data-col='1'>6.1–6.9 mmol/L</td><td data-col='2'>5.6–6.9 mmol/L</td></tr><tr class=''><th scope='row'>2hPG</th><td data-col='1'>&lt;7.8 mmol/L</td><td data-col='2'>&lt;7.8 mmol/L</td></tr></tbody></table><p class='mj-table-caption'>2hPG = 2 h plasma glucose; ADA = American Diabetes Association; DM = diabetes mellitus; FPG = fasting plasma glucose; IFG = impaired fasting glycaemia; IGT = impaired glucose tolerance; A1c = haemoglobin A1c; RPG = random plasma glucose; WHO = World Health Organization.</p>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": true
@@ -707,7 +697,7 @@
       {
         "tabTitle": "T2DM",
         "title": "",
-        "body": "Type 2 diabetes mellitus (T2DM), accounting for more than 90 % of all diabetes cases, is the most common form of the disease.<ul><li>Global data from 2021 shows that T2DM affected 506.0&nbsp;million individuals, with 23.9&nbsp;million new cases, 1.6&nbsp;million deaths, and 75.3&nbsp;million DALYs.</li><li>The global prevalence rates increased by 290.5 % from 1990.</li><li>Although men are more at risk of developing T2DM, women are more at risk of dying from T2DM&#8209;related conditions.</li></ul>",
+        "body": "Type 2 diabetes mellitus (T2DM), accounting for more than 90% of all diabetes cases, is the most common form of the disease.<ul><li>Global data from 2021 shows that T2DM affected 506.0&nbsp;million individuals, with 23.9&nbsp;million new cases, 1.6&nbsp;million deaths, and 75.3&nbsp;million DALYs.</li><li>The global prevalence rates increased by 290.5% from 1990.</li><li>Although men are more at risk of developing T2DM, women are more at risk of dying from T2DM&#8209;related conditions.</li></ul>",
         "_classes": "",
         "_graphic": {
           "alt": "Woman using a lancet pen to test her blood sugar",
@@ -875,7 +865,7 @@
     "_layout": "left",
     "title": "c-m1-05-05t",
     "displayTitle": "",
-    "body": "Studies on the <b>progression of pre-diabetes to overt disease</b> observed that 8.1 % of subjects whose initial abnormal fasting glucose was 5.6-6.0 mmol/L and 24.3 % of subjects whose initial abnormal fasting glucose was 6.1-6.9 mmol/L developed diabetes over an average of 29.0 months.<br><br>As beta-cell function continues to decline, failure of monotherapy is also observed.",
+    "body": "Studies on the <b>progression of pre-diabetes to overt disease</b> observed that 8.1% of subjects whose initial abnormal fasting glucose was 5.6-6.0 mmol/L and 24.3% of subjects whose initial abnormal fasting glucose was 6.1-6.9 mmol/L developed diabetes over an average of 29.0 months.<br><br>As beta-cell function continues to decline, failure of monotherapy is also observed.",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -911,7 +901,7 @@
     "_layout": "full",
     "title": "Knowledge Check",
     "displayTitle": "<span class='title'>KNOWLEDGE CHECK</span>",
-    "body": "",
+    "body": "Complete the three sentences below.",
     "instruction": "Select the correct option, then submit to review your answer.",
     "_attempts": 1,
     "_shouldDisplayAttempts": false,
@@ -1128,12 +1118,12 @@
     "_component": "text",
     "_classes": "mj-rtable-wrap",
     "_layout": "full",
-    "title": "Complication prevalence in newly diagnosed type 2 diabetes",
-    "displayTitle": "<span class='mj-table-title'>Complication prevalence in newly diagnosed type 2 diabetes</span>",
-    "body": "<p>A meta-analysis of people with newly diagnosed type 2 diabetes reported the following complication prevalence rates.</p><p class='mj-inline-instruction'>Select the headings below to learn more.</p><table class='dosing-table mj-rtable'><thead><tr class='dosing-head'><th scope='col'>Complication</th><th scope='col'>Prevalence</th></tr></thead><tbody><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Diabetic retinopathy</button></th><td><span class='mj-rtable__val'>2% to 33%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Diabetic nephropathy</button></th><td><span class='mj-rtable__val'>1% to 63%</span></td></tr><tr class='mj-rtable__row mj-rtable__row--sub'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Microalbuminuria</button></th><td><span class='mj-rtable__val'>10% to over 50%</span></td></tr><tr class='mj-rtable__row mj-rtable__row--sub'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Macroalbuminuria</button></th><td><span class='mj-rtable__val'>1% to 24%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Peripheral neuropathy</button></th><td><span class='mj-rtable__val'>3% to 65%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Myocardial infarction (MI)</button></th><td><span class='mj-rtable__val'>7%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Ischaemic heart disease (IHD)</button></th><td><span class='mj-rtable__val'>1% to 27%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Peripheral arterial disease (PAD)</button></th><td><span class='mj-rtable__val'>1% to 40%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Stroke</button></th><td><span class='mj-rtable__val'>0% to 5%</span></td></tr></tbody></table>",
+    "title": "c-m1-05-08",
+    "displayTitle": "",
+    "body": "<p>A meta-analysis of people with newly diagnosed type 2 diabetes reported the following complication prevalence rates:</p><p class='mj-inline-instruction'>Select the headings below to learn more.</p><table class='dosing-table mj-rtable'><thead><tr class='dosing-head'><th scope='col'>Complication</th><th scope='col'>Prevalence</th></tr></thead><tbody><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Diabetic retinopathy</button></th><td><span class='mj-rtable__val'>2% to 33%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Diabetic nephropathy</button></th><td><span class='mj-rtable__val'>1% to 63%</span></td></tr><tr class='mj-rtable__row mj-rtable__row--sub'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Microalbuminuria</button></th><td><span class='mj-rtable__val'>10% to over 50%</span></td></tr><tr class='mj-rtable__row mj-rtable__row--sub'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Macroalbuminuria</button></th><td><span class='mj-rtable__val'>1% to 24%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Peripheral neuropathy</button></th><td><span class='mj-rtable__val'>3% to 65%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Myocardial infarction (MI)</button></th><td><span class='mj-rtable__val'>7%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Ischaemic heart disease (IHD)</button></th><td><span class='mj-rtable__val'>1% to 27%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Peripheral arterial disease (PAD)</button></th><td><span class='mj-rtable__val'>1% to 40%</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Stroke</button></th><td><span class='mj-rtable__val'>0% to 5%</span></td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
-      "_isEnabled": true
+      "_isEnabled": false
     }
   },
   {
@@ -1141,11 +1131,11 @@
     "_parentId": "b-m1-05-09",
     "_type": "component",
     "_component": "flowItems",
-    "_classes": "figma-flow figma-flow--3",
+    "_classes": "figma-flow figma-flow--4",
     "_layout": "full",
     "title": "c-m1-05-09",
     "displayTitle": "",
-    "body": "<ul><li>The lifetime risk for foot ulceration in diabetes patients ranges from 10 % to 25 %.</li></ul>",
+    "body": "",
     "instruction": "Select the button below until you have opened all the points.",
     "_setCompletionOn": "allItems",
     "_isSequential": true,
@@ -1173,6 +1163,27 @@
       }
     },
     "_items": [
+      {
+        "title": "",
+        "body": "",
+        "_graphic": {
+          "alt": "",
+          "large": "",
+          "small": ""
+        },
+        "_classes": "",
+        "_items": [
+          {
+            "title": "",
+            "body": "The lifetime risk for foot ulceration in diabetes patients ranges from 10% to 25%.",
+            "_graphic": {
+              "alt": "",
+              "large": "",
+              "small": ""
+            }
+          }
+        ]
+      },
       {
         "title": "",
         "body": "",
@@ -1227,7 +1238,7 @@
         "_items": [
           {
             "title": "",
-            "body": "Being overweight (high BMI) was the cause of 32.84 % of DALYs in adolescents with T2DM.",
+            "body": "Being overweight (high BMI) was the cause of 32.84% of DALYs in adolescents with T2DM.",
             "_graphic": {
               "alt": "",
               "large": "",
@@ -1304,7 +1315,7 @@
     "_parentId": "b-m1-06-03",
     "_type": "component",
     "_component": "narrative",
-    "_classes": "figma-narrative",
+    "_classes": "figma-narrative mj-narrative-text",
     "_layout": "full",
     "title": "Pathophysiology",
     "displayTitle": "<span class='sub-title'>Pathophysiology</span>",
@@ -1492,7 +1503,7 @@
     "_items": [
       {
         "title": "Genetics",
-        "body": "Twin and family studies estimate that 40 %-70 % of obesity risk is heritable. Interestingly, recent studies revealed that high genetic risk can be attenuated by healthy lifestyle factors.",
+        "body": "Twin and family studies estimate that 40%-70% of obesity risk is heritable. Interestingly, recent studies revealed that high genetic risk can be attenuated by healthy lifestyle factors.",
         "_imageAlignment": "right",
         "_graphic": {
           "src": "course/en/images/mj1/card_1318903193.jpg",
@@ -1503,7 +1514,7 @@
       },
       {
         "title": "Ultra-processed diet",
-        "body": "Ultra-processed foods, which constitute &gt;60 % of calories in high-income countries, are engineered to override satiety signals through high palatability and low fibre content.",
+        "body": "Ultra-processed foods, which constitute &gt;60% of calories in high-income countries, are engineered to override satiety signals through high palatability and low fibre content.",
         "_imageAlignment": "right",
         "_graphic": {
           "src": "course/en/images/mj1/card_676030501.jpg",
@@ -1592,7 +1603,7 @@
           "alt": "Doctor checking a patient’s blood pressure"
         },
         "backTitle": "",
-        "backBody": "~30 % of those classified as obese with BMI only are metabolically healthy."
+        "backBody": "~30% of those classified as obese with BMI only are metabolically healthy."
       },
       {
         "frontImage": {
@@ -1600,7 +1611,7 @@
           "alt": "Body composition test machine"
         },
         "backTitle": "",
-        "backBody": "~20 % of people with normal BMI have high visceral fat and insulin resistance."
+        "backBody": "~20% of people with normal BMI have high visceral fat and insulin resistance."
       }
     ],
     "_pageLevelProgress": {
@@ -1924,7 +1935,7 @@
       {
         "tabTitle": "High-income countries",
         "title": "",
-        "body": "Prevalence is higher in high-income countries (average of 60 %).",
+        "body": "Prevalence is higher in high-income countries (average of 60%).",
         "_classes": "",
         "_graphic": {
           "alt": "Tape measure and bathroom scale",
@@ -1944,7 +1955,7 @@
       {
         "tabTitle": "Trend since 1990",
         "title": "",
-        "body": "Amongst this young age group, 11.2 % of individuals were overweight, while 6.9 % were regarded obese, with the latter rate being a 236.9 % increase in prevalence since 1990.",
+        "body": "Amongst this young age group, 11.2% of individuals were overweight, while 6.9% were regarded obese, with the latter rate being a 236.9% increase in prevalence since 1990.",
         "_classes": "",
         "_graphic": {
           "alt": "Girl weighing herself on scales",
@@ -1954,7 +1965,7 @@
       {
         "tabTitle": "Outlook to 2050",
         "title": "",
-        "body": "Obesity levels in individuals aged 5 years–14 years are estimated to increase to 15.6 % by 2050.",
+        "body": "Obesity levels in individuals aged 5 years–14 years are estimated to increase to 15.6% by 2050.",
         "_classes": "",
         "_graphic": {
           "alt": "Doctor analysing healthcare data on a laptop",
@@ -2420,7 +2431,7 @@
     "_layout": "left",
     "title": "Question 4",
     "displayTitle": "Question 4",
-    "body": "If T1DM is suspected, which test(s) should also be performed?",
+    "body": "If T1DM is expected, which test(s) should also be performed?",
     "instruction": "Select the correct answer and submit your response.",
     "ariaQuestion": "Select the correct answer and submit your response.",
     "_attempts": 1,
@@ -2516,15 +2527,15 @@
     "_recordInteraction": true,
     "_items": [
       {
-        "text": "13 %",
+        "text": "13%",
         "_shouldBeSelected": true
       },
       {
-        "text": "26 %",
+        "text": "26%",
         "_shouldBeSelected": false
       },
       {
-        "text": "32 %",
+        "text": "32%",
         "_shouldBeSelected": false
       }
     ],
@@ -2652,14 +2663,14 @@
     "title": "Question 7",
     "displayTitle": "Question 7",
     "body": "Which statements about adolescent diabetes prevalence are <b>not</b> correct?",
-    "instruction": "Select the correct answer and submit your response.",
-    "ariaQuestion": "Select the correct answer and submit your response.",
+    "instruction": "Select all that apply and submit your response.",
+    "ariaQuestion": "Select all that apply and submit your response.",
     "_attempts": 1,
     "_shouldDisplayAttempts": false,
     "_isRandom": false,
     "_hasItemScoring": false,
     "_questionWeight": 1,
-    "_selectable": 1,
+    "_selectable": 3,
     "_canShowModelAnswer": false,
     "_canShowFeedback": false,
     "_canShowMarking": false,
@@ -2729,14 +2740,14 @@
     "title": "Question 8",
     "displayTitle": "Question 8",
     "body": "Which are macrovascular complications of diabetes?",
-    "instruction": "Select the correct answer and submit your response.",
-    "ariaQuestion": "Select the correct answer and submit your response.",
+    "instruction": "Select all that apply and submit your response.",
+    "ariaQuestion": "Select all that apply and submit your response.",
     "_attempts": 1,
     "_shouldDisplayAttempts": false,
     "_isRandom": false,
     "_hasItemScoring": false,
     "_questionWeight": 1,
-    "_selectable": 1,
+    "_selectable": 3,
     "_canShowModelAnswer": false,
     "_canShowFeedback": false,
     "_canShowMarking": false,
@@ -2744,18 +2755,14 @@
     "_items": [
       {
         "text": "Stroke",
-        "_shouldBeSelected": false
+        "_shouldBeSelected": true
       },
       {
         "text": "Myocardial infarction",
-        "_shouldBeSelected": false
+        "_shouldBeSelected": true
       },
       {
         "text": "Peripheral vascular disease",
-        "_shouldBeSelected": false
-      },
-      {
-        "text": "All above statements are correct",
         "_shouldBeSelected": true
       }
     ],
@@ -3026,7 +3033,7 @@
     "_parentId": "b-m2-01-02",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card",
+    "_classes": "mj-photo-card mj-photo-card--sm",
     "_layout": "full",
     "title": "c-m2-01-02",
     "displayTitle": "",
@@ -3315,7 +3322,7 @@
     "_layout": "full",
     "title": "Knowledge Check",
     "displayTitle": "<span class='title'>KNOWLEDGE CHECK</span>",
-    "body": "Identify the false statement.<br><br><b>Oral T2DM treatments have multiple benefits.</b>",
+    "body": "Identify the false statements.<br><br><b>Oral T2DM treatments have multiple benefits. It can…</b>",
     "instruction": "Select the false option, then submit to review your answer.",
     "ariaQuestion": "Select the false option, then submit to review your answer.",
     "_attempts": 1,
@@ -3330,15 +3337,15 @@
     "_recordInteraction": true,
     "_items": [
       {
-        "text": "Enhance pancreatic secretion of insulin (secretagogues)",
+        "text": "enhance pancreatic secretion of insulin (secretagogues)",
         "_shouldBeSelected": false
       },
       {
-        "text": "Desensitise peripheral tissues to insulin",
+        "text": "desensitise peripheral tissues to insulin",
         "_shouldBeSelected": true
       },
       {
-        "text": "Impair GI absorption of glucose or increase glycosuria",
+        "text": "impair GI absorption of glucose or increase glycosuria",
         "_shouldBeSelected": false
       }
     ],
@@ -3574,7 +3581,7 @@
     "_layout": "full",
     "title": "ADA Standards of Care in Diabetes (2026)",
     "displayTitle": "<span class='sub-title'>ADA Standards of Care in Diabetes (2026)</span>",
-    "body": "<ul><li>Recommended as a preferred treatment in T2DM patients who are overweight or obese.</li></ul>",
+    "body": "",
     "instruction": "",
     "_setCompletionOn": "allItems",
     "_isSequential": true,
@@ -3602,6 +3609,27 @@
       }
     },
     "_items": [
+      {
+        "title": "",
+        "body": "",
+        "_graphic": {
+          "alt": "",
+          "large": "",
+          "small": ""
+        },
+        "_classes": "mj-flow-lead",
+        "_items": [
+          {
+            "title": "",
+            "body": "<ul><li>Recommended as a preferred treatment in T2DM patients who are overweight or obese.</li></ul>",
+            "_graphic": {
+              "alt": "",
+              "large": "",
+              "small": ""
+            }
+          }
+        ]
+      },
       {
         "title": "",
         "body": "",
@@ -3635,7 +3663,7 @@
         "_items": [
           {
             "title": "",
-            "body": "<ul><li>For children and adolescents: metformin remains first-line treatment for T2DM, with insulin if insulin is insufficient or child presents with ketoacidosis or marked hyperglycaemia (A1c ≥8.5 % / ≥69 mmol/mol) at diagnosis. If treatment targets aren’t met, treatment can be intensified with GLP-1 RAs or SGLT2is. (Guidelines updated prior to product label inclusion for younger patients)</li></ul>",
+            "body": "<ul><li>For children and adolescents: metformin remains first-line treatment for T2DM, with insulin if insulin is insufficient or child presents with ketoacidosis or marked hyperglycaemia (A1c ≥8.5% / ≥69 mmol/mol) at diagnosis. If treatment targets aren’t met, treatment can be intensified with GLP-1 RAs or SGLT2is. (Guidelines updated prior to product label inclusion for younger patients)</li></ul>",
             "_graphic": {
               "alt": "",
               "large": "",
@@ -3658,7 +3686,7 @@
     "_layout": "full",
     "title": "ADA/EASD Consensus Report (2022)",
     "displayTitle": "<span class='sub-title'>ADA/EASD Consensus Report (2022)</span>",
-    "body": "<ul><li>Demonstrates superior A1c reduction compared to GLP‑1 RAs.</li></ul>",
+    "body": "",
     "instruction": "",
     "_setCompletionOn": "allItems",
     "_isSequential": true,
@@ -3694,11 +3722,11 @@
           "large": "",
           "small": ""
         },
-        "_classes": "",
+        "_classes": "mj-flow-lead",
         "_items": [
           {
             "title": "",
-            "body": "<ul><li>Produces 10 % – 15 % weight loss, with potential for remission of diabetes.</li><li>Recommended for T2DM patients with obesity, inadequate glycaemic control, or high cardiovascular risk.</li></ul>",
+            "body": "<ul><li>Demonstrates superior A1c reduction compared to GLP‑1 RAs.</li></ul>",
             "_graphic": {
               "alt": "",
               "large": "",
@@ -3719,7 +3747,28 @@
         "_items": [
           {
             "title": "",
-            "body": "<ul><li>For children and adolescents: metformin remains first-line treatment for T2DM, with insulin if insulin is insufficient or child presents with ketosis, ketoacidosis, or marked hyperglycaemia (A1c ≥8.5 % – 9 %) at diagnosis.</li></ul>",
+            "body": "<ul><li>Produces 10% – 15% weight loss, with potential for remission of diabetes.</li><li>Recommended for T2DM patients with obesity, inadequate glycaemic control, or high cardiovascular risk.</li></ul>",
+            "_graphic": {
+              "alt": "",
+              "large": "",
+              "small": ""
+            }
+          }
+        ]
+      },
+      {
+        "title": "",
+        "body": "",
+        "_graphic": {
+          "alt": "",
+          "large": "",
+          "small": ""
+        },
+        "_classes": "",
+        "_items": [
+          {
+            "title": "",
+            "body": "<ul><li>For children and adolescents: metformin remains first-line treatment for T2DM, with insulin if insulin is insufficient or child presents with ketosis, ketoacidosis, or marked hyperglycaemia (A1c ≥8.5% – 9%) at diagnosis.</li></ul>",
             "_graphic": {
               "alt": "",
               "large": "",
@@ -3742,7 +3791,7 @@
     "_layout": "full",
     "title": "IDF Global Clinical Practice Recommendations (2025)",
     "displayTitle": "<span class='sub-title'>IDF Global Clinical Practice Recommendations (2025)</span>",
-    "body": "<ul><li>Combined GLP‑1 and GIP receptor activation for enhanced metabolic outcomes.</li></ul>",
+    "body": "",
     "instruction": "",
     "_setCompletionOn": "allItems",
     "_isSequential": true,
@@ -3770,6 +3819,27 @@
       }
     },
     "_items": [
+      {
+        "title": "",
+        "body": "",
+        "_graphic": {
+          "alt": "",
+          "large": "",
+          "small": ""
+        },
+        "_classes": "mj-flow-lead",
+        "_items": [
+          {
+            "title": "",
+            "body": "<ul><li>Combined GLP‑1 and GIP receptor activation for enhanced metabolic outcomes.</li></ul>",
+            "_graphic": {
+              "alt": "",
+              "large": "",
+              "small": ""
+            }
+          }
+        ]
+      },
       {
         "title": "",
         "body": "",
@@ -3822,7 +3892,7 @@
     "_parentId": "b-m2-02-08",
     "_type": "component",
     "_component": "flowItems",
-    "_classes": "figma-flow figma-flow--1",
+    "_classes": "figma-flow figma-flow--1 mj-flow-lead--empty",
     "_layout": "full",
     "title": "ISPAD Clinical Practice Consensus Guidelines T2DM in Children and Adolescents (2024)",
     "displayTitle": "<span class='sub-title'>ISPAD Clinical Practice Consensus Guidelines T2DM in Children and Adolescents (2024)</span>",
@@ -3862,11 +3932,32 @@
           "large": "",
           "small": ""
         },
+        "_classes": "mj-flow-lead",
+        "_items": [
+          {
+            "title": "",
+            "body": "",
+            "_graphic": {
+              "alt": "",
+              "large": "",
+              "small": ""
+            }
+          }
+        ]
+      },
+      {
+        "title": "",
+        "body": "",
+        "_graphic": {
+          "alt": "",
+          "large": "",
+          "small": ""
+        },
         "_classes": "",
         "_items": [
           {
             "title": "",
-            "body": "<ul><li>For children and adolescents: Metformin as first-line treatment.</li><li>If a A1c of &lt;6.5 % (53 mmol/mol) is not attained, GLP-1 RA and/or SGLT-2 inhibitor medications should be considered, especially in the presence of comorbid complications.</li></ul>",
+            "body": "<ul><li>For children and adolescents: Metformin as first-line treatment.</li><li>If a A1c of &lt;6.5% (53 mmol/mol) is not attained, GLP-1 RA and/or SGLT-2 inhibitor medications should be considered, especially in the presence of comorbid complications.</li></ul>",
             "_graphic": {
               "alt": "",
               "large": "",
@@ -4011,8 +4102,8 @@
     "_component": "groupItems",
     "_classes": "gruopItems_img mj-agents",
     "_layout": "full",
-    "title": "Treatment options",
-    "displayTitle": "<span class='mj-table-title'>Treatment options</span>",
+    "title": "c-m2-03-03",
+    "displayTitle": "",
     "body": "Registered treatment options differ between territories, always refer to local product labels for full prescribing information.",
     "instruction": "Select the headings below to learn more.<span class='mj-agent-label'>Agent (therapeutic class/action)</span>",
     "_setCompletionOn": "allItems",
@@ -4147,7 +4238,7 @@
       }
     ],
     "_pageLevelProgress": {
-      "_isEnabled": true
+      "_isEnabled": false
     }
   },
   {
@@ -4234,7 +4325,7 @@
     "_items": [
       {
         "title": "ADA Pharmacologic Treatment of Obesity in Adults: Standards of Care in Overweight and Obesity (2026)",
-        "body": "<ul><li>Obesity medications are recommended with lifestyle therapy.</li><li>Treatment goals: ≥5 % weight loss for health benefits, ≥10 % –15 % for disease modification (e.g., HFpEF, MASH, OSA).</li><li>In adults with overweight or obesity and T2DM, BP, OSA, MASH, and ASCVD, GLP-1 agonists or dual GLP-1/GIP agonists are preferred.</li><li>Tirzepatide: placebo‑subtracted weight loss ~16.2 %, with demonstrated benefit in T2D, BP, OSA, MASH, and ASCVD.</li><li>Semaglutide: ~11.9 % weight loss, strong evidence for T2D remission and CV benefit.</li></ul>",
+        "body": "<ul><li>Obesity medications are recommended with lifestyle therapy.</li><li>Treatment goals: ≥5% weight loss for health benefits, ≥10% –15% for disease modification (e.g., HFpEF, MASH, OSA).</li><li>In adults with overweight or obesity and T2DM, BP, OSA, MASH, and ASCVD, GLP-1 agonists or dual GLP-1/GIP agonists are preferred.</li><li>Tirzepatide: placebo‑subtracted weight loss ~16.2%, with demonstrated benefit in T2D, BP, OSA, MASH, and ASCVD.</li><li>Semaglutide: ~11.9% weight loss, strong evidence for T2D remission and CV benefit.</li></ul>",
         "_imageAlignment": "full",
         "_graphic": {
           "src": "",
@@ -4535,7 +4626,7 @@
     "_layout": "left",
     "title": "Question 2",
     "displayTitle": "Question 2",
-    "body": "Which statements about metformin are correct?",
+    "body": "Which statement about metformin is correct?",
     "instruction": "Select the correct answer and submit your response.",
     "ariaQuestion": "Select the correct answer and submit your response.",
     "_attempts": 1,
@@ -5516,7 +5607,7 @@
       },
       {
         "title": "",
-        "body": "Frequent adverse events with tirzepatide were mild to moderate and transient gastrointestinal events:<ul><li>Nausea: 12 % – 18 % vs 6 % with tirzepatide and placebo respectively.</li><li>Diarrhoea: 12 % – 14 % vs 8 %.</li><li>Vomiting: 2 % – 6 % vs 2 %.</li></ul>",
+        "body": "Frequent adverse events with tirzepatide were mild to moderate and transient gastrointestinal events:<ul><li>Nausea: 12% – 18% vs 6% with tirzepatide and placebo respectively.</li><li>Diarrhoea: 12% – 14% vs 8%.</li><li>Vomiting: 2% – 6% vs 2%.</li></ul>",
         "instruction": "Next"
       },
       {
@@ -5665,7 +5756,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "Estimated differences between the 5 mg, 10 mg, and 15 mg tirzepatide groups and semaglutide group were −0.15 %, −0.39 % and −0.45 % respectively; with proven superiority.<br><br>LSME treatment difference in body weight reductions, −1.9 kg, −3.6 kg, and −5.5 kg, respectively; P&lt;0.001 for all comparisons.<br><br>At 40 weeks, greater reductions in the fasting serum glucose level were observed with all tirzepatide doses than with semaglutide, and greater reductions in the patient-measured mean blood glucose levels at all seven time points.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Semaglutide</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 40</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Semaglutide</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.09</td><td data-col='2'>−2.37</td><td data-col='3'>−2.46</td><td data-col='4'>−1.86</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>85.5</td><td data-col='2'>88.9</td><td data-col='3'>92.2</td><td data-col='4'>81.1</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.8</td><td data-col='2'>−10.3</td><td data-col='3'>−12.4</td><td data-col='4'>−6.2</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>68.6</td><td data-col='2'>82.4</td><td data-col='3'>86.2</td><td data-col='4'>58.4</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>35.8</td><td data-col='2'>52.9</td><td data-col='3'>64.9</td><td data-col='4'>25.3</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>15.2</td><td data-col='2'>27.7</td><td data-col='3'>39.9</td><td data-col='4'>8.7</td></tr></tbody></table>",
+    "body": "Estimated differences between the 5 mg, 10 mg, and 15 mg tirzepatide groups and semaglutide group were −0.15%, −0.39% and −0.45% respectively; with proven superiority.<br><br>LSME treatment difference in body weight reductions, −1.9 kg, −3.6 kg, and −5.5 kg, respectively; P&lt;0.001 for all comparisons.<br><br>At 40 weeks, greater reductions in the fasting serum glucose level were observed with all tirzepatide doses than with semaglutide, and greater reductions in the patient-measured mean blood glucose levels at all seven time points.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Semaglutide</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 40</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Semaglutide</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.09</td><td data-col='2'>−2.37</td><td data-col='3'>−2.46</td><td data-col='4'>−1.86</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>85.5</td><td data-col='2'>88.9</td><td data-col='3'>92.2</td><td data-col='4'>81.1</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.8</td><td data-col='2'>−10.3</td><td data-col='3'>−12.4</td><td data-col='4'>−6.2</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>68.6</td><td data-col='2'>82.4</td><td data-col='3'>86.2</td><td data-col='4'>58.4</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>35.8</td><td data-col='2'>52.9</td><td data-col='3'>64.9</td><td data-col='4'>25.3</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>15.2</td><td data-col='2'>27.7</td><td data-col='3'>39.9</td><td data-col='4'>8.7</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -5692,17 +5783,17 @@
       },
       {
         "title": "",
-        "body": "Most common AEs were gastrointestinal and were primarily mild to moderate in severity in the tirzepatide and semaglutide groups<ul><li>Nausea: 17 % – 22 % vs 18 %.</li><li>Diarrhoea: 13 % – 16 % and 12 %.</li><li>Vomiting: 6 % – 10 % and 8 %, respectively.</li></ul>",
+        "body": "Most common AEs were gastrointestinal and were primarily mild to moderate in severity in the tirzepatide and semaglutide groups<ul><li>Nausea: 17% – 22% vs 18%.</li><li>Diarrhoea: 13% – 16% and 12%.</li><li>Vomiting: 6% – 10% and 8%, respectively.</li></ul>",
         "instruction": "Next"
       },
       {
         "title": "",
-        "body": "Hypoglycaemia reported in tirzepatide: 0.6 % (5 mg group), 0.2 % (10 mg group), and 1.7 % (15 mg group); and in 0.4 % of those who received semaglutide.",
+        "body": "Hypoglycaemia reported in tirzepatide: 0.6% (5 mg group), 0.2% (10 mg group), and 1.7% (15 mg group); and in 0.4% of those who received semaglutide.",
         "instruction": "Next"
       },
       {
         "title": "",
-        "body": "Serious AEs in 5 % – 7 % of patients who received tirzepatide and 3 % of those who received semaglutide.",
+        "body": "Serious AEs in 5% – 7% of patients who received tirzepatide and 3% of those who received semaglutide.",
         "instruction": "Complete"
       }
     ],
@@ -5846,7 +5937,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Estimated differences between all tirzepatide groups and insulin degludec group in mean A1c reductions ranged between −0.59 % to −1.04 %; with proven non-inferiority.</li><li>Body weight was reduced with all three tirzepatide doses (−7.5 kg to −12.9 kg), whereas insulin degludec increased bodyweight by 2.3 kg.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Insulin degludec</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 52</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Insulin degludec</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−1.93</td><td data-col='2'>−2.20</td><td data-col='3'>−2.37</td><td data-col='4'>−1.37</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>82.4</td><td data-col='2'>59.7</td><td data-col='3'>92.6</td><td data-col='4'>61.3</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.5</td><td data-col='2'>−10.7</td><td data-col='3'>−12.9</td><td data-col='4'>+2.3</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>66.0</td><td data-col='2'>83.7</td><td data-col='3'>87.8</td><td data-col='4'>6.3</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>37.4</td><td data-col='2'>55.7</td><td data-col='3'>69.4</td><td data-col='4'>2.9</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>12.5</td><td data-col='2'>28.3</td><td data-col='3'>42.5</td><td data-col='4'>0.0</td></tr></tbody></table>",
+    "body": "<ul><li>Estimated differences between all tirzepatide groups and insulin degludec group in mean A1c reductions ranged between −0.59% to −1.04%; with proven non-inferiority.</li><li>Body weight was reduced with all three tirzepatide doses (−7.5 kg to −12.9 kg), whereas insulin degludec increased bodyweight by 2.3 kg.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Insulin degludec</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 52</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Insulin degludec</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−1.93</td><td data-col='2'>−2.20</td><td data-col='3'>−2.37</td><td data-col='4'>−1.37</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>82.4</td><td data-col='2'>59.7</td><td data-col='3'>92.6</td><td data-col='4'>61.3</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.5</td><td data-col='2'>−10.7</td><td data-col='3'>−12.9</td><td data-col='4'>+2.3</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>66.0</td><td data-col='2'>83.7</td><td data-col='3'>87.8</td><td data-col='4'>6.3</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>37.4</td><td data-col='2'>55.7</td><td data-col='3'>69.4</td><td data-col='4'>2.9</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>12.5</td><td data-col='2'>28.3</td><td data-col='3'>42.5</td><td data-col='4'>0.0</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -5873,12 +5964,12 @@
       },
       {
         "title": "",
-        "body": "Most common AEs were gastrointestinal and were primarily mild to moderate in severity in the tirzepatide and insulin degludec<ul><li>Nausea: 12 % – 24 % vs 2 %.</li><li>Diarrhoea: 15 % – 17 % vs 4 %.</li><li>Decreased appetite: 6 % – 12 % vs 1 %.</li><li>Vomiting: 6 % – 10 % vs 1 %, respectively.</li></ul>",
+        "body": "Most common AEs were gastrointestinal and were primarily mild to moderate in severity in the tirzepatide and insulin degludec<ul><li>Nausea: 12% – 24% vs 2%.</li><li>Diarrhoea: 15% – 17% vs 4%.</li><li>Decreased appetite: 6% – 12% vs 1%.</li><li>Vomiting: 6% – 10% vs 1%, respectively.</li></ul>",
         "instruction": "Next"
       },
       {
         "title": "",
-        "body": "Hypoglycaemia reported in tirzepatide: 1 % (5 mg group), 1 % (10 mg group), and 2 % (15 mg group); and in 7 % of those who received insulin degludec.",
+        "body": "Hypoglycaemia reported in tirzepatide: 1% (5 mg group), 1% (10 mg group), and 2% (15 mg group); and in 7% of those who received insulin degludec.",
         "instruction": "Complete"
       }
     ],
@@ -6022,7 +6113,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "Estimated differences between tirzepatide 10 mg and 15 mg groups and the insulin glargine group in mean A1c reduction were −0.99 % and −1.14 %; with proven non-inferiority.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Insulin glargine</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 52</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Insulin glargine</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.24</td><td data-col='2'>−2.43</td><td data-col='3'>−2.58</td><td data-col='4'>−1.44</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>81.0</td><td data-col='2'>88.2</td><td data-col='3'>90.7</td><td data-col='4'>50.7</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.1</td><td data-col='2'>−9.5</td><td data-col='3'>−11.7</td><td data-col='4'>+1.9</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>62.9</td><td data-col='2'>77.6</td><td data-col='3'>85.3</td><td data-col='4'>8.0</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>35.9</td><td data-col='2'>53.0</td><td data-col='3'>65.6</td><td data-col='4'>1.5</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>13.8</td><td data-col='2'>24.0</td><td data-col='3'>36.5</td><td data-col='4'>0.5</td></tr></tbody></table>",
+    "body": "Estimated differences between tirzepatide 10 mg and 15 mg groups and the insulin glargine group in mean A1c reduction were −0.99% and −1.14%; with proven non-inferiority.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Insulin glargine</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 52</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Insulin glargine</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.24</td><td data-col='2'>−2.43</td><td data-col='3'>−2.58</td><td data-col='4'>−1.44</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>81.0</td><td data-col='2'>88.2</td><td data-col='3'>90.7</td><td data-col='4'>50.7</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−7.1</td><td data-col='2'>−9.5</td><td data-col='3'>−11.7</td><td data-col='4'>+1.9</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>62.9</td><td data-col='2'>77.6</td><td data-col='3'>85.3</td><td data-col='4'>8.0</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>35.9</td><td data-col='2'>53.0</td><td data-col='3'>65.6</td><td data-col='4'>1.5</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>13.8</td><td data-col='2'>24.0</td><td data-col='3'>36.5</td><td data-col='4'>0.5</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -6049,12 +6140,12 @@
       },
       {
         "title": "",
-        "body": "Most common AEs were gastrointestinal and were primarily mild to moderate in severity in the tirzepatide and insulin glargine<ul><li>Nausea: 12 % – 23 % vs 2 %.</li><li>Diarrhoea: 13 % – 22 % vs 4 %.</li><li>Decreased appetite: 9 % – 11 % vs &lt;1 %.</li><li>Vomiting: 5 % – 9 % vs 2 %, respectively.</li></ul>",
+        "body": "Most common AEs were gastrointestinal and were primarily mild to moderate in severity in the tirzepatide and insulin glargine<ul><li>Nausea: 12% – 23% vs 2%.</li><li>Diarrhoea: 13% – 22% vs 4%.</li><li>Decreased appetite: 9% – 11% vs &lt;1%.</li><li>Vomiting: 5% – 9% vs 2%, respectively.</li></ul>",
         "instruction": "Next"
       },
       {
         "title": "",
-        "body": "Hypoglycaemia reported in tirzepatide ranged between 6 % – 9 % vs 19 % of those who received insulin glargine.",
+        "body": "Hypoglycaemia reported in tirzepatide ranged between 6% – 9% vs 19% of those who received insulin glargine.",
         "instruction": "Next"
       },
       {
@@ -6064,7 +6155,7 @@
       },
       {
         "title": "",
-        "body": "60 deaths (3 % tirzepatide and 4 % glargine) occurred during the study.",
+        "body": "60 deaths (3% tirzepatide and 4% glargine) occurred during the study.",
         "instruction": "Complete"
       }
     ],
@@ -6208,7 +6299,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Mean A1c changed from baseline by −2.11 %, −2.40 % and −2.34 % with 5 mg, 10 mg and 15 mg tirzepatide, respectively, and −0.86 % with placebo.</li><li>Estimated differences between the 10 mg and 15 mg tirzepatide groups and placebo group were −1.53 % and −1.47 % respectively.</li><li>Mean body weight reduction was −5.4 kg with tirzepatide 5 mg, −7.5 kg with 10 mg tirzepatide, −8.8 kg with 15 mg tirzepatide and 1.6 kg with placebo (5 mg: difference, −7.1 kg; 10 mg: difference, −9.1 kg; 15 mg: difference, −10.5 kg; P &lt; .001 for all).</li><li>85 % – 90 % participants on tirzepatide met A1c targets of &lt;7.0 % vs 34 % on placebo.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 40</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Placebo</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.23</td><td data-col='2'>−2.59</td><td data-col='3'>−2.59</td><td data-col='4'>−0.93</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>93.0</td><td data-col='2'>97.4</td><td data-col='3'>94.0</td><td data-col='4'>33.9</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−6.2</td><td data-col='2'>−8.2</td><td data-col='3'>−10.9</td><td data-col='4'>+1.7</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>53.9</td><td data-col='2'>64.6</td><td data-col='3'>84.6</td><td data-col='4'>5.9</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>22.6</td><td data-col='2'>46.9</td><td data-col='3'>51.3</td><td data-col='4'>0.9</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>7.0</td><td data-col='2'>26.6</td><td data-col='3'>31.6</td><td data-col='4'>0.0</td></tr></tbody></table>",
+    "body": "<ul><li>Mean A1c changed from baseline by −2.11%, −2.40% and −2.34% with 5 mg, 10 mg and 15 mg tirzepatide, respectively, and −0.86% with placebo.</li><li>Estimated differences between the 10 mg and 15 mg tirzepatide groups and placebo group were −1.53% and −1.47% respectively.</li><li>Mean body weight reduction was −5.4 kg with tirzepatide 5 mg, −7.5 kg with 10 mg tirzepatide, −8.8 kg with 15 mg tirzepatide and 1.6 kg with placebo (5 mg: difference, −7.1 kg; 10 mg: difference, −9.1 kg; 15 mg: difference, −10.5 kg; P &lt; .001 for all).</li><li>85% – 90% participants on tirzepatide met A1c targets of &lt;7.0% vs 34% on placebo.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 40</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR 15 mg</th><th scope='col' data-col='4'>Placebo</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.23</td><td data-col='2'>−2.59</td><td data-col='3'>−2.59</td><td data-col='4'>−0.93</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>93.0</td><td data-col='2'>97.4</td><td data-col='3'>94.0</td><td data-col='4'>33.9</td></tr><tr><th scope='row'>Body weight change (kg)</th><td data-col='1'>−6.2</td><td data-col='2'>−8.2</td><td data-col='3'>−10.9</td><td data-col='4'>+1.7</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>53.9</td><td data-col='2'>64.6</td><td data-col='3'>84.6</td><td data-col='4'>5.9</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>22.6</td><td data-col='2'>46.9</td><td data-col='3'>51.3</td><td data-col='4'>0.9</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>7.0</td><td data-col='2'>26.6</td><td data-col='3'>31.6</td><td data-col='4'>0.0</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -6235,7 +6326,7 @@
       },
       {
         "title": "",
-        "body": "Most common AEs in the tirzepatide groups vs placebo group were diarrhoea (12 % – 21 % vs 10 %) and nausea (13 % – 18 % vs 3 %).",
+        "body": "Most common AEs in the tirzepatide groups vs placebo group were diarrhoea (12% – 21% vs 10%) and nausea (13% – 18% vs 3%).",
         "instruction": "Complete"
       }
     ],
@@ -6426,7 +6517,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "Mean A1c changed from baseline by −2.23 % with the tirzepatide cohort vs −0.05 % with placebo; ETD −2.28 %; efficacy sustained for 52 weeks.<br><br>Tirzepatide significantly reduced BMI with 7.4 % and 11.2 % for the 5 mg and 10 mg groups, respectively, compared with 0.4 % in the placebo group at 30 weeks.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR pooled</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 30</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR pooled</th><th scope='col' data-col='4'>Placebo</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.16</td><td data-col='2'>−2.3</td><td data-col='3'>−2.23</td><td data-col='4'>0.049</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>84.2</td><td data-col='2'>91.5</td><td data-col='3'>87.9</td><td data-col='4'>34.3</td></tr><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−7.4</td><td data-col='2'>−11.2</td><td data-col='3'>−9.3</td><td data-col='4'>−0.4</td></tr></tbody></table>",
+    "body": "Mean A1c changed from baseline by −2.23% with the tirzepatide cohort vs −0.05% with placebo; ETD −2.28%; efficacy sustained for 52 weeks.<br><br>Tirzepatide significantly reduced BMI with 7.4% and 11.2% for the 5 mg and 10 mg groups, respectively, compared with 0.4% in the placebo group at 30 weeks.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR pooled</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'>Outcome at week 30</th><th scope='col' data-col='1'>TIR 5 mg</th><th scope='col' data-col='2'>TIR 10 mg</th><th scope='col' data-col='3'>TIR pooled</th><th scope='col' data-col='4'>Placebo</th></tr></thead><tbody><tr><th scope='row'>A1c (%) change</th><td data-col='1'>−2.16</td><td data-col='2'>−2.3</td><td data-col='3'>−2.23</td><td data-col='4'>0.049</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>84.2</td><td data-col='2'>91.5</td><td data-col='3'>87.9</td><td data-col='4'>34.3</td></tr><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−7.4</td><td data-col='2'>−11.2</td><td data-col='3'>−9.3</td><td data-col='4'>−0.4</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -6458,7 +6549,7 @@
       },
       {
         "title": "",
-        "body": "Two (6 %) patients in the tirzepatide 5 mg group discontinued study drug due to an adverse event.",
+        "body": "Two (6%) patients in the tirzepatide 5 mg group discontinued study drug due to an adverse event.",
         "instruction": "Next"
       },
       {
@@ -6618,7 +6709,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Mean A1c changed from baseline by −2.1 % with tirzepatide (pooled cohort), and −1.1 % with insulin lispro.</li><li>Estimated differences between the tirzepatide cohort and insulin lispro group were −0.98 %; statistical superiority was proven.</li><li>Mean body weight reduction was −9.0 kg with tirzepatide and 3.2 kg with insulin lispro; ETD −12.2 kg.</li><li>68 % participants on tirzepatide met A1c targets of &lt;7.0 % vs 36 % on insulin lispro.</li></ul>",
+    "body": "<ul><li>Mean A1c changed from baseline by −2.1% with tirzepatide (pooled cohort), and −1.1% with insulin lispro.</li><li>Estimated differences between the tirzepatide cohort and insulin lispro group were −0.98%; statistical superiority was proven.</li><li>Mean body weight reduction was −9.0 kg with tirzepatide and 3.2 kg with insulin lispro; ETD −12.2 kg.</li><li>68% participants on tirzepatide met A1c targets of &lt;7.0% vs 36% on insulin lispro.</li></ul>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -6645,7 +6736,7 @@
       },
       {
         "title": "",
-        "body": "Most common AEs in the tirzepatide cohort were mild to moderate gastrointestinal symptoms<ul><li>Nausea: 14 % – 26 %.</li><li>Diarrhoea: 11 % – 15 %.</li><li>Vomiting: 5 % – 13 %.</li></ul>",
+        "body": "Most common AEs in the tirzepatide cohort were mild to moderate gastrointestinal symptoms<ul><li>Nausea: 14% – 26%.</li><li>Diarrhoea: 11% – 15%.</li><li>Vomiting: 5% – 13%.</li></ul>",
         "instruction": "Next"
       },
       {
@@ -6782,7 +6873,7 @@
       },
       {
         "title": "Patient population",
-        "body": "Adults aged ≥40 years with T2DM (A1c ≥7.5 % to ≤10.5 %) and established ASCVD (n=13 165).",
+        "body": "Adults aged ≥40 years with T2DM (A1c ≥7.5% to ≤10.5%) and established ASCVD (n=13 165).",
         "_imageAlignment": "full",
         "_graphic": {
           "src": "",
@@ -6805,7 +6896,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>The primary end point: composite of death from cardiovascular causes, myocardial infarction, or stroke.</li><li>Median duration of exposure: 47.6 months for tirzepatide, 47.7 months for dulaglutide.</li><li>A primary end-point event occurred 12.2 % in tirzepatide group and 13.1 % in dulaglutide group. (HR 0.92; 95.3% CI, 0.83 to 1.01; P = 0.003 for noninferiority; P = 0.09 for superiority).</li><li>Death from CV causes or hospitalisation or urgent visit for heart failure (additional composite secondary end point) occurred in 7.8 % tirzepatide patients vs 8.5 % in dulaglutide patients (HR 0.91; 95% CI, 0.81 to 1.03).</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>DUL 1.5 mg</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR 15 mg</th><th scope='col' data-col='2'>DUL 1.5 mg</th></tr></thead><tbody><tr><th scope='row'>A1c reduction (%)</th><td data-col='1'>−6.73</td><td data-col='2'>−7.51</td></tr><tr><th scope='row'>Body weight reduced (%)</th><td data-col='1'>11.6</td><td data-col='2'>4.8</td></tr><tr><th scope='row'>Triglycerides reduced (%)</th><td data-col='1'>24.2</td><td data-col='2'>10.2</td></tr><tr><th scope='row'>LDL-C reduced</th><td data-col='1'>1.2 mg/dL (0.03 mmol/L)</td><td data-col='2'>2.1 mg/dL (0.05 mmol/L)</td></tr><tr><th scope='row'>eGFR reduced (CKD high-risk to very high-risk patients)</th><td data-col='1'>5.72 ml/min/1.73 m<sup>2</sup></td><td data-col='2'>8.90 ml/min/1.73 m<sup>2</sup></td></tr><tr><th scope='row'>Systolic BP reduced</th><td data-col='1'>6.2 mm Hg</td><td data-col='2'>4.1 mm Hg</td></tr></tbody></table>",
+    "body": "<ul><li>The primary end point: composite of death from cardiovascular causes, myocardial infarction, or stroke.</li><li>Median duration of exposure: 47.6 months for tirzepatide, 47.7 months for dulaglutide.</li><li>A primary end-point event occurred 12.2% in tirzepatide group and 13.1% in dulaglutide group. (HR 0.92; 95.3% CI, 0.83 to 1.01; P = 0.003 for noninferiority; P = 0.09 for superiority).</li><li>Death from CV causes or hospitalisation or urgent visit for heart failure (additional composite secondary end point) occurred in 7.8% tirzepatide patients vs 8.5% in dulaglutide patients (HR 0.91; 95% CI, 0.81 to 1.03).</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>DUL 1.5 mg</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR 15 mg</th><th scope='col' data-col='2'>DUL 1.5 mg</th></tr></thead><tbody><tr><th scope='row'>A1c reduction (%)</th><td data-col='1'>−6.73</td><td data-col='2'>−7.51</td></tr><tr><th scope='row'>Body weight reduced (%)</th><td data-col='1'>11.6</td><td data-col='2'>4.8</td></tr><tr><th scope='row'>Triglycerides reduced (%)</th><td data-col='1'>24.2</td><td data-col='2'>10.2</td></tr><tr><th scope='row'>LDL-C reduced</th><td data-col='1'>1.2 mg/dL (0.03 mmol/L)</td><td data-col='2'>2.1 mg/dL (0.05 mmol/L)</td></tr><tr><th scope='row'>eGFR reduced (CKD high-risk to very high-risk patients)</th><td data-col='1'>5.72 ml/min/1.73 m<sup>2</sup></td><td data-col='2'>8.90 ml/min/1.73 m<sup>2</sup></td></tr><tr><th scope='row'>Systolic BP reduced</th><td data-col='1'>6.2 mm Hg</td><td data-col='2'>4.1 mm Hg</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -6831,7 +6922,7 @@
           "alt": "Safety"
         },
         "backTitle": "",
-        "backBody": "Similar AE profile.<br><br>Severe hypoglycaemia in 0.7 % of patients of both groups."
+        "backBody": "Similar AE profile.<br><br>Severe hypoglycaemia in 0.7% of patients of both groups."
       }
     ],
     "_pageLevelProgress": {
@@ -7010,7 +7101,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Substantial and sustained reductions in body weight were obtained with all doses of tirzepatide once weekly.</li><li>Improvements in all prespecified cardiometabolic measures were observed with tirzepatide.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col' rowspan='2'>Outcome at week</th><th scope='col' data-col='1' colspan='2'>TIR 5 mg</th><th scope='col' data-col='2' colspan='2'>TIR 10 mg</th><th scope='col' data-col='3' colspan='2'>TIR 15 mg</th><th scope='col' data-col='4' colspan='2'>Placebo</th></tr><tr class='dosing-head mj-ctable__subhead'><th scope='col' data-col='1'>72</th><th scope='col' data-col='1'>176</th><th scope='col' data-col='2'>72</th><th scope='col' data-col='2'>176</th><th scope='col' data-col='3'>72</th><th scope='col' data-col='3'>176</th><th scope='col' data-col='4'>72</th><th scope='col' data-col='4'>176</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−15.0</td><td data-col='1'>−12.3</td><td data-col='2'>−19.5</td><td data-col='2'>−18.7</td><td data-col='3'>−20.9</td><td data-col='3'>−19.7</td><td data-col='4'>−3.1</td><td data-col='4'>−1.3</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5 %</th><td data-col='1'>85.1</td><td data-col='1'>77.7</td><td data-col='2'>88.9</td><td data-col='2'>84.6</td><td data-col='3'>90.9</td><td data-col='3'>86.9</td><td data-col='4'>34.5</td><td data-col='4'>29.5</td></tr><tr><th scope='row'>≥10 %</th><td data-col='1'>68.5</td><td data-col='1'>62</td><td data-col='2'>78.1</td><td data-col='2'>75</td><td data-col='3'>83.5</td><td data-col='3'>79</td><td data-col='4'>18.8</td><td data-col='4'>15</td></tr><tr><th scope='row'>≥15 %</th><td data-col='1'>48.0</td><td data-col='1'>42</td><td data-col='2'>66.6</td><td data-col='2'>61</td><td data-col='3'>70.6</td><td data-col='3'>66</td><td data-col='4'>8.8</td><td data-col='4'>8</td></tr><tr><th scope='row'>≥20 %</th><td data-col='1'>30.0</td><td data-col='1'>24</td><td data-col='2'>50.1</td><td data-col='2'>48</td><td data-col='3'>56.7</td><td data-col='3'>52</td><td data-col='4'>3.1</td><td data-col='4'>4</td></tr><tr><th scope='row'>≥25 %</th><td data-col='1'>–</td><td data-col='1'>13</td><td data-col='2'>–</td><td data-col='2'>34</td><td data-col='3'>–</td><td data-col='3'>35</td><td data-col='4'>–</td><td data-col='4'>2</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−14.0</td><td data-col='1'>–</td><td data-col='2'>−17.7</td><td data-col='2'>–</td><td data-col='3'>−18.5</td><td data-col='3'>–</td><td data-col='4'>−4.0</td><td data-col='4'>–</td></tr></tbody></table>",
+    "body": "<ul><li>Substantial and sustained reductions in body weight were obtained with all doses of tirzepatide once weekly.</li><li>Improvements in all prespecified cardiometabolic measures were observed with tirzepatide.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 5 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='4'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col' rowspan='2'>Outcome at week</th><th scope='col' data-col='1' colspan='2'>TIR 5 mg</th><th scope='col' data-col='2' colspan='2'>TIR 10 mg</th><th scope='col' data-col='3' colspan='2'>TIR 15 mg</th><th scope='col' data-col='4' colspan='2'>Placebo</th></tr><tr class='dosing-head mj-ctable__subhead'><th scope='col' data-col='1'>72</th><th scope='col' data-col='1'>176</th><th scope='col' data-col='2'>72</th><th scope='col' data-col='2'>176</th><th scope='col' data-col='3'>72</th><th scope='col' data-col='3'>176</th><th scope='col' data-col='4'>72</th><th scope='col' data-col='4'>176</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−15.0</td><td data-col='1'>−12.3</td><td data-col='2'>−19.5</td><td data-col='2'>−18.7</td><td data-col='3'>−20.9</td><td data-col='3'>−19.7</td><td data-col='4'>−3.1</td><td data-col='4'>−1.3</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>85.1</td><td data-col='1'>77.7</td><td data-col='2'>88.9</td><td data-col='2'>84.6</td><td data-col='3'>90.9</td><td data-col='3'>86.9</td><td data-col='4'>34.5</td><td data-col='4'>29.5</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>68.5</td><td data-col='1'>62</td><td data-col='2'>78.1</td><td data-col='2'>75</td><td data-col='3'>83.5</td><td data-col='3'>79</td><td data-col='4'>18.8</td><td data-col='4'>15</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>48.0</td><td data-col='1'>42</td><td data-col='2'>66.6</td><td data-col='2'>61</td><td data-col='3'>70.6</td><td data-col='3'>66</td><td data-col='4'>8.8</td><td data-col='4'>8</td></tr><tr><th scope='row'>≥20%</th><td data-col='1'>30.0</td><td data-col='1'>24</td><td data-col='2'>50.1</td><td data-col='2'>48</td><td data-col='3'>56.7</td><td data-col='3'>52</td><td data-col='4'>3.1</td><td data-col='4'>4</td></tr><tr><th scope='row'>≥25%</th><td data-col='1'>–</td><td data-col='1'>13</td><td data-col='2'>–</td><td data-col='2'>34</td><td data-col='3'>–</td><td data-col='3'>35</td><td data-col='4'>–</td><td data-col='4'>2</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−14.0</td><td data-col='1'>–</td><td data-col='2'>−17.7</td><td data-col='2'>–</td><td data-col='3'>−18.5</td><td data-col='3'>–</td><td data-col='4'>−4.0</td><td data-col='4'>–</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -7042,7 +7133,7 @@
       },
       {
         "title": "",
-        "body": "AEs caused treatment discontinuation in 4.3 %, 7.1 %, 6.2 %, and 2.6 % of participants receiving 5 mg, 10 mg, and 15 mg tirzepatide vs placebo.",
+        "body": "AEs caused treatment discontinuation in 4.3%, 7.1%, 6.2%, and 2.6% of participants receiving 5 mg, 10 mg, and 15 mg tirzepatide vs placebo.",
         "instruction": "Complete"
       }
     ],
@@ -7059,7 +7150,7 @@
     "_layout": "full",
     "title": "Knowledge Check",
     "displayTitle": "<span class='title'>KNOWLEDGE CHECK</span>",
-    "body": "In SURMOUNT-1, 28% patients reached ≥25 % loss of body weight from baseline with tirzepatide 15 mg.",
+    "body": "In SURMOUNT-1, 28% patients reached ≥25% loss of body weight from baseline with tirzepatide 15 mg.",
     "instruction": "Select the correct option, then submit to review your answer.",
     "ariaQuestion": "Select the correct option, then submit to review your answer.",
     "_attempts": 1,
@@ -7163,7 +7254,7 @@
       },
       {
         "title": "Patient population",
-        "body": "Adults with T2DM and BMI ≥27; A1c 7–10 % (n=938).",
+        "body": "Adults with T2DM and BMI ≥27; A1c 7–10% (n=938).",
         "_imageAlignment": "full",
         "_graphic": {
           "src": "",
@@ -7186,7 +7277,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "Substantial and sustained reductions in body weight were obtained with all doses of tirzepatide once weekly.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR 10 mg</th><th scope='col' data-col='2'>TIR 15 mg</th><th scope='col' data-col='3'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−13.4</td><td data-col='2'>−15.7</td><td data-col='3'>−3.3</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5 %</th><td data-col='1'>81.6</td><td data-col='2'>86.4</td><td data-col='3'>30.5</td></tr><tr><th scope='row'>≥10 %</th><td data-col='1'>63.4</td><td data-col='2'>69.6</td><td data-col='3'>8.7</td></tr><tr><th scope='row'>≥15 %</th><td data-col='1'>41.4</td><td data-col='2'>51.8</td><td data-col='3'>2.6</td></tr><tr><th scope='row'>≥20 %</th><td data-col='1'>23.0</td><td data-col='2'>34.0</td><td data-col='3'>1.0</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−11.2</td><td data-col='2'>−13.8</td><td data-col='3'>−3.4</td></tr><tr><th scope='row'>A1c reduction (%)</th><td data-col='1'>−2.1</td><td data-col='2'>−2.2</td><td data-col='3'>−0.2</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7 %</th><td data-col='1'>90.0</td><td data-col='2'>90.7</td><td data-col='3'>29.3</td></tr></tbody></table>",
+    "body": "Substantial and sustained reductions in body weight were obtained with all doses of tirzepatide once weekly.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 10 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR 15 mg</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='3'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR 10 mg</th><th scope='col' data-col='2'>TIR 15 mg</th><th scope='col' data-col='3'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−13.4</td><td data-col='2'>−15.7</td><td data-col='3'>−3.3</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>81.6</td><td data-col='2'>86.4</td><td data-col='3'>30.5</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>63.4</td><td data-col='2'>69.6</td><td data-col='3'>8.7</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>41.4</td><td data-col='2'>51.8</td><td data-col='3'>2.6</td></tr><tr><th scope='row'>≥20%</th><td data-col='1'>23.0</td><td data-col='2'>34.0</td><td data-col='3'>1.0</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−11.2</td><td data-col='2'>−13.8</td><td data-col='3'>−3.4</td></tr><tr><th scope='row'>A1c reduction (%)</th><td data-col='1'>−2.1</td><td data-col='2'>−2.2</td><td data-col='3'>−0.2</td></tr><tr><th scope='row'>Patients (%) A1c &lt;7%</th><td data-col='1'>90.0</td><td data-col='2'>90.7</td><td data-col='3'>29.3</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -7213,7 +7304,7 @@
       },
       {
         "title": "",
-        "body": "Most common AEs with tirzepatide were gastrointestinal, mild to moderate in severity, leading to few (&lt;5 %) discontinuations.",
+        "body": "Most common AEs with tirzepatide were gastrointestinal, mild to moderate in severity, leading to few (&lt;5%) discontinuations.",
         "instruction": "Complete"
       }
     ],
@@ -7357,7 +7448,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Substantial and sustained reductions in body weight were obtained with all doses of tirzepatide once weekly.</li><li>Tirzepatide improved cardiometabolic risk factors, i.e. systolic and diastolic BP, lipids parameters, fasting insulin as well as self-reported physical function based on SF-36v2 physical functioning domain score the IWQOL-Lite-CT physical function composite.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR maximum tolerated dose (MTD)</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR maximum tolerated dose (MTD)</th><th scope='col' data-col='2'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−18.4</td><td data-col='2'>+2.5</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5 %</th><td data-col='1'>87.5</td><td data-col='2'>16.5</td></tr><tr><th scope='row'>≥10 %</th><td data-col='1'>76.7</td><td data-col='2'>8.9</td></tr><tr><th scope='row'>≥15 %</th><td data-col='1'>65.4</td><td data-col='2'>4.2</td></tr><tr><th scope='row'>≥20 %</th><td data-col='1'>44.7</td><td data-col='2'>2.2</td></tr><tr><th scope='row'>Patients who maintain ≥80 % body weight lost during lead-in period</th><td data-col='1'>94.0</td><td data-col='2'>43.8</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−14.6</td><td data-col='2'>+0.2</td></tr></tbody></table>",
+    "body": "<ul><li>Substantial and sustained reductions in body weight were obtained with all doses of tirzepatide once weekly.</li><li>Tirzepatide improved cardiometabolic risk factors, i.e. systolic and diastolic BP, lipids parameters, fasting insulin as well as self-reported physical function based on SF-36v2 physical functioning domain score the IWQOL-Lite-CT physical function composite.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR maximum tolerated dose (MTD)</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR maximum tolerated dose (MTD)</th><th scope='col' data-col='2'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−18.4</td><td data-col='2'>+2.5</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5%</th><td data-col='1'>87.5</td><td data-col='2'>16.5</td></tr><tr><th scope='row'>≥10%</th><td data-col='1'>76.7</td><td data-col='2'>8.9</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>65.4</td><td data-col='2'>4.2</td></tr><tr><th scope='row'>≥20%</th><td data-col='1'>44.7</td><td data-col='2'>2.2</td></tr><tr><th scope='row'>Patients who maintain ≥80% body weight lost during lead-in period</th><td data-col='1'>94.0</td><td data-col='2'>43.8</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−14.6</td><td data-col='2'>+0.2</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -7528,7 +7619,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "In participants with obesity or overweight, withdrawing tirzepatide led to substantial regain of lost weight, whereas continued treatment maintained and augmented initial weight reduction.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR maximum tolerated dose (MTD)</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR maximum tolerated dose (MTD)</th><th scope='col' data-col='2'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%) week 36–88</th><td data-col='1'>−5.5</td><td data-col='2'>+14</td></tr><tr><th scope='row'>Patients who maintain ≥80 % body weight lost during lead-in period (%)</th><td data-col='1'>89.5</td><td data-col='2'>16.6</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5 % week 0–88</th><td data-col='1'>97.3</td><td data-col='2'>70.3</td></tr><tr><th scope='row'>≥10 % week 0–88</th><td data-col='1'>92.1</td><td data-col='2'>46.2</td></tr><tr><th scope='row'>≥15 % week 0–88</th><td data-col='1'>84.1</td><td data-col='2'>25.9</td></tr><tr><th scope='row'>≥20 % week 0–88</th><td data-col='1'>69.5</td><td data-col='2'>12.6</td></tr><tr><th scope='row'>≥25 % week 0–88</th><td data-col='1'>54.5</td><td data-col='2'>5</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−4.3</td><td data-col='2'>+7.8</td></tr></tbody></table>",
+    "body": "In participants with obesity or overweight, withdrawing tirzepatide led to substantial regain of lost weight, whereas continued treatment maintained and augmented initial weight reduction.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR maximum tolerated dose (MTD)</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR maximum tolerated dose (MTD)</th><th scope='col' data-col='2'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%) week 36–88</th><td data-col='1'>−5.5</td><td data-col='2'>+14</td></tr><tr><th scope='row'>Patients who maintain ≥80% body weight lost during lead-in period (%)</th><td data-col='1'>89.5</td><td data-col='2'>16.6</td></tr><tr><th scope='row'>Patients (%) weight loss ≥5% week 0–88</th><td data-col='1'>97.3</td><td data-col='2'>70.3</td></tr><tr><th scope='row'>≥10% week 0–88</th><td data-col='1'>92.1</td><td data-col='2'>46.2</td></tr><tr><th scope='row'>≥15% week 0–88</th><td data-col='1'>84.1</td><td data-col='2'>25.9</td></tr><tr><th scope='row'>≥20% week 0–88</th><td data-col='1'>69.5</td><td data-col='2'>12.6</td></tr><tr><th scope='row'>≥25% week 0–88</th><td data-col='1'>54.5</td><td data-col='2'>5</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−4.3</td><td data-col='2'>+7.8</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -7746,7 +7837,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "Treatment with tirzepatide was superior to treatment with semaglutide with respect to reduction in body weight and waist circumference at week 72.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR MTD</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Semaglutide MTD</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR MTD</th><th scope='col' data-col='2'>Semaglutide MTD</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−20.2</td><td data-col='2'>−13.7</td></tr><tr><th scope='row'>Patients (%) weight loss ≥10 %</th><td data-col='1'>81.6</td><td data-col='2'>60.5</td></tr><tr><th scope='row'>≥15 %</th><td data-col='1'>64.6</td><td data-col='2'>40.1</td></tr><tr><th scope='row'>≥20 %</th><td data-col='1'>48.4</td><td data-col='2'>27.3</td></tr><tr><th scope='row'>≥25 %</th><td data-col='1'>31.6</td><td data-col='2'>16.1</td></tr><tr><th scope='row'>≥30 %</th><td data-col='1'>19.7</td><td data-col='2'>6.9</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−18.4</td><td data-col='2'>−13.0</td></tr></tbody></table>",
+    "body": "Treatment with tirzepatide was superior to treatment with semaglutide with respect to reduction in body weight and waist circumference at week 72.<p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR MTD</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Semaglutide MTD</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR MTD</th><th scope='col' data-col='2'>Semaglutide MTD</th></tr></thead><tbody><tr><th scope='row'>Body weight change (%)</th><td data-col='1'>−20.2</td><td data-col='2'>−13.7</td></tr><tr><th scope='row'>Patients (%) weight loss ≥10%</th><td data-col='1'>81.6</td><td data-col='2'>60.5</td></tr><tr><th scope='row'>≥15%</th><td data-col='1'>64.6</td><td data-col='2'>40.1</td></tr><tr><th scope='row'>≥20%</th><td data-col='1'>48.4</td><td data-col='2'>27.3</td></tr><tr><th scope='row'>≥25%</th><td data-col='1'>31.6</td><td data-col='2'>16.1</td></tr><tr><th scope='row'>≥30%</th><td data-col='1'>19.7</td><td data-col='2'>6.9</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−18.4</td><td data-col='2'>−13.0</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -7928,7 +8019,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Tirzepatide treatment significantly reduced body weight, fat mass and lean mass vs placebo; the proportion of body weight lost as fat or lean mass was relatively consistent.</li><li>Of the body weight lost, approximately 75 % was fat mass and 25 % was lean mass for both tirzepatide and placebo.</li><li>These proportions remained consistent across most subgroup analyses.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR pooled</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR pooled</th><th scope='col' data-col='2'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Total body weight change (%)</th><td data-col='1'>−21.3</td><td data-col='2'>−5.3</td></tr><tr><th scope='row'>Lean mass change (%)</th><td data-col='1'>−10.9</td><td data-col='2'>−2.6</td></tr><tr><th scope='row'>Fat mass change (%)</th><td data-col='1'>−33.9</td><td data-col='2'>−8.2</td></tr><tr><th scope='row'>Visceral mass change (%)</th><td data-col='1'>−40.1</td><td data-col='2'>−7.3</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−18.1</td><td data-col='2'>−3.4</td></tr></tbody></table>",
+    "body": "<ul><li>Tirzepatide treatment significantly reduced body weight, fat mass and lean mass vs placebo; the proportion of body weight lost as fat or lean mass was relatively consistent.</li><li>Of the body weight lost, approximately 75% was fat mass and 25% was lean mass for both tirzepatide and placebo.</li><li>These proportions remained consistent across most subgroup analyses.</li></ul><p class='mj-inline-instruction'>Select the checkboxes to expand or collapse information.</p><div class='mj-coltoggle' role='group' aria-label='Show or hide table columns'><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='1'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>TIR pooled</span></label><label class='mj-coltoggle__item'><input type='checkbox' checked data-col='2'><span class='mj-coltoggle__box' aria-hidden='true'></span><span class='mj-coltoggle__label'>Placebo</span></label></div><table class='dosing-table mj-ctable mj-ctable--results'><thead><tr class='dosing-head'><th scope='col'></th><th scope='col' data-col='1'>TIR pooled</th><th scope='col' data-col='2'>Placebo</th></tr></thead><tbody><tr><th scope='row'>Total body weight change (%)</th><td data-col='1'>−21.3</td><td data-col='2'>−5.3</td></tr><tr><th scope='row'>Lean mass change (%)</th><td data-col='1'>−10.9</td><td data-col='2'>−2.6</td></tr><tr><th scope='row'>Fat mass change (%)</th><td data-col='1'>−33.9</td><td data-col='2'>−8.2</td></tr><tr><th scope='row'>Visceral mass change (%)</th><td data-col='1'>−40.1</td><td data-col='2'>−7.3</td></tr><tr><th scope='row'>Waist circumference change (cm)</th><td data-col='1'>−18.1</td><td data-col='2'>−3.4</td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -8234,7 +8325,7 @@
     "_layout": "full",
     "title": "Outcomes",
     "displayTitle": "<span class='sub-title'>Outcomes</span>",
-    "body": "<ul><li>Tirzepatide reduced the risk of worsening heart failure assessed as the composite of cardiovascular death or heart failure event, defined as heart failure hospitalisation, urgent heart failure visits, or oral diuretic intensification for worsening heart failure.</li><li>Adjudicated death from cardiovascular causes or a worsening heart-failure event occurred in 9.9 % in tirzepatide patients and in 15.3 % in placebo patients (HR 0.62; 95% confidence interval [CI], 0.41 to 0.95; P=0.026).</li><li>Tirzepatide resulted in a statistically significant improvement in heart failure symptoms and physical limitations compared with placebo, as assessed by the KCCQ-CSS.</li></ul>",
+    "body": "<ul><li>Tirzepatide reduced the risk of worsening heart failure assessed as the composite of cardiovascular death or heart failure event, defined as heart failure hospitalisation, urgent heart failure visits, or oral diuretic intensification for worsening heart failure.</li><li>Adjudicated death from cardiovascular causes or a worsening heart-failure event occurred in 9.9% in tirzepatide patients and in 15.3% in placebo patients (HR 0.62; 95% confidence interval [CI], 0.41 to 0.95; P=0.026).</li><li>Tirzepatide resulted in a statistically significant improvement in heart failure symptoms and physical limitations compared with placebo, as assessed by the KCCQ-CSS.</li></ul>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -8337,7 +8428,7 @@
     "_layout": "full",
     "title": "Benefit: Type 2 DM",
     "displayTitle": "<span class='sub-title'>Benefit: Type 2 DM</span>",
-    "body": "<p class='mj-inline-instruction'>Select a benefit to view the key outcome and supporting studies.</p><table class='dosing-table mj-rtable mj-rtable--3'><thead><tr class='dosing-head'><th scope='col'>Benefit</th><th scope='col'>Outcome</th><th scope='col'>Supporting studies</th></tr></thead><tbody><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>A1c reduction</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Consistent A1c lowering of ~2.0–2.6 %, superior to placebo, basal/prandial insulin, and semaglutide.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑1 (Rosenstock, 2021); SURPASS‑2 (Frías, 2021); SURPASS‑3 (Ludvik, 2021); SURPASS‑4 (Del Prato, 2021); SURPASS‑5 (Dahl, 2022); SURPASS‑6 (Rosenstock, 2023)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Weight loss</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Dose‑dependent reductions: ~7–12 kg in adults, 7 % – 11 % BMI reduction in adolescents. Superior to insulin and semaglutide.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑1; SURPASS‑2; SURPASS‑3; SURPASS‑4; SURPASS‑5; SURPASS‑6; SURPASS‑PEDS</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>High target attainment</button></th><td data-label='Outcome'><span class='mj-rtable__val'>80 % – 97 % achieved A1c &lt;7 %; up to 62 % achieved A1c &lt;5.7 %.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑1; SURPASS‑2; SURPASS‑3; SURPASS‑4; SURPASS‑5; SURPASS‑6</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Reduced hypoglycaemia</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Lower rates of hypoglycaemia compared with insulin comparators (1 % – 3 % vs 16 % – 19 %).</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑3; SURPASS‑4; SURPASS‑6</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Cardiovascular safety</button></th><td data-label='Outcome'><span class='mj-rtable__val'>No excess CV risk; hazard ratio for MACE ~0.74 vs glargine (SURPASS‑4); noninferior to dulaglutide in CVOT.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑4 (Del Prato, 2021); SURPASS‑CVOT (Nicholls, 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Renal benefits</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Slower decline in eGFR compared with dulaglutide in CKD patients.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑CVOT (Nicholls, 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Metabolic improvements</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Improvements in fasting glucose, lipids, blood pressure, and waist circumference.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑2; SURPASS‑3; SURPASS‑4</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Paediatric efficacy</button></th><td data-label='Outcome'><span class='mj-rtable__val'>A1c reduction of ~2.2 %, BMI reduction up to 11 %, safety profile consistent with adults.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑PEDS (Hannon, 2025)</span></td></tr></tbody></table>",
+    "body": "<p class='mj-inline-instruction'>Select a benefit to view the key outcome and supporting studies.</p><table class='dosing-table mj-rtable mj-rtable--3'><thead><tr class='dosing-head'><th scope='col'>Benefit</th><th scope='col'>Outcome</th><th scope='col'>Supporting studies</th></tr></thead><tbody><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>A1c reduction</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Consistent A1c lowering of ~2.0–2.6%, superior to placebo, basal/prandial insulin, and semaglutide.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑1 (Rosenstock, 2021); SURPASS‑2 (Frías, 2021); SURPASS‑3 (Ludvik, 2021); SURPASS‑4 (Del Prato, 2021); SURPASS‑5 (Dahl, 2022); SURPASS‑6 (Rosenstock, 2023)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Weight loss</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Dose‑dependent reductions: ~7–12 kg in adults, 7% – 11% BMI reduction in adolescents. Superior to insulin and semaglutide.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑1; SURPASS‑2; SURPASS‑3; SURPASS‑4; SURPASS‑5; SURPASS‑6; SURPASS‑PEDS</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>High target attainment</button></th><td data-label='Outcome'><span class='mj-rtable__val'>80% – 97% achieved A1c &lt;7%; up to 62% achieved A1c &lt;5.7%.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑1; SURPASS‑2; SURPASS‑3; SURPASS‑4; SURPASS‑5; SURPASS‑6</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Reduced hypoglycaemia</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Lower rates of hypoglycaemia compared with insulin comparators (1% – 3% vs 16% – 19%).</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑3; SURPASS‑4; SURPASS‑6</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Cardiovascular safety</button></th><td data-label='Outcome'><span class='mj-rtable__val'>No excess CV risk; hazard ratio for MACE ~0.74 vs glargine (SURPASS‑4); noninferior to dulaglutide in CVOT.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑4 (Del Prato, 2021); SURPASS‑CVOT (Nicholls, 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Renal benefits</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Slower decline in eGFR compared with dulaglutide in CKD patients.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑CVOT (Nicholls, 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Metabolic improvements</button></th><td data-label='Outcome'><span class='mj-rtable__val'>Improvements in fasting glucose, lipids, blood pressure, and waist circumference.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑2; SURPASS‑3; SURPASS‑4</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Paediatric efficacy</button></th><td data-label='Outcome'><span class='mj-rtable__val'>A1c reduction of ~2.2%, BMI reduction up to 11%, safety profile consistent with adults.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURPASS‑PEDS (Hannon, 2025)</span></td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": true
@@ -8352,7 +8443,7 @@
     "_layout": "full",
     "title": "Benefit: Obesity",
     "displayTitle": "<span class='sub-title'>Benefit: Obesity</span>",
-    "body": "<p class='mj-inline-instruction'>Select a benefit to view the key outcome and supporting studies.</p><table class='dosing-table mj-rtable mj-rtable--3'><thead><tr class='dosing-head'><th scope='col'>Benefit</th><th scope='col'>Key outcome</th><th scope='col'>Supporting studies</th></tr></thead><tbody><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Weight reduction</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Up to 20 % – 21 % mean weight loss in adults without diabetes; ~13 % – 15 % in those with T2DM; superior to semaglutide in head‑to‑head trial.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 (Jastreboff 2022); SURMOUNT‑2 (Garvey 2023); SURMOUNT‑3 (Wadden 2023); SURMOUNT‑4 (Aronne 2024); SURMOUNT‑5 (Aronne 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Maintenance of weight loss</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Continued tirzepatide maintained and augmented weight loss; withdrawal led to 14 % regain.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑4 (Aronne 2024)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Body composition improvement</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>~75 % of weight lost was fat mass, ~25 % lean mass; significant reductions in visceral fat.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 DXA sub study (Look 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Diabetes prevention</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>In participants with prediabetes, tirzepatide reduced progression to T2DM (HR 0.07 vs placebo).</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 extension (Jastreboff 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Glycaemic control in Obesity and T2DM</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>A1c reductions of ~1.5 % – 2.0 % with concurrent weight loss in patients with obesity + T2DM.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑2 (Garvey 2023)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Cardiometabolic risk reduction</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Improvements in BP, lipids, waist circumference; reduced need for antihypertensive/lipid‑lowering meds.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 (Jastreboff 2022); SURMOUNT‑3 (Wadden 2023); SURMOUNT‑5 (Aronne 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Obstructive sleep apnoea improvement</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Reduced apnoea–hypopnoea index by ~24 events/hr; improved hypoxic burden and sleep quality.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑OSA (Malhotra 2024)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Heart failure outcomes</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Lower risk of HF hospitalisation (HR 0.62); improved quality of life scores (KCCQ +6.9 points).</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SUMMIT HFpEF (Packer 2025)</span></td></tr></tbody></table>",
+    "body": "<p class='mj-inline-instruction'>Select a benefit to view the key outcome and supporting studies.</p><table class='dosing-table mj-rtable mj-rtable--3'><thead><tr class='dosing-head'><th scope='col'>Benefit</th><th scope='col'>Key outcome</th><th scope='col'>Supporting studies</th></tr></thead><tbody><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Weight reduction</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Up to 20% – 21% mean weight loss in adults without diabetes; ~13% – 15% in those with T2DM; superior to semaglutide in head‑to‑head trial.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 (Jastreboff 2022); SURMOUNT‑2 (Garvey 2023); SURMOUNT‑3 (Wadden 2023); SURMOUNT‑4 (Aronne 2024); SURMOUNT‑5 (Aronne 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Maintenance of weight loss</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Continued tirzepatide maintained and augmented weight loss; withdrawal led to 14% regain.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑4 (Aronne 2024)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Body composition improvement</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>~75% of weight lost was fat mass, ~25% lean mass; significant reductions in visceral fat.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 DXA sub study (Look 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Diabetes prevention</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>In participants with prediabetes, tirzepatide reduced progression to T2DM (HR 0.07 vs placebo).</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 extension (Jastreboff 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Glycaemic control in Obesity and T2DM</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>A1c reductions of ~1.5% – 2.0% with concurrent weight loss in patients with obesity + T2DM.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑2 (Garvey 2023)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Cardiometabolic risk reduction</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Improvements in BP, lipids, waist circumference; reduced need for antihypertensive/lipid‑lowering meds.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑1 (Jastreboff 2022); SURMOUNT‑3 (Wadden 2023); SURMOUNT‑5 (Aronne 2025)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Obstructive sleep apnoea improvement</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Reduced apnoea–hypopnoea index by ~24 events/hr; improved hypoxic burden and sleep quality.</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SURMOUNT‑OSA (Malhotra 2024)</span></td></tr><tr class='mj-rtable__row'><th scope='row'><button type='button' class='mj-rtable__btn' aria-expanded='false'>Heart failure outcomes</button></th><td data-label='Key outcome'><span class='mj-rtable__val'>Lower risk of HF hospitalisation (HR 0.62); improved quality of life scores (KCCQ +6.9 points).</span></td><td data-label='Supporting studies'><span class='mj-rtable__val'>SUMMIT HFpEF (Packer 2025)</span></td></tr></tbody></table>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": true

@@ -931,3 +931,135 @@ html .mj-cards-2 .flipcard__item {
   .nav .m5-title { font-size: 0.8125rem !important; } // two lines down to a 360px phone
   .nav .m5-title .mj-nav-line { display: block; } // (wraps further only on a screen too narrow for a line)
 }
+
+// ================= RT tickets of 2026-12-08 (IE0026857) =================
+// 1296605: course headline above the module cards
+.mj-menu-headline {
+  display: block;
+  text-align: center;
+  color: @mj-heading;
+  margin: 0.5rem 0 1rem;
+  &__name { display: block; font-size: 2.25rem; font-weight: 700; letter-spacing: 0.02em; line-height: 1.2; text-transform: uppercase; }
+  &__form { display: block; font-size: 1.25rem; font-weight: 600; margin-top: 0.25rem; }
+}
+@media (max-width: 760px) {
+  .mj-menu-headline__name { font-size: 1.625rem; }
+  .mj-menu-headline__form { font-size: 1rem; }
+}
+
+// 1296706: text sliders – only the stage at the slider position is shown (a stage already seen stayed visible on top
+// when sliding back, because the theme shows every visited stage)
+.mj-slider-text .slideritems__item:not(.is-active) { visibility: hidden !important; }
+// 1297578: a marker at every stop of the slider track (theme.js adds them)
+.slideritems__slider { position: relative; }
+.mj-slider-marks {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 0;
+  pointer-events: none;
+  > span {
+    position: absolute;
+    top: 0;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin: -0.375rem 0 0 -0.375rem;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid @blue;
+    box-sizing: border-box;
+  }
+}
+
+// 1297578 / 1297669: text next to a picture is centred vertically on the picture (desktop)
+@media (min-width: 761px) {
+  .mj-text-image .block__inner > .component__container,
+  .mj-text-image .component__container {
+    display: flex;
+    align-items: center;
+  }
+}
+
+// 1297576: tabs with a picture – text and picture centred vertically in the panel
+@media (min-width: 761px) {
+  .mj-tabs-img .tabs__content-item.is-active { display: flex !important; align-items: center; min-height: 100%; }
+  .mj-tabs-img .tabs__content-item-inner { align-items: center; width: 100%; }
+}
+
+// 1297574: a group without a picture gives the room to its second text column
+@media (min-width: 761px) {
+  .mj-groups .groupitems__container-items.is-active:not(:has(.mj-group-img)) { grid-template-columns: 1fr 2.5fr !important; }
+}
+
+// 1297672: lead step of a flow (plain text, no box, no number); CONTINUE then reveals 1/N
+.figma-flow .flowitems__flow.mj-flow-lead {
+  counter-increment: none;
+  .flowitems__flow-item { background: none; padding: 0 !important; color: inherit; }
+  .flowitems__flow-item::after { content: none !important; }
+}
+.figma-flow.mj-flow-lead--empty .flowitems__flow.mj-flow-lead { display: none; }
+.figma-flow .flowitems__flow.mj-flow-lead + .flowitems__flow { margin-top: 1rem; }
+
+// 1297565 / 1297663: smaller picture flippers (at most 640px wide, the card takes the photo's shape)
+.mj-photo-card--sm .component__widget,
+.mj-photo-card--sm .component-widget { max-width: 640px; }
+.mj-photo-card--sm .flipper-item-body img.mj-flipper-fig {
+  max-height: 15rem !important;
+  width: auto !important;
+  max-width: 100%;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
+
+
+// 1296702 / 1297575: WHO table – "Can be used", "Recommended" and "or" in rows of their own, as in the source
+.mj-ctable--who tr.mj-ctable__label td { padding-top: 0.75rem !important; padding-bottom: 0 !important; }
+.mj-ctable--who tr.mj-ctable__label th { padding: 0 !important; }
+.mj-ctable--who tr.mj-ctable__label + tr td, .mj-ctable--who tr.mj-ctable__label + tr th { padding-top: 0.25rem !important; }
+
+// 1297589: accordions with a picture – body text starts under the heading text, centred vertically on the picture
+@media (min-width: 761px) {
+  .accordion:not(.mj-study-acc) .accordion-item.has-image .accordion-item__content-inner { align-items: center; }
+  .accordion:not(.mj-study-acc) .accordion-item__body { box-sizing: border-box; padding-left: 2.25rem !important; }
+}
+
+// 1297587: Obesity pathophysiology carousel – text-based: the text is the card, the picture is a small decoration on
+// its right, the arrows sit on the edges of the card (desktop)
+@media (min-width: 761px) {
+  .mj-narrative-text {
+    .narrative__widget {
+      display: flex !important;
+      flex-direction: row;
+      align-items: center;
+      position: relative;
+      background: @paleBlue;
+      padding: 1.5rem 2rem;
+      margin: 0 !important;
+      overflow: visible !important;
+    }
+    .narrative__content {
+      order: 0;
+      flex: 1 1 auto;
+      width: auto !important;
+      padding-right: 2rem;
+    }
+    .narrative__slide-container {
+      order: 1;
+      flex: 0 0 34%;
+      width: 34% !important;
+      position: static !important;
+      overflow: hidden !important;
+    }
+    .narrative__controls { top: 50% !important; }
+    .narrative__controls-left { left: -25px !important; right: auto !important; }
+    .narrative__controls-right { right: -25px !important; left: auto !important; }
+  }
+}
+
+// 1297665: "Class of agent" tabs wide enough for every class name on one line (the header strip above follows)
+@media (min-width: 761px) {
+  .mj-has-head .groupitems__widget { grid-template-columns: 26rem 1fr !important; }
+  .mj-has-head .mj-gi-head > span:first-child { flex: 0 0 26rem; }
+  .mj-has-head .groupitems__container-groups .groupitems__group { width: 100% !important; max-width: none !important; box-sizing: border-box; }
+}
