@@ -1063,3 +1063,12 @@ html .mj-cards-2 .flipcard__item {
   .mj-has-head .mj-gi-head > span:first-child { flex: 0 0 26rem; }
   .mj-has-head .groupitems__container-groups .groupitems__group { width: 100% !important; max-width: none !important; box-sizing: border-box; }
 }
+
+// RT 1297968 (2026-12-09): a flip card's caption only while the picture is on screen (hidden when the card shows its
+// text side: 3D flip class, or the fade fallback that hides the front)
+.flipcard__notes { transition: opacity 0.3s, visibility 0.3s; }
+.flipcard:has(.flipcard__item.flipcard-flip) .flipcard__notes,
+.flipcard:has(.flipcard__item-front[style*="display: none"]) .flipcard__notes {
+  opacity: 0;
+  visibility: hidden;
+}
