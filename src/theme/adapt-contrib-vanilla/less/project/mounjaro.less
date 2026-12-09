@@ -959,16 +959,15 @@ html .mj-cards-2 .flipcard__item {
   top: 50%;
   height: 0;
   pointer-events: none;
+  // RT 1298210: a short vertical line ("check point") at every stop
   > span {
     position: absolute;
     top: 0;
-    width: 0.75rem;
-    height: 0.75rem;
-    margin: -0.375rem 0 0 -0.375rem;
-    border-radius: 50%;
-    background: #fff;
-    border: 2px solid @blue;
-    box-sizing: border-box;
+    width: 2px;
+    height: 1.125rem;
+    margin: -0.5625rem 0 0 -1px;
+    background: @blue;
+    border-radius: 1px;
   }
 }
 
@@ -1072,3 +1071,5 @@ html .mj-cards-2 .flipcard__item {
   opacity: 0;
   visibility: hidden;
 }
+// the handle is drawn over the stop lines
+.mj-slider-text .slideritems__slider-input { position: relative; z-index: 1; }
