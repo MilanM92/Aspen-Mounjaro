@@ -1192,3 +1192,11 @@ html body .mj-safety-card .mj-figure-holder.mj-figure-holder > img { background:
   &::-moz-range-track { background: transparent; border: 0; }
   &:focus-visible { outline: 2px solid @mj-heading; outline-offset: 6px; }
 }
+
+// RT 1299650: each assessment page shows its module's name in the top bar, like the module's own pages
+// (theme-common.less hides every title on co-10 / co-45 / co-55)
+.nav {
+  .location-id-co-10 & .m1-title,
+  .location-id-co-45 & .m4-title,
+  .location-id-co-55 & .m5-title { display: block; }
+}
