@@ -23,12 +23,13 @@ class Theme extends Backbone.Controller {
   setUpPhotoBackdrops() {
     const sel = [
       '.flipper-item-img', // flippers (Pathophysiology, Module 2 intro, Module 3 safety)
-      '.flipcard__item-frontImage', // flip cards (card rows, single cards)
-      '.mj-group-img .groupitems__image' // group items picture cell (its height follows the text next to it)
+      '.flipcard__item-frontImage' // flip cards (card rows, single cards)
     ].join(', ');
     const tag = () => document.querySelectorAll(sel).forEach(img => {
       const holder = img.parentElement;
       if (!holder || !img.currentSrc && !img.src) return;
+      // (user, 2026-12-10) figures (diagrams on white, fig_*) get a plain white surround instead of a blurred copy
+      if (/\/fig_[^/]*$/.test(img.getAttribute('src'))) { holder.classList.add('mj-figure-holder'); return; }
       const url = `url("${img.getAttribute('src')}")`;
       if (holder.style.getPropertyValue('--mj-photo') !== url) {
         holder.style.setProperty('--mj-photo', url);
@@ -89,10 +90,15 @@ class Theme extends Backbone.Controller {
       }
       const h = Math.round(Math.max(photoH, textH));
       boxes.forEach(b => { b.style.setProperty('height', h + 'px', 'important'); b.style.setProperty('max-height', 'none', 'important'); });
-      // the card is at most 8% taller than the photo (text needs a little more room): the photo fills the card instead of
-      // leaving thin blurred bands; a bigger difference keeps the whole photo on its blurred backdrop
-      const front = img.parentElement;
-      if (front) front.classList.toggle('mj-photo-fill', h <= photoH * 1.08);
+    });
+    // (user, 2026-12-10) no thin blurred band around any photo: when its box has nearly the photo's shape (within 8%,
+    // e.g. a card row grown a few px for its back text) the photo fills the box; only a bigger difference keeps the
+    // whole photo on its blurred backdrop
+    const fillPhotos = () => document.querySelectorAll('.mj-photo-backdrop').forEach(holder => {
+      const img = holder.querySelector(':scope > img');
+      if (!img || !img.naturalWidth || !holder.offsetWidth || !holder.offsetHeight) return;
+      const nat = img.naturalWidth / img.naturalHeight, box = holder.offsetWidth / holder.offsetHeight;
+      holder.classList.toggle('mj-photo-fill', Math.max(nat, box) / Math.min(nat, box) <= 1.08);
     });
     // Phones: every side of a flipper gets its own height and the card follows the side that is shown. The picture
     // side is exactly as tall as its picture (so the photo fills it: no bands, no blank space); a text or figure side
@@ -140,7 +146,7 @@ class Theme extends Backbone.Controller {
       }
       input.insertAdjacentElement('afterend', marks);
     });
-    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); markSliders(); };
+    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); markSliders(); fillPhotos(); };
     document.addEventListener('load', e => { if (e.target.closest && e.target.closest('.mj-photo-card, .flipper')) fitAll(); }, true);
     let timer;
     const later = () => { clearTimeout(timer); timer = setTimeout(fitAll, 150); };

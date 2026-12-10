@@ -1106,3 +1106,8 @@ html .mj-cards-2 .flipcard__item {
 // photo (theme.js fitPhotoCards adds .mj-photo-fill), the photo fills the card and the backdrop is not shown
 html body .mj-photo-backdrop.mj-photo-backdrop.mj-photo-fill > img { object-fit: cover !important; }
 .mj-photo-backdrop.mj-photo-fill::before { display: none; }
+// figures (diagrams on white, fig_*) inside flippers / flip cards: whole figure on plain white, no blurred surround
+html body .mj-figure-holder.mj-figure-holder {
+  background: #fff !important;
+  > img { width: 100% !important; height: 100% !important; max-height: none !important; object-fit: contain !important; background: #fff !important; }
+}

@@ -425,7 +425,7 @@
         "title": "",
         "body": "",
         "_graphic": {
-          "src": "course/en/images/mj1/card_1200016456.jpg",
+          "src": "course/en/images/mj1/ss_1200016456.jpg",
           "alt": "Doctor holding a 3D render of DNA"
         },
         "_classes": "mj-group-img"
@@ -691,7 +691,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Digital glucometer with test strip and lancets",
-          "src": "course/en/images/mj1/wide_2756720695.jpg"
+          "src": "course/en/images/mj1/card_2756720695.jpg"
         }
       },
       {
@@ -701,7 +701,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Woman using a lancet pen to test her blood sugar",
-          "src": "course/en/images/mj1/wide_2827971769.jpg"
+          "src": "course/en/images/mj1/card_2827971769.jpg"
         }
       },
       {
@@ -711,7 +711,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Blood glucose sensor on a child’s arm",
-          "src": "course/en/images/mj1/wide_2310698087.jpg"
+          "src": "course/en/images/mj1/card_2310698087.jpg"
         }
       }
     ],
@@ -1332,7 +1332,7 @@
         "title": "",
         "body": "Energy regulation involves a complex interaction between central regulatory pathways and multiple peripheral feedback signals arising from adipose and the gastrointestinal (GI) tract.",
         "_graphic": {
-          "src": "course/en/images/mj1/wide_1240088047.jpg",
+          "src": "course/en/images/mj1/card_1240088047.jpg",
           "alt": "Digital health concept",
           "attribution": ""
         },
@@ -1342,7 +1342,7 @@
         "title": "",
         "body": "It is a dynamic process in which adjustments to one component of energy balance may elicit biological and/or behavioural ‘compensation’ in other components of the system.<br><br>These auto-regulatory or compensatory responses act to minimise disruptions to energy homoeostasis, and in turn, body weight.",
         "_graphic": {
-          "src": "course/en/images/mj1/wide_2122515158.jpg",
+          "src": "course/en/images/mj1/card_2122515158.jpg",
           "alt": "Habit tracker and calendar",
           "attribution": ""
         },
@@ -1352,7 +1352,7 @@
         "title": "",
         "body": "Neurons trigger the release of peptides that stimulate melanocortin receptors (MC3 and MC4), which increases energy expenditure and decreases appetite.<br><br>This circuit is stimulated by adiposity and anorexigenic signals.<ul><li>Peripheral signals related to energy stores are triggered by adipose tissue (leptin) and the pancreas (insulin).</li><li>Gut hormones with incretin-, hunger-, and satiety-stimulating effects, such as glucagon-like peptide-1 (GLP-1), glucose-dependent insulinotropic polypeptide (GIP) improves the response of the pancreas to absorbed nutrients; GLP-1 reduce food intake centrally.</li><li>Secretin and cholecystokinin released from the gut inhibit appetite via the vagus nerve, which stimulate the brain.</li></ul>",
         "_graphic": {
-          "src": "course/en/images/mj1/wide_2514971149.jpg",
+          "src": "course/en/images/mj1/card_2514971149.jpg",
           "alt": "Scientist analysing a blood sample",
           "attribution": ""
         },
@@ -1362,7 +1362,7 @@
         "title": "",
         "body": "When more energy is taken in than what can be stored in adipose tissue, fat molecules are stored in metabolically active cells, tissues, and organs (including skeletal muscle, heart, liver, kidney, pancreas, brain, and the intestinal tract).",
         "_graphic": {
-          "src": "course/en/images/mj1/wide_2314151901.jpg",
+          "src": "course/en/images/mj1/card_2314151901.jpg",
           "alt": "Doctor holding a liver anatomy model",
           "attribution": ""
         },
@@ -1372,7 +1372,7 @@
         "title": "",
         "body": "Hence, the pathophysiology of obesity not only involves an increase in total body fat, especially in the intra-abdominal compartment in the presence of insulin resistance, but is also deposited into non-adipose tissues, especially in the liver, skeletal muscle, and the pancreas.",
         "_graphic": {
-          "src": "course/en/images/mj1/wide_2764217489.jpg",
+          "src": "course/en/images/mj1/card_2764217489.jpg",
           "alt": "Liver anatomy model",
           "attribution": ""
         },
@@ -1528,7 +1528,7 @@
         "body": "Urbanisation reduced physical activity, with screen time displacing active pursuits.",
         "_imageAlignment": "right",
         "_graphic": {
-          "src": "course/en/images/mj1/card_2441947895.jpg",
+          "src": "course/en/images/mj1/ss_2441947895.jpg",
           "alt": "Man lounging on a sofa with a remote control",
           "attribution": ""
         },
@@ -1939,7 +1939,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Tape measure and bathroom scale",
-          "src": "course/en/images/mj1/wide_154857305.jpg"
+          "src": "course/en/images/mj1/card_154857305.jpg"
         }
       },
       {
@@ -1949,7 +1949,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Group of schoolchildren",
-          "src": "course/en/images/mj1/wide_2386053673.jpg"
+          "src": "course/en/images/mj1/card_2386053673.jpg"
         }
       },
       {
@@ -1959,7 +1959,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Girl weighing herself on scales",
-          "src": "course/en/images/mj1/wide_2688469869.jpg"
+          "src": "course/en/images/mj1/card_2688469869.jpg"
         }
       },
       {
@@ -1969,7 +1969,7 @@
         "_classes": "",
         "_graphic": {
           "alt": "Doctor analysing healthcare data on a laptop",
-          "src": "course/en/images/mj1/wide_2712469051.jpg"
+          "src": "course/en/images/mj1/card_2712469051.jpg"
         }
       }
     ],
