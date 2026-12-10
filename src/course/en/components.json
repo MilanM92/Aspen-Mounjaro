@@ -5092,7 +5092,7 @@
     "_layout": "full",
     "title": "c-m3-01-04",
     "displayTitle": "",
-    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip_hd.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
+    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.svg' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -5272,7 +5272,7 @@
     "_layout": "full",
     "title": "c-m3-02-02",
     "displayTitle": "",
-    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip_hd.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
+    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.svg' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
