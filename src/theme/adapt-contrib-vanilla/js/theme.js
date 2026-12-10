@@ -141,12 +141,16 @@ class Theme extends Backbone.Controller {
       marks.setAttribute('aria-hidden', 'true');
       for (let i = 0; i < stops; i++) {
         const m = document.createElement('span');
-        m.style.left = `calc(12.5px + (100% - 25px) * ${i / (stops - 1)})`;
+        m.style.left = `calc(11px + (100% - 22px) * ${i / (stops - 1)})`; // 22px handle (mounjaro.less)
         marks.appendChild(m);
       }
       input.insertAdjacentElement('afterend', marks);
     });
-    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); markSliders(); fillPhotos(); };
+    // blue fill of the slider track up to the handle (mounjaro.less: --mj-p, 0…1)
+    const fillSlider = input => { const max = +input.max || 1; input.style.setProperty('--mj-p', String(((+input.value || 0) - (+input.min || 0)) / (max - (+input.min || 0)))); };
+    const fillSliders = () => document.querySelectorAll('.slideritems__slider-input').forEach(fillSlider);
+    ['input', 'change'].forEach(ev => document.addEventListener(ev, e => { if (e.target.matches && e.target.matches('.slideritems__slider-input')) fillSlider(e.target); }, true));
+    const fitAll = () => { fitRows(); fitPhotoCards(); fitFlippersPhone(); markSliders(); fillSliders(); fillPhotos(); };
     document.addEventListener('load', e => { if (e.target.closest && e.target.closest('.mj-photo-card, .flipper')) fitAll(); }, true);
     let timer;
     const later = () => { clearTimeout(timer); timer = setTimeout(fitAll, 150); };

@@ -1152,3 +1152,40 @@ html body .mj-safety-card .mj-figure-holder.mj-figure-holder > img { background:
 .mj-continue-block .component__body { margin-bottom: 0 !important; }
 .trickle-button.mj-continue { padding-top: 0.75rem; padding-bottom: 2.5rem; }
 .trickle-button.mj-continue .trickle__btn { text-transform: uppercase; font-weight: 600; letter-spacing: 0.02em; padding: 0.75rem 2.5rem; }
+
+// (user, 2026-12-10) slider handle and stop marks line up at every stop: the browser's own handle (its size differs per
+// browser) is replaced by a 22px circle, so the handle's centre runs from 11px to (width − 11px) – exactly where
+// theme.js places the marks. The blue fill up to the handle comes from --mj-p (0…1, set by theme.js).
+.slideritems .slideritems__slider-input {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: block !important;
+  width: 100%;
+  height: 8px !important;
+  margin: 12px 0 !important;
+  border-radius: 4px;
+  cursor: pointer;
+  background: linear-gradient(to right,
+    #0075ff 0, #0075ff calc(11px + (100% - 22px) * var(--mj-p, 0)),
+    #d4d8de calc(11px + (100% - 22px) * var(--mj-p, 0)), #d4d8de 100%) !important;
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 0;
+    border-radius: 50%;
+    background: #0075ff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  }
+  &::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border: 0;
+    border-radius: 50%;
+    background: #0075ff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  }
+  &::-moz-range-track { background: transparent; border: 0; }
+  &:focus-visible { outline: 2px solid @mj-heading; outline-offset: 6px; }
+}
