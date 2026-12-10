@@ -415,7 +415,8 @@ html:not(.size-medium):not(.size-small) .mj-cards-3 .flipcard__item {
   color: @blue;
   p { margin: 0 0 0.75rem; }
   &__title { font-size: 1.125rem; }
-  &__logos { display: block; width: 100%; max-width: 487px; margin: 1rem auto 0; }
+  // RT 1299146: the only logo source is 487px wide: shown a little smaller than that (sharpened copy) so it stays crisp
+  &__logos { display: block; width: 100%; max-width: 420px; margin: 1rem auto 0; }
 }
 .mj-notice-comp .component__inner { padding-bottom: 0; }
 
@@ -1120,3 +1121,28 @@ html body .mj-figure-holder.mj-figure-holder {
   .groupitems .groupitems__container-groups > :last-child,
   .groupitems .groupitems__container-groups > :last-child button { margin-bottom: 0 !important; }
 }
+
+// ---------- RT round 2026-12-10 (Module 3) ----------
+// 1299142: less space between the header text and the instruction of the block that follows it
+.figma-header:has(.component__body) + .block .component__instruction-inner { padding-top: 0.5rem !important; }
+// 1299142: "or" under the first two product cards (SB)
+.mj-card-or { display: block; margin-top: 0.5rem; font-size: 1.125rem; font-weight: 400; color: @mj-heading; }
+// 1299158: a line of space between a list and the text after it
+.mj-after-list { margin: 1rem 0 0 !important; }
+// 1299161: SURPASS (T2DM) / SURMOUNT: section headings (a level above the study headings) in their own block –
+// larger and centred, the intro text + picture below with a smaller picture
+.mj-section-title { font-size: 2.5rem !important; line-height: 1.2 !important; }
+.mj-section-head { text-align: center; }
+.mj-section-head .component__header, .mj-section-head .component__title { text-align: center; }
+.mj-section-head .component__title-inner { display: inline-block; }
+.mj-section-head + .mj-text-image > .block__inner { padding-top: 0 !important; }
+.mj-section-head > .block__inner { padding-bottom: 1rem !important; }
+@media (min-width: 761px) {
+  .mj-section-intro .component.text { flex: 1 1 0; min-width: 0; width: auto !important; }
+  .mj-section-intro .component.graphic { flex: 0 0 32%; width: 32% !important; max-width: 32%; }
+}
+// 1299171: safety flip cards: the recurring safety icon on a small card
+.mj-safety-card .component__widget,
+.mj-safety-card .component-widget { max-width: 380px !important; }
+html body .mj-safety-card .mj-figure-holder.mj-figure-holder,
+html body .mj-safety-card .mj-figure-holder.mj-figure-holder > img { background: #ebf7fb !important; }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="0 0 480 400" role="img" aria-label="Safety">
+  <!-- RT 1299171: recurring safety icon on the front of every Module 3 safety flip card (clipboard + shield, "SAFETY") -->
+  <rect width="480" height="400" fill="#ebf7fb"/>
+  <g fill="none" stroke="#003689" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- clipboard -->
+    <path d="M196 74 H168 a14 14 0 0 0 -14 14 V280 a14 14 0 0 0 14 14 H246"/>
+    <path d="M284 74 H312 a14 14 0 0 1 14 14 V168"/>
+    <rect x="196" y="58" width="88" height="34" rx="7"/>
+    <path d="M186 136 V164 M172 150 H200"/>
+    <path d="M222 150 H296"/>
+    <path d="M182 196 H282"/>
+    <path d="M182 240 H244"/>
+    <!-- shield with tick -->
+    <path d="M300 186 L340 172 L380 186 V226 C380 258 362 280 340 292 C318 280 300 258 300 226 Z"/>
+    <path d="M321 230 L335 245 L361 214"/>
+  </g>
+  <text x="240" y="358" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="44" font-weight="600" letter-spacing="10" fill="#003689">SAFETY</text>
+</svg>

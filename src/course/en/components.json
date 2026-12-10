@@ -4986,7 +4986,7 @@
     "_layout": "full",
     "title": "Product Overview",
     "displayTitle": "<span class='figma-eyebrow'>MOUNJARO</span><span class='title figma-title'>PRODUCT OVERVIEW</span>",
-    "body": "<b>Tirzepatide 2.5 mg / 5 mg / 7.5 mg / 10 mg / 12.5 mg / 15 mg as</b>",
+    "body": "Mounjaro comes in six strengths and three presentations.<br><br><b>Tirzepatide 2.5 mg / 5 mg / 7.5 mg / 10 mg / 12.5 mg / 15 mg as</b>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": true
@@ -5012,7 +5012,7 @@
           "alt": "Pre-filled injection pens"
         },
         "backTitle": "",
-        "backBody": "<span class='mj-card-word mj-card-word--sm'>Solution for injection in pre&#8209;filled&nbsp;pen</span>"
+        "backBody": "<span class='mj-card-word mj-card-word--sm'>Solution for injection in pre&#8209;filled&nbsp;pen</span><span class='mj-card-or'>or</span>"
       },
       {
         "frontImage": {
@@ -5020,7 +5020,7 @@
           "alt": "Single-dose vial with syringe"
         },
         "backTitle": "",
-        "backBody": "<span class='mj-card-word mj-card-word--sm'>Solution for injection in single-dose vial</span>"
+        "backBody": "<span class='mj-card-word mj-card-word--sm'>Solution for injection in single-dose vial</span><span class='mj-card-or'>or</span>"
       },
       {
         "frontImage": {
@@ -5092,7 +5092,7 @@
     "_layout": "full",
     "title": "c-m3-01-04",
     "displayTitle": "",
-    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
+    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip_hd.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -5131,14 +5131,29 @@
     }
   },
   {
+    "_id": "c-m3-01-08",
+    "_parentId": "b-m3-01-08",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "",
+    "_layout": "full",
+    "title": "Dosing & Administration",
+    "displayTitle": "<span class='sub-title'>Dosing &amp; Administration</span>",
+    "body": "<div class='mj-iconlist mj-photolist'><div class='mj-iconlist__item'><img class='mj-iconlist__photo' src='course/en/images/mj3/card_2797014791.jpg' alt='Self-injection with a pen in the abdomen'><p>Tirzepatide is to be injected subcutaneously in the abdomen, thigh or another person should inject in the back of the upper arm.</p></div><div class='mj-iconlist__item'><img class='mj-iconlist__photo' src='course/en/images/mj3/card_4208800207.jpg' alt='Hand holding an injection pen'><p>The dose can be administered at any time of day, with or without meals.</p></div><div class='mj-iconlist__item'><img class='mj-iconlist__photo' src='course/en/images/mj3/card_267836468.jpg' alt='Injection site rotation'><p>Injection sites should be rotated with each dose. If a patient also injects insulin, they should inject tirzepatide into a different injection site.</p></div></div>",
+    "instruction": "",
+    "_pageLevelProgress": {
+      "_isEnabled": true
+    }
+  },
+  {
     "_id": "c-m3-01-07",
     "_parentId": "b-m3-01-07",
     "_type": "component",
     "_component": "sliderItems",
     "_classes": "mj-slider-text mj-slider-5",
     "_layout": "full",
-    "title": "Dosing & Administration",
-    "displayTitle": "<span class='sub-title'>Dosing &amp; Administration</span>",
+    "title": "c-m3-01-07",
+    "displayTitle": "",
     "body": "",
     "instruction": "Drag the slider to reveal more information.",
     "_setCompletionOn": "allItems",
@@ -5196,21 +5211,6 @@
         "_classes": ""
       }
     ],
-    "_pageLevelProgress": {
-      "_isEnabled": true
-    }
-  },
-  {
-    "_id": "c-m3-01-08",
-    "_parentId": "b-m3-01-08",
-    "_type": "component",
-    "_component": "text",
-    "_classes": "",
-    "_layout": "full",
-    "title": "c-m3-01-08",
-    "displayTitle": "",
-    "body": "<div class='mj-iconlist mj-photolist'><div class='mj-iconlist__item'><img class='mj-iconlist__photo' src='course/en/images/mj3/card_2797014791.jpg' alt='Self-injection with a pen in the abdomen'><p>Tirzepatide is to be injected subcutaneously in the abdomen, thigh or another person should inject in the back of the upper arm.</p></div><div class='mj-iconlist__item'><img class='mj-iconlist__photo' src='course/en/images/mj3/card_4208800207.jpg' alt='Hand holding an injection pen'><p>The dose can be administered at any time of day, with or without meals.</p></div><div class='mj-iconlist__item'><img class='mj-iconlist__photo' src='course/en/images/mj3/card_267836468.jpg' alt='Injection site rotation'><p>Injection sites should be rotated with each dose. If a patient also injects insulin, they should inject tirzepatide into a different injection site.</p></div></div>",
-    "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
     }
@@ -5272,7 +5272,7 @@
     "_layout": "full",
     "title": "c-m3-02-02",
     "displayTitle": "",
-    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
+    "body": "<div class='mj-notice'><p class='mj-notice__title'><b>Notice</b></p><p>Intended solely for internal training purposes, the material below should not be shared externally.</p><p><b>Aspen Pharmacare</b> grants no endorsement to any use of medicines that falls outside the approved product information.</p><img class='mj-notice__logos' src='course/en/images/mj3/logos_strip_hd.png' alt='Lilly. Healthcare. We Care. Aspen Pharmacare'></div>",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": false
@@ -5475,7 +5475,22 @@
     "_layout": "full",
     "title": "Clinical Evidence",
     "displayTitle": "<span class='figma-eyebrow'>MOUNJARO</span><span class='title figma-title'>CLINICAL EVIDENCE</span>",
-    "body": "This section will outline a number of SURPASS, SURMOUNT and other studies.<br><br>For each study, we will look at:<ul><li>Design</li><li>Comparator</li><li>Patient population</li><li>Outcomes (in words and then in a table)</li><li>Safety</li></ul>At the end, we will recap key outcomes and studies that support this.",
+    "body": "This section will outline a number of SURPASS, SURMOUNT and other studies.<br><br>For each study, we will look at:<ul><li>Design</li><li>Comparator</li><li>Patient population</li><li>Outcomes (in words and then in a table)</li><li>Safety</li></ul><p class='mj-after-list'>After reviewing the studies, we’ll recap key benefits, with the outcomes and studies that support them.</p>",
+    "instruction": "",
+    "_pageLevelProgress": {
+      "_isEnabled": true
+    }
+  },
+  {
+    "_id": "c-m3-03-02h",
+    "_parentId": "b-m3-03-02h",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "",
+    "_layout": "full",
+    "title": "SURPASS (T2DM)",
+    "displayTitle": "<span class='sub-title mj-section-title'>SURPASS (T2DM)</span>",
+    "body": "",
     "instruction": "",
     "_pageLevelProgress": {
       "_isEnabled": true
@@ -5488,12 +5503,12 @@
     "_component": "text",
     "_classes": "",
     "_layout": "left",
-    "title": "SURPASS (T2DM)",
-    "displayTitle": "<span class='sub-title'>SURPASS (T2DM)</span>",
+    "title": "c-m3-03-02t",
+    "displayTitle": "",
     "body": "For treatment in T2DM, the SURPASS studies were conducted to confirm its efficacy in glycaemic control, reduce comorbidities and safety.<br><br>Post-hoc analyses and smaller studies were also conducted to establish tirzepatide’s benefit in specified subgroups.",
     "instruction": "",
     "_pageLevelProgress": {
-      "_isEnabled": true
+      "_isEnabled": false
     }
   },
   {
@@ -5591,7 +5606,7 @@
     "_parentId": "b-m3-s01-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-2",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s01-3",
     "displayTitle": "",
@@ -5601,7 +5616,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2512698435.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -5767,7 +5782,7 @@
     "_parentId": "b-m3-s02-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-3",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-3",
     "_layout": "full",
     "title": "c-m3-s02-3",
     "displayTitle": "",
@@ -5777,7 +5792,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2630285245.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -5948,7 +5963,7 @@
     "_parentId": "b-m3-s03-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-2",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s03-3",
     "displayTitle": "",
@@ -5958,7 +5973,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2445648505.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -6124,7 +6139,7 @@
     "_parentId": "b-m3-s04-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-4",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-4",
     "_layout": "full",
     "title": "c-m3-s04-3",
     "displayTitle": "",
@@ -6134,7 +6149,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_4222350829.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -6310,7 +6325,7 @@
     "_parentId": "b-m3-s05-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-1",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s05-3",
     "displayTitle": "",
@@ -6320,7 +6335,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2121207524.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -6528,7 +6543,7 @@
     "_parentId": "b-m3-s06-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-3",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-3",
     "_layout": "full",
     "title": "c-m3-s06-3",
     "displayTitle": "",
@@ -6538,7 +6553,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_1967834665.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -6720,7 +6735,7 @@
     "_parentId": "b-m3-s07-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-2",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s07-3",
     "displayTitle": "",
@@ -6730,7 +6745,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_1111218392.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -6907,7 +6922,7 @@
     "_parentId": "b-m3-s08-3",
     "_type": "component",
     "_component": "flipcard",
-    "_classes": "mj-card-single mj-card-safety mj-photo-card",
+    "_classes": "mj-card-single mj-card-safety mj-photo-card mj-safety-card",
     "_layout": "full",
     "title": "c-m3-s08-3",
     "displayTitle": "",
@@ -6918,7 +6933,7 @@
     "_items": [
       {
         "frontImage": {
-          "src": "course/en/images/mj3/ss_2591044915.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         },
         "backTitle": "",
@@ -7003,18 +7018,33 @@
     }
   },
   {
+    "_id": "c-m3-04-01h",
+    "_parentId": "b-m3-04-01h",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "",
+    "_layout": "full",
+    "title": "SURMOUNT",
+    "displayTitle": "<span class='sub-title mj-section-title'>SURMOUNT</span>",
+    "body": "",
+    "instruction": "",
+    "_pageLevelProgress": {
+      "_isEnabled": true
+    }
+  },
+  {
     "_id": "c-m3-04-01t",
     "_parentId": "b-m3-04-01",
     "_type": "component",
     "_component": "text",
     "_classes": "",
     "_layout": "left",
-    "title": "SURMOUNT",
-    "displayTitle": "<span class='sub-title'>SURMOUNT</span>",
+    "title": "c-m3-04-01t",
+    "displayTitle": "",
     "body": "Tirzepatide was studied in the SURMOUNT studies to confirm its efficacy in weight management in patients that were overweight/obese and the impact it has on obesity-related complications.<br><br>Post-hoc analyses and smaller studies were also conducted to establish tirzepatide’s benefit in specified subgroups.<br><br>As before, we will review key points from each individual study.",
     "instruction": "",
     "_pageLevelProgress": {
-      "_isEnabled": true
+      "_isEnabled": false
     }
   },
   {
@@ -7112,7 +7142,7 @@
     "_parentId": "b-m3-s09-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-2",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-2",
     "_layout": "full",
     "title": "c-m3-s09-3",
     "displayTitle": "",
@@ -7122,7 +7152,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2582401035.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -7288,7 +7318,7 @@
     "_parentId": "b-m3-s10-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-1",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s10-3",
     "displayTitle": "",
@@ -7298,7 +7328,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2591044915.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -7459,7 +7489,7 @@
     "_parentId": "b-m3-s11-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-1",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s11-3",
     "displayTitle": "",
@@ -7469,7 +7499,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2591044915.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -7630,7 +7660,7 @@
     "_parentId": "b-m3-s12-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-1",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s12-3",
     "displayTitle": "",
@@ -7640,7 +7670,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_4219872343.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
@@ -7848,7 +7878,7 @@
     "_parentId": "b-m3-s13-3",
     "_type": "component",
     "_component": "flipper",
-    "_classes": "mj-photo-card mj-flip-of-1",
+    "_classes": "mj-photo-card mj-safety-card mj-flip-of-1",
     "_layout": "full",
     "title": "c-m3-s13-3",
     "displayTitle": "",
@@ -7858,7 +7888,7 @@
     "_items": [
       {
         "_graphic": {
-          "src": "course/en/images/mj3/ss_2738675505.jpg",
+          "src": "course/en/images/mj3/fig_safety.svg",
           "alt": "Safety"
         }
       },
