@@ -8601,16 +8601,16 @@
     "_recordInteraction": true,
     "_items": [
       {
-        "text": "6",
-        "_shouldBeSelected": true
+        "text": "3",
+        "_shouldBeSelected": false
       },
       {
         "text": "5",
         "_shouldBeSelected": false
       },
       {
-        "text": "3",
-        "_shouldBeSelected": false
+        "text": "6",
+        "_shouldBeSelected": true
       }
     ],
     "_feedback": {
