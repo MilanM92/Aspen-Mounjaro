@@ -5482,6 +5482,21 @@
     }
   },
   {
+    "_id": "c-m3-03-01c",
+    "_parentId": "b-m3-03-01c",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "",
+    "_layout": "full",
+    "title": "c-m3-03-01c",
+    "displayTitle": "",
+    "body": "Select Continue to start reviewing the SURPASS studies.",
+    "instruction": "",
+    "_pageLevelProgress": {
+      "_isEnabled": false
+    }
+  },
+  {
     "_id": "c-m3-03-02h",
     "_parentId": "b-m3-03-02h",
     "_type": "component",
@@ -7018,6 +7033,21 @@
     }
   },
   {
+    "_id": "c-m3-04-00c",
+    "_parentId": "b-m3-04-00c",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "",
+    "_layout": "full",
+    "title": "c-m3-04-00c",
+    "displayTitle": "",
+    "body": "Select Continue to proceed to the next set of studies.",
+    "instruction": "",
+    "_pageLevelProgress": {
+      "_isEnabled": false
+    }
+  },
+  {
     "_id": "c-m3-04-01h",
     "_parentId": "b-m3-04-01h",
     "_type": "component",
@@ -8432,6 +8462,21 @@
     },
     "_pageLevelProgress": {
       "_isEnabled": true
+    }
+  },
+  {
+    "_id": "c-m3-05-00c",
+    "_parentId": "b-m3-05-00c",
+    "_type": "component",
+    "_component": "text",
+    "_classes": "",
+    "_layout": "full",
+    "title": "c-m3-05-00c",
+    "displayTitle": "",
+    "body": "You have completed the review of the clinical evidence.<br>Select Continue to proceed to the clinical summary.",
+    "instruction": "",
+    "_pageLevelProgress": {
+      "_isEnabled": false
     }
   },
   {

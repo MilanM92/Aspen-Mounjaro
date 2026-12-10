@@ -1444,6 +1444,41 @@
     "_trackingId": 91
   },
   {
+    "_id": "b-m3-03-01c",
+    "_parentId": "a-m3-03",
+    "_type": "block",
+    "_classes": "block extend-content-container mj-continue-block",
+    "title": "b-m3-03-01c",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_trackingId": 92,
+    "_trickle": {
+      "_isEnabled": true,
+      "_autoScroll": true,
+      "_scrollDuration": 500,
+      "_onChildren": false,
+      "_scrollTo": "@block +1",
+      "_button": {
+        "_isEnabled": true,
+        "_styleBeforeCompletion": "visible",
+        "_styleAfterClick": "hidden",
+        "_isFullWidth": false,
+        "_autoHide": false,
+        "_className": "mj-continue",
+        "text": "Continue",
+        "startText": "Begin",
+        "finalText": "Finish",
+        "_component": "trickle-button"
+      },
+      "_stepLocking": {
+        "_isEnabled": true,
+        "_isCompletionRequired": true,
+        "_isLockedOnRevisit": false
+      }
+    }
+  },
+  {
     "_id": "b-m3-03-02h",
     "_parentId": "a-m3-03",
     "_type": "block",
@@ -1452,7 +1487,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 92
+    "_trackingId": 93
   },
   {
     "_id": "b-m3-03-02",
@@ -1463,7 +1498,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 93
+    "_trackingId": 94
   },
   {
     "_id": "b-m3-s01-1",
@@ -1474,7 +1509,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 94
+    "_trackingId": 95
   },
   {
     "_id": "b-m3-s01-2",
@@ -1485,7 +1520,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 95
+    "_trackingId": 96
   },
   {
     "_id": "b-m3-s01-3",
@@ -1496,7 +1531,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 96
+    "_trackingId": 97
   },
   {
     "_id": "b-m3-s01-4",
@@ -1507,7 +1542,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 97
+    "_trackingId": 98
   },
   {
     "_id": "b-m3-s02-1",
@@ -1518,7 +1553,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 98
+    "_trackingId": 99
   },
   {
     "_id": "b-m3-s02-2",
@@ -1529,7 +1564,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 99
+    "_trackingId": 100
   },
   {
     "_id": "b-m3-s02-3",
@@ -1540,7 +1575,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 100
+    "_trackingId": 101
   },
   {
     "_id": "b-m3-s02-4",
@@ -1551,7 +1586,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 101
+    "_trackingId": 102
   },
   {
     "_id": "b-m3-s03-1",
@@ -1562,7 +1597,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 102
+    "_trackingId": 103
   },
   {
     "_id": "b-m3-s03-2",
@@ -1573,7 +1608,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 103
+    "_trackingId": 104
   },
   {
     "_id": "b-m3-s03-3",
@@ -1584,7 +1619,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 104
+    "_trackingId": 105
   },
   {
     "_id": "b-m3-s03-4",
@@ -1595,7 +1630,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 105
+    "_trackingId": 106
   },
   {
     "_id": "b-m3-s04-1",
@@ -1606,7 +1641,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 106
+    "_trackingId": 107
   },
   {
     "_id": "b-m3-s04-2",
@@ -1617,7 +1652,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 107
+    "_trackingId": 108
   },
   {
     "_id": "b-m3-s04-3",
@@ -1628,7 +1663,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 108
+    "_trackingId": 109
   },
   {
     "_id": "b-m3-s04-4",
@@ -1639,7 +1674,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 109
+    "_trackingId": 110
   },
   {
     "_id": "b-m3-s05-1",
@@ -1650,7 +1685,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 110
+    "_trackingId": 111
   },
   {
     "_id": "b-m3-s05-2",
@@ -1661,7 +1696,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 111
+    "_trackingId": 112
   },
   {
     "_id": "b-m3-s05-3",
@@ -1672,7 +1707,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 112
+    "_trackingId": 113
   },
   {
     "_id": "b-m3-s05-4",
@@ -1683,7 +1718,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 113
+    "_trackingId": 114
   },
   {
     "_id": "b-m3-03-50",
@@ -1694,7 +1729,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 114
+    "_trackingId": 115
   },
   {
     "_id": "b-m3-s06-1",
@@ -1705,7 +1740,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 115
+    "_trackingId": 116
   },
   {
     "_id": "b-m3-s06-2",
@@ -1716,7 +1751,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 116
+    "_trackingId": 117
   },
   {
     "_id": "b-m3-s06-3",
@@ -1727,7 +1762,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 117
+    "_trackingId": 118
   },
   {
     "_id": "b-m3-s06-4",
@@ -1738,7 +1773,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 118
+    "_trackingId": 119
   },
   {
     "_id": "b-m3-s07-1",
@@ -1749,7 +1784,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 119
+    "_trackingId": 120
   },
   {
     "_id": "b-m3-s07-2",
@@ -1760,7 +1795,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 120
+    "_trackingId": 121
   },
   {
     "_id": "b-m3-s07-3",
@@ -1771,7 +1806,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 121
+    "_trackingId": 122
   },
   {
     "_id": "b-m3-s07-4",
@@ -1782,7 +1817,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 122
+    "_trackingId": 123
   },
   {
     "_id": "b-m3-s08-1",
@@ -1793,7 +1828,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 123
+    "_trackingId": 124
   },
   {
     "_id": "b-m3-s08-2",
@@ -1804,7 +1839,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 124
+    "_trackingId": 125
   },
   {
     "_id": "b-m3-s08-3",
@@ -1815,7 +1850,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 125
+    "_trackingId": 126
   },
   {
     "_id": "b-m3-s08-4",
@@ -1826,7 +1861,42 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 126
+    "_trackingId": 127
+  },
+  {
+    "_id": "b-m3-04-00c",
+    "_parentId": "a-m3-04",
+    "_type": "block",
+    "_classes": "block extend-content-container mj-continue-block",
+    "title": "b-m3-04-00c",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_trackingId": 128,
+    "_trickle": {
+      "_isEnabled": true,
+      "_autoScroll": true,
+      "_scrollDuration": 500,
+      "_onChildren": false,
+      "_scrollTo": "@block +1",
+      "_button": {
+        "_isEnabled": true,
+        "_styleBeforeCompletion": "visible",
+        "_styleAfterClick": "hidden",
+        "_isFullWidth": false,
+        "_autoHide": false,
+        "_className": "mj-continue",
+        "text": "Continue",
+        "startText": "Begin",
+        "finalText": "Finish",
+        "_component": "trickle-button"
+      },
+      "_stepLocking": {
+        "_isEnabled": true,
+        "_isCompletionRequired": true,
+        "_isLockedOnRevisit": false
+      }
+    }
   },
   {
     "_id": "b-m3-04-01h",
@@ -1837,7 +1907,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 127
+    "_trackingId": 129
   },
   {
     "_id": "b-m3-04-01",
@@ -1848,7 +1918,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 128
+    "_trackingId": 130
   },
   {
     "_id": "b-m3-s09-1",
@@ -1859,7 +1929,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 129
+    "_trackingId": 131
   },
   {
     "_id": "b-m3-s09-2",
@@ -1870,7 +1940,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 130
+    "_trackingId": 132
   },
   {
     "_id": "b-m3-s09-3",
@@ -1881,7 +1951,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 131
+    "_trackingId": 133
   },
   {
     "_id": "b-m3-s09-4",
@@ -1892,7 +1962,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 132
+    "_trackingId": 134
   },
   {
     "_id": "b-m3-s10-1",
@@ -1903,7 +1973,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 133
+    "_trackingId": 135
   },
   {
     "_id": "b-m3-s10-2",
@@ -1914,7 +1984,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 134
+    "_trackingId": 136
   },
   {
     "_id": "b-m3-s10-3",
@@ -1925,7 +1995,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 135
+    "_trackingId": 137
   },
   {
     "_id": "b-m3-s10-4",
@@ -1936,7 +2006,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 136
+    "_trackingId": 138
   },
   {
     "_id": "b-m3-s11-1",
@@ -1947,7 +2017,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 137
+    "_trackingId": 139
   },
   {
     "_id": "b-m3-s11-2",
@@ -1958,7 +2028,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 138
+    "_trackingId": 140
   },
   {
     "_id": "b-m3-s11-3",
@@ -1969,7 +2039,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 139
+    "_trackingId": 141
   },
   {
     "_id": "b-m3-s11-4",
@@ -1980,7 +2050,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 140
+    "_trackingId": 142
   },
   {
     "_id": "b-m3-s12-1",
@@ -1991,7 +2061,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 141
+    "_trackingId": 143
   },
   {
     "_id": "b-m3-s12-2",
@@ -2002,7 +2072,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 142
+    "_trackingId": 144
   },
   {
     "_id": "b-m3-s12-3",
@@ -2013,7 +2083,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 143
+    "_trackingId": 145
   },
   {
     "_id": "b-m3-s12-4",
@@ -2024,7 +2094,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 144
+    "_trackingId": 146
   },
   {
     "_id": "b-m3-04-50",
@@ -2035,7 +2105,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 145
+    "_trackingId": 147
   },
   {
     "_id": "b-m3-s13-1",
@@ -2046,7 +2116,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 146
+    "_trackingId": 148
   },
   {
     "_id": "b-m3-s13-2",
@@ -2057,7 +2127,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 147
+    "_trackingId": 149
   },
   {
     "_id": "b-m3-s13-3",
@@ -2068,7 +2138,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 148
+    "_trackingId": 150
   },
   {
     "_id": "b-m3-s13-4",
@@ -2079,7 +2149,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 149
+    "_trackingId": 151
   },
   {
     "_id": "b-m3-s14-1",
@@ -2090,7 +2160,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 150
+    "_trackingId": 152
   },
   {
     "_id": "b-m3-s14-2",
@@ -2101,7 +2171,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 151
+    "_trackingId": 153
   },
   {
     "_id": "b-m3-s14-4",
@@ -2112,7 +2182,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 152
+    "_trackingId": 154
   },
   {
     "_id": "b-m3-s15-1",
@@ -2123,7 +2193,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 153
+    "_trackingId": 155
   },
   {
     "_id": "b-m3-s15-2",
@@ -2134,7 +2204,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 154
+    "_trackingId": 156
   },
   {
     "_id": "b-m3-s15-4",
@@ -2145,7 +2215,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 155
+    "_trackingId": 157
   },
   {
     "_id": "b-m3-s16-1",
@@ -2156,7 +2226,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 156
+    "_trackingId": 158
   },
   {
     "_id": "b-m3-s16-2",
@@ -2167,7 +2237,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 157
+    "_trackingId": 159
   },
   {
     "_id": "b-m3-s16-4",
@@ -2178,7 +2248,42 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 158
+    "_trackingId": 160
+  },
+  {
+    "_id": "b-m3-05-00c",
+    "_parentId": "a-m3-05",
+    "_type": "block",
+    "_classes": "block extend-content-container mj-continue-block",
+    "title": "b-m3-05-00c",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_trackingId": 161,
+    "_trickle": {
+      "_isEnabled": true,
+      "_autoScroll": true,
+      "_scrollDuration": 500,
+      "_onChildren": false,
+      "_scrollTo": "@block +1",
+      "_button": {
+        "_isEnabled": true,
+        "_styleBeforeCompletion": "visible",
+        "_styleAfterClick": "hidden",
+        "_isFullWidth": false,
+        "_autoHide": false,
+        "_className": "mj-continue",
+        "text": "Continue",
+        "startText": "Begin",
+        "finalText": "Finish",
+        "_component": "trickle-button"
+      },
+      "_stepLocking": {
+        "_isEnabled": true,
+        "_isCompletionRequired": true,
+        "_isLockedOnRevisit": false
+      }
+    }
   },
   {
     "_id": "b-m3-05-01",
@@ -2189,7 +2294,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 159
+    "_trackingId": 162
   },
   {
     "_id": "b-m3-05-02",
@@ -2200,7 +2305,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 160
+    "_trackingId": 163
   },
   {
     "_id": "b-m3-05-03",
@@ -2211,7 +2316,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 161
+    "_trackingId": 164
   },
   {
     "_id": "b-m3-99",
@@ -2222,7 +2327,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 162
+    "_trackingId": 165
   },
   {
     "_id": "b-m3-as-00",
@@ -2233,7 +2338,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 163,
+    "_trackingId": 166,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2268,7 +2373,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 164,
+    "_trackingId": 167,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2303,7 +2408,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 165,
+    "_trackingId": 168,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2338,7 +2443,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 166,
+    "_trackingId": 169,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2373,7 +2478,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 167,
+    "_trackingId": 170,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2408,7 +2513,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 168,
+    "_trackingId": 171,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2443,7 +2548,7 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 169,
+    "_trackingId": 172,
     "_trickle": {
       "_isEnabled": true,
       "_autoScroll": true,
@@ -2478,6 +2583,6 @@
     "displayTitle": "",
     "body": "",
     "instruction": "",
-    "_trackingId": 170
+    "_trackingId": 173
   }
 ]
