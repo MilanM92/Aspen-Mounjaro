@@ -161,6 +161,9 @@ p + .mj-inline-instruction { margin-top: 1rem; }
 .mj-rtable__row.is-revealed {
   .mj-rtable__val { opacity: 1; }
   .mj-rtable__btn::after { content: ''; }
+  // RT 1299529 / 1299535: an opened row has nothing more to show – no hover underline, no hand cursor
+  .mj-rtable__btn { cursor: default; }
+  .mj-rtable__btn:hover:not(:focus-visible) { text-decoration: none; }
 }
 
 // ---------- Group items: column header strip above the tabs (SB "flow table") ----------
