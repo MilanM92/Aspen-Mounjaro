@@ -1093,3 +1093,11 @@ html .mj-cards-2 .flipcard__item {
   padding: 20px !important;
   .flipcard__item-back-body { font-size: 17px !important; line-height: 27.2px !important; }
 }
+
+// (user, 2026-12-10) carousel arrows centred vertically on their block: the theme moved them up twice
+// (margin-top −25px and translateY(−25px)), so they sat 25px above the middle
+.narrative__controls {
+  top: 50% !important;
+  margin-top: 0 !important;
+  transform: translateY(-50%) !important;
+}
