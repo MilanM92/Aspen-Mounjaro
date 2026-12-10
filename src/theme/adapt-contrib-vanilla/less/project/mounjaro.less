@@ -1039,7 +1039,8 @@ html .mj-cards-2 .flipcard__item {
       align-items: center;
       position: relative;
       background: @paleBlue;
-      padding: 1.5rem 2rem;
+      // (user, 2026-12-10) 14px between each arrow (25px inside the card) and the text / picture: 2× the former 7px
+      padding: 1.5rem 39px;
       margin: 0 !important;
       overflow: visible !important;
     }
@@ -1110,4 +1111,12 @@ html body .mj-photo-backdrop.mj-photo-backdrop.mj-photo-fill > img { object-fit:
 html body .mj-figure-holder.mj-figure-holder {
   background: #fff !important;
   > img { width: 100% !important; height: 100% !important; max-height: none !important; object-fit: contain !important; background: #fff !important; }
+}
+
+// (user, 2026-12-10) group items with the headings on the left (agents, classes of agent, Aetiology): the panel on the
+// right ends level with the last heading – no spacing below the last button / the heading column on desktop
+@media (min-width: 761px) {
+  .groupitems .groupitems__container-groups { margin-bottom: 0 !important; }
+  .groupitems .groupitems__container-groups > :last-child,
+  .groupitems .groupitems__container-groups > :last-child button { margin-bottom: 0 !important; }
 }
