@@ -68,7 +68,9 @@ class Theme extends Backbone.Controller {
       const isFlipper = comp.classList.contains('flipper');
       if (isFlipper && isPhone()) return; // phones: fitFlippersPhone
       const boxes = isFlipper ? [comp.querySelector('.flipper-container'), ...comp.querySelectorAll('.flipper-item')] : [...comp.querySelectorAll('.flipcard__item')];
-      const width = boxes[0].offsetWidth; // layout width: unaffected by the flip rotation
+      // layout width (unaffected by the flip rotation) of the box the photo sits in: a flipper's sides are inset from
+      // its container, so the container width gave a card 12–16px taller than the photo (a thin blurred band)
+      const width = (isFlipper ? comp.querySelector('.flipper-item') : boxes[0]).offsetWidth;
       if (!width) return;
       const photoH = width * img.naturalHeight / img.naturalWidth;
       // height the text needs: flipper text slides measured at their natural height; flip card back from its children
@@ -85,8 +87,12 @@ class Theme extends Backbone.Controller {
           textH = Math.max(...kids.map(k => k.offsetTop + k.offsetHeight)) - Math.min(...kids.map(k => k.offsetTop)) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
         }
       }
-      const h = Math.ceil(Math.max(photoH, textH));
+      const h = Math.round(Math.max(photoH, textH));
       boxes.forEach(b => { b.style.setProperty('height', h + 'px', 'important'); b.style.setProperty('max-height', 'none', 'important'); });
+      // the card is at most 8% taller than the photo (text needs a little more room): the photo fills the card instead of
+      // leaving thin blurred bands; a bigger difference keeps the whole photo on its blurred backdrop
+      const front = img.parentElement;
+      if (front) front.classList.toggle('mj-photo-fill', h <= photoH * 1.08);
     });
     // Phones: every side of a flipper gets its own height and the card follows the side that is shown. The picture
     // side is exactly as tall as its picture (so the photo fills it: no bands, no blank space); a text or figure side

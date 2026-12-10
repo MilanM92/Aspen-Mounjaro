@@ -1101,3 +1101,8 @@ html .mj-cards-2 .flipcard__item {
   margin-top: 0 !important;
   transform: translateY(-50%) !important;
 }
+
+// (user, 2026-12-10) no thin blurred band around a picture card's photo: when the card is only a little taller than the
+// photo (theme.js fitPhotoCards adds .mj-photo-fill), the photo fills the card and the backdrop is not shown
+html body .mj-photo-backdrop.mj-photo-backdrop.mj-photo-fill > img { object-fit: cover !important; }
+.mj-photo-backdrop.mj-photo-fill::before { display: none; }
