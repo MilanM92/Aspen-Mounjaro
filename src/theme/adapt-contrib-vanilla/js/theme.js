@@ -15,6 +15,54 @@ class Theme extends Backbone.Controller {
     this.setUpZoom();
     this.setUpTables();
     this.setUpPhotoBackdrops();
+    this.setUpOrphans();
+  }
+
+  // MOUNJARO (RT 1299515 follow-up): no single word alone on the last line of a paragraph. The last two words of every
+  // paragraph (a block element's text, or a run of text ended by <br>) are joined with a non-breaking space, so they
+  // wrap together. Works in every browser (CSS text-wrap: pretty does not in Firefox) and for any text added later.
+  // Left alone: paragraphs under 3 words, table headers (two-line headers are intended), and long pairs, which could
+  // overflow a narrow box (over 22 characters in a table cell, over 32 elsewhere).
+  setUpOrphans() {
+    const SKIP = 'script, style, svg, code, pre, textarea, input, select, th, .nav, .aria-label, [contenteditable]';
+    const INLINE = /^(A|ABBR|B|BDI|BDO|CITE|DFN|EM|I|KBD|MARK|Q|S|SAMP|SMALL|STRONG|SUB|SUP|TIME|U|VAR|WBR)$/;
+    const isBlock = el => !INLINE.test(el.tagName) && (el.tagName !== 'SPAN' || !/^inline/.test(getComputedStyle(el).display));
+    const glue = nodes => {
+      const words = nodes.map(n => n.data).join('').trim().split(/\s+/);
+      if (words.length < 3) return;
+      const pair = words.slice(-2).join(' ');
+      if (pair.length > (nodes[0].parentElement.closest('td') ? 22 : 32)) return;
+      // the last whitespace before the last word; if it is already a non-breaking space, the paragraph is done
+      let seenWord = false;
+      for (let i = nodes.length - 1; i >= 0; i--) {
+        const d = nodes[i].data;
+        for (let j = d.length - 1; j >= 0; j--) {
+          if (/\S/.test(d[j]) && d[j] !== ' ') { seenWord = true; continue; }
+          if (!seenWord) continue; // trailing whitespace
+          if (d[j] === ' ') return;
+          nodes[i].data = d.slice(0, j) + ' ' + d.slice(j + 1);
+          return;
+        }
+      }
+    };
+    const paragraphs = root => {
+      let run = [];
+      const flush = () => { if (run.length) glue(run); run = []; };
+      const walk = node => {
+        for (const child of node.childNodes) {
+          if (child.nodeType === 3) { run.push(child); continue; }
+          if (child.nodeType !== 1 || child.matches(SKIP)) continue;
+          if (child.tagName === 'BR' || child.tagName === 'IMG') { flush(); continue; }
+          if (isBlock(child)) { flush(); paragraphs(child); continue; }
+          walk(child);
+        }
+      };
+      walk(root);
+      flush();
+    };
+    let timer;
+    const run = () => { clearTimeout(timer); timer = setTimeout(() => paragraphs(document.getElementById('app') || document.body), 100); };
+    new MutationObserver(run).observe(document.body, { childList: true, subtree: true });
   }
 
   // MOUNJARO: picture fronts of flippers and single flip cards are shown whole (object-fit: contain), whatever the
