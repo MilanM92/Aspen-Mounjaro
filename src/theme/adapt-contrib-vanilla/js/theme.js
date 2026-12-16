@@ -89,6 +89,8 @@ class Theme extends Backbone.Controller {
 
     // Photo card rows are 3:2 like their pictures; when a card's back text needs more room (narrow screens, long text),
     // every card in that row grows to the height of the longest back (the picture stays whole, see above).
+    // (RT 1304247) room left under the back text of a flip card, so it never needs the scrollbar
+    const CARD_SLACK = 16;
     const fitRows = () => document.querySelectorAll('.mj-cards-3, .mj-cards-2').forEach(comp => {
       const items = [...comp.querySelectorAll('.flipcard__item')];
       if (!items.length || !items[0].offsetWidth) return;
@@ -102,8 +104,9 @@ class Theme extends Backbone.Controller {
         const cs = getComputedStyle(back);
         const top = Math.min(...kids.map(k => k.offsetTop - parseFloat(getComputedStyle(k).marginTop)));
         const bottom = Math.max(...kids.map(k => k.offsetTop + k.offsetHeight + parseFloat(getComputedStyle(k).marginBottom)));
-        const content = bottom - top + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
-        return content > back.clientHeight + 1 ? content + (it.offsetHeight - back.clientHeight) : 0;
+        // + CARD_SLACK: sized to the exact pixel, another browser/zoom/font rendering 1–2px taller showed a scrollbar
+        const content = bottom - top + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + CARD_SLACK;
+        return content > back.clientHeight ? content + (it.offsetHeight - back.clientHeight) : 0;
       }));
       if (need) items.forEach(it => it.style.setProperty('min-height', Math.ceil(need) + 'px', 'important'));
     });
@@ -133,7 +136,7 @@ class Theme extends Backbone.Controller {
         const kids = back ? [...back.children].filter(k => k.offsetHeight) : [];
         if (kids.length) {
           const cs = getComputedStyle(back);
-          textH = Math.max(...kids.map(k => k.offsetTop + k.offsetHeight)) - Math.min(...kids.map(k => k.offsetTop)) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+          textH = Math.max(...kids.map(k => k.offsetTop + k.offsetHeight)) - Math.min(...kids.map(k => k.offsetTop)) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + CARD_SLACK;
         }
       }
       const h = Math.round(Math.max(photoH, textH));
