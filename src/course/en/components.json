@@ -2747,7 +2747,7 @@
     "_isRandom": false,
     "_hasItemScoring": false,
     "_questionWeight": 1,
-    "_selectable": 3,
+    "_selectable": 4,
     "_canShowModelAnswer": false,
     "_canShowFeedback": false,
     "_canShowMarking": false,
@@ -2763,6 +2763,10 @@
       },
       {
         "text": "Peripheral vascular disease",
+        "_shouldBeSelected": true
+      },
+      {
+        "text": "All above statements are correct",
         "_shouldBeSelected": true
       }
     ],
@@ -2805,7 +2809,23 @@
     },
     "_pageLevelProgress": {
       "_isEnabled": true
-    }
+    },
+    "_correctAnswerSets": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ]
   },
   {
     "_id": "c-m1-as-09",
